@@ -15,7 +15,7 @@
          register_new_local_object/2, register_future_read/2,
          register_await_future_complete/2, get_trace/1]).
 %% functions wrapping task changes; might block for messages
--export([suspend_current_task_for_duration/4]).
+-export([suspend_current_task_for_duration/4, suspend_current_task_for_durations/3]).
 -export([suspend_current_task_for_future/3]).
 -export([block_current_task_for_duration/4,
          block_current_task_for_cpu/3,
@@ -306,6 +306,26 @@ check_duration_amount(Min, Max) ->
                      true -> {Min, Max};
                      false -> {Max, Max}        % take the lesser amount
                  end
+    end.
+
+%% The compiler evaluates all pairs at await-entry, before this call.
+%% A conjunction uses the longest lower and upper wait, after applying the
+%% existing per-duration rules (negative = no wait; inverted = use Max).
+%% This realizes the duration-first normal form proposed in issue #330.
+suspend_current_task_for_durations(Cog, Durations, Stack) ->
+    case merge_duration_guards(Durations, none) of
+        none -> ok;
+        {Min, Max} -> suspend_current_task_for_duration(Cog, Min, Max, Stack)
+    end.
+
+merge_duration_guards([], Acc) -> Acc;
+merge_duration_guards([{Min, Max} | Rest], Acc) ->
+    case check_duration_amount(Min, Max) of
+        ok -> merge_duration_guards(Rest, Acc);
+        Interval when Acc == none -> merge_duration_guards(Rest, Interval);
+        {L, U} ->
+            {L0, U0} = Acc,
+            merge_duration_guards(Rest, {rationals:max(L0, L), rationals:max(U0, U)})
     end.
 
 suspend_current_task_for_duration(Cog=#cog{ref=CogRef},MMin,MMax,Stack) ->

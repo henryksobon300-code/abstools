@@ -1148,6 +1148,32 @@ aspect GenerateErlang {
     ecs.print(")");
   }
   public void AwaitStmt.generateErlangCode(CodeStream ecs,Vars vars){
+    // Evaluate every duration bound before the first suspension, then start
+    // one shared timer before waiting for local futures.  Field/future guards
+    // and mutable Boolean expressions are still polled jointly below.
+    java.util.List<DurationGuard> durations = new java.util.ArrayList<>();
+    getGuard().collectDurationGuards(durations);
+    if (!durations.isEmpty()) {
+        java.util.StringJoiner intervals = new java.util.StringJoiner(",");
+        for (DurationGuard guard : durations) {
+            // Explicit sequences, rather than argument evaluation order,
+            // determine which bound is evaluated first if evaluation throws.
+            String min = vars.getTemp();
+            ecs.print(min + " = ");
+            guard.getMin().generateErlangCode(ecs, vars);
+            ecs.println(",");
+            String max = vars.getTemp();
+            ecs.print(max + " = ");
+            guard.getMax().generateErlangCode(ecs, vars);
+            ecs.println(",");
+            intervals.add("{" + min + "," + max + "}");
+        }
+        ecs.print("cog:suspend_current_task_for_durations(Cog,[");
+        ecs.print(intervals.toString());
+        ecs.print("],");
+        ecs.print(vars.toStack());
+        ecs.println("),");
+    }
     ByteArrayOutputStream out = new ByteArrayOutputStream();
     CodeStream after = new CodeStream(out, "");
     if(getGuard().hasPoll()){
@@ -1257,15 +1283,24 @@ aspect GenerateErlang {
     getPureExp().generateErlangCode(ecs,vars);
   }
 
+  // These traversals preserve the original left-to-right evaluation order
+  // of bound expressions while collecting them before any await can yield.
+  public void Guard.collectDurationGuards(java.util.List<DurationGuard> guards) { }
+
+  @Override
+  public void AndGuard.collectDurationGuards(java.util.List<DurationGuard> guards) {
+      getLeft().collectDurationGuards(guards);
+      getRight().collectDurationGuards(guards);
+  }
+
+  @Override
+  public void DurationGuard.collectDurationGuards(java.util.List<DurationGuard> guards) {
+      guards.add(this);
+  }
+
   @Override
   public void DurationGuard.generateErlangCode(CodeStream preAwait, CodeStream ecs, Vars vars) {
-      preAwait.print("cog:suspend_current_task_for_duration(Cog,");
-      getMin().generateErlangCode(preAwait, vars);
-      preAwait.print(",");
-      getMax().generateErlangCode(preAwait, vars);
-      preAwait.print(",");
-      preAwait.print(vars.toStack());
-      preAwait.println("),");
+      // Already emitted once, for the complete guard, by AwaitStmt.
   }
 
   @Override
