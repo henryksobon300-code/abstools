@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="org.abs_models.backend.java.lib.WeakValueHashMapTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-02T18:44:42.319Z" hostname="5f8e647745f1" time="0.018">
+  <properties/>
+  <testcase name="snapshotPinsTheValueItRead" classname="org.abs_models.backend.java.lib.WeakValueHashMapTest" time="0.009"/>
+  <testcase name="valuesOmitClearedButNotEnqueuedValue" classname="org.abs_models.backend.java.lib.WeakValueHashMapTest" time="0.001"/>
+  <testcase name="queuedCurrentReferenceIsRemoved" classname="org.abs_models.backend.java.lib.WeakValueHashMapTest" time="0.0"/>
+  <testcase name="staleQueuedReferenceCannotRemoveReplacement" classname="org.abs_models.backend.java.lib.WeakValueHashMapTest" time="0.0"/>
+  <testcase name="immutableSnapshotOmitsClearedButNotEnqueuedValue" classname="org.abs_models.backend.java.lib.WeakValueHashMapTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

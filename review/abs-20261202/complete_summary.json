@@ -1,0 +1,417 @@
+{
+  "total": {
+    "tests": 1033,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 26,
+    "passed": 1007
+  },
+  "suites": [
+    {
+      "name": "org.abs_models.frontend.parser.ParseSamplesTest",
+      "tests": "22",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.abs_models.frontend.delta.ProductLineTypeAnalysisTest",
+      "tests": "9",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.abs_models.backend.erlang.AwaitTimeRegressionTest",
+      "tests": "23",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.abs_models.frontend.delta.DeltaAttributesIntegerTest",
+      "tests": "2",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.abs_models.frontend.delta.DeltaSamplesTest",
+      "tests": "14",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "1"
+    },
+    {
+      "name": "org.abs_models.frontend.delta.ApplicationConditionsTest",
+      "tests": "9",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "1"
+    },
+    {
+      "name": "org.abs_models.frontend.pardef.ParametricPartialFunctionTest",
+      "tests": "5",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.abs_models.frontend.delta.DeltaSyntax",
+      "tests": "2",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.abs_models.frontend.delta.DeltaTrieTest",
+      "tests": "3",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.abs_models.frontend.utils.TreeUtilsTest",
+      "tests": "13",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.abs_models.frontend.pardef.ParFnAppTest",
+      "tests": "33",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.abs_models.frontend.typesystem.ExamplesTypeChecking",
+      "tests": "22",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.abs_models.frontend.typesystem.DestinyTypeTests",
+      "tests": "1",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.abs_models.frontend.delta.DeltaAddFunctionalTest",
+      "tests": "3",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.abs_models.frontend.typesystem.ModuleSystemTests",
+      "tests": "44",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.abs_models.backend.java.lib.WeakValueHashMapTest",
+      "tests": "5",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.abs_models.frontend.parser.ParserTest",
+      "tests": "46",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.abs_models.frontend.typesystem.ControlFlowTests",
+      "tests": "53",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.abs_models.frontend.analyser.FreeVarTest",
+      "tests": "23",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.abs_models.backend.maude.MaudeBuiltinMaxTest",
+      "tests": "4",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.abs_models.backend.erlang.AwaitJavaTimeRegressionTest",
+      "tests": "23",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "3"
+    },
+    {
+      "name": "org.abs_models.backend.erlang.AwaitMaudeRegressionTest",
+      "tests": "11",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "1"
+    },
+    {
+      "name": "org.abs_models.frontend.pardef.PartialFunctionTest",
+      "tests": "10",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.abs_models.frontend.analyser.DuplicateCheckTest",
+      "tests": "7",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.abs_models.frontend.delta.ProgramAbstractionTest",
+      "tests": "4",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.abs_models.frontend.delta.TopologicalSortingTest",
+      "tests": "3",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.abs_models.frontend.delta.AddRemoveModifyClassesTest",
+      "tests": "8",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.abs_models.frontend.typesystem.ClassKindTests",
+      "tests": "2",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.abs_models.frontend.delta.DeltaAttributesMixedTest",
+      "tests": "11",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.abs_models.frontend.delta.DeltaAttributesBooleanTest",
+      "tests": "8",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.abs_models.frontend.analyser.VarResolutionTest",
+      "tests": "11",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.abs_models.frontend.parser.BackPositionTest",
+      "tests": "15",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.abs_models.frontend.typesystem.NegativeTypeCheckerTests",
+      "tests": "141",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.abs_models.frontend.delta.AddRemoveInterfacesTest",
+      "tests": "9",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.abs_models.frontend.parser.AwaitGuardNormalizationTest",
+      "tests": "10",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.abs_models.frontend.delta.SourceCodePositionTest",
+      "tests": "1",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.abs_models.frontend.typesystem.TypeCheckerTest",
+      "tests": "79",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "1"
+    },
+    {
+      "name": "org.abs_models.frontend.typesystem.AnnotationTests",
+      "tests": "4",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.abs_models.frontend.delta.OriginalCallTest",
+      "tests": "12",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.abs_models.frontend.typesystem.ResolvedTest",
+      "tests": "5",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.abs_models.frontend.delta.ModifyInterfacesTest",
+      "tests": "2",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.abs_models.frontend.typesystem.AtomicityTests",
+      "tests": "7",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.abs_models.frontend.typesystem.LocationTypeTests",
+      "tests": "48",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "2"
+    },
+    {
+      "name": "org.abs_models.frontend.typesystem.NullCheckerTests",
+      "tests": "34",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.abs_models.frontend.analyser.OtherAnalysisTests",
+      "tests": "17",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.abs_models.frontend.typesystem.CaseStudyTypeChecking",
+      "tests": "10",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "5"
+    },
+    {
+      "name": "org.abs_models.backend.common.AwaitGuardTests",
+      "tests": "33",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "12"
+    },
+    {
+      "name": "org.abs_models.frontend.delta.DeltaOrderingTest",
+      "tests": "4",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.abs_models.frontend.mtvl.SearchSolutionsTest",
+      "tests": "3",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.abs_models.frontend.delta.ProductDeclarationTest",
+      "tests": "14",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.abs_models.frontend.mtvl.FeatureModel",
+      "tests": "5",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.abs_models.frontend.delta.VarResolutionTest",
+      "tests": "9",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.abs_models.frontend.delta.AddImportsTest",
+      "tests": "2",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.abs_models.backend.erlang.AwaitConcurrencyRegressionTest",
+      "tests": "18",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.abs_models.frontend.analyser.InterfaceDeclarationTest",
+      "tests": "7",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.abs_models.frontend.typesystem.NullableTests",
+      "tests": "50",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.abs_models.frontend.typesystem.TypingTest",
+      "tests": "24",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.abs_models.frontend.delta.TraitTest",
+      "tests": "36",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    }
+  ]
+}

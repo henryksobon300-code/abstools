@@ -1,0 +1,83 @@
+diff --git a/frontend/src/main/java/org/abs_models/backend/maude/GenerateMaude.jadd b/frontend/src/main/java/org/abs_models/backend/maude/GenerateMaude.jadd
+index 56884fd55..6d8735666 100644
+--- a/frontend/src/main/java/org/abs_models/backend/maude/GenerateMaude.jadd
++++ b/frontend/src/main/java/org/abs_models/backend/maude/GenerateMaude.jadd
+@@ -778,15 +778,18 @@ aspect GenerateMaude {
+     }
+ 
+     public void AndGuard.generateMaude(PrintStream stream) {
+-        stream.print("\"&&\"( ");
+-        String interp = "";
+-        for (Guard g : getGuards()) {
+-            // untested
+-            stream.print(interp);
+-            interp = ":: ";
+-            g.generateMaude(stream);
++        // The AST has a flat list, but the interpreter's && is binary.
++        if (getNumGuard() == 0) {
++            stream.print("\"ABS.StdLib.True\"[emp]");
++            return;
+         }
+-        stream.print(") ");
++        for (int i = 0; i < getNumGuard() - 1; i++) {
++            stream.print("\"&&\"( ");
++            getGuard(i).generateMaude(stream);
++            stream.print(":: ");
++        }
++        getGuard(getNumGuard() - 1).generateMaude(stream);
++        for (int i = 0; i < getNumGuard() - 1; i++) stream.print(") ");
+     }
+ 
+     public void ExpGuard.generateMaude(PrintStream stream) {
+diff --git a/frontend/src/main/resources/maude/abs-interpreter.maude b/frontend/src/main/resources/maude/abs-interpreter.maude
+index 334fe4bd6..1340c9dbe 100644
+--- a/frontend/src/main/resources/maude/abs-interpreter.maude
++++ b/frontend/src/main/resources/maude/abs-interpreter.maude
+@@ -244,6 +244,9 @@ fmod ABS-DATA-INT is
+   eq fparams("%") = 'I1, 'I2 .
+   eq fdefn("%") = $builtin("%") .
+ 
++  eq fparams("ABS.StdLib.max") = 'I1, 'I2 .
++  eq fdefn("ABS.StdLib.max") = $builtin("max") .
++
+   *** eq "**" ("num"[I] :: "num"[I']) = "num"[I ^ I'] .
+   *** eq "real_of_int" ("int"[I]) = "float"[float(I)] .
+ 
+@@ -1122,6 +1125,8 @@ mod ABS-EVAL is
+   eq eval($builtin("<="), S, CN, MAC) = ((S['I1] == S['I2]) or-else dataLessThan(S['I1], S['I2])) asAbsBool .
+   eq eval($builtin(">"), S, CN, MAC) = dataLessThan(S['I2], S['I1]) asAbsBool .
+   eq eval($builtin(">="), S, CN, MAC) = ((S['I1] == S['I2]) or-else dataLessThan(S['I2], S['I1])) asAbsBool .
++  eq eval($builtin("max"), S, CN, MAC) =
++    if dataLessThan(S['I1], S['I2]) then S['I2] else S['I1] fi .
+ 
+   *** ABS-DATA-FLOAT
+   ceq eval($builtin("--"), S, CN, MAC) = "float"[ - I:Float ]
+diff --git a/frontend/src/test/java/org/abs_models/backend/maude/MaudeBuiltinMaxTest.java b/frontend/src/test/java/org/abs_models/backend/maude/MaudeBuiltinMaxTest.java
+new file mode 100644
+index 000000000..dbe9b2b17
+--- /dev/null
++++ b/frontend/src/test/java/org/abs_models/backend/maude/MaudeBuiltinMaxTest.java
+@@ -0,0 +1,23 @@
++package org.abs_models.backend.maude;
++
++import org.abs_models.backend.common.SemanticTests;
++import org.junit.Assume;
++import org.junit.Before;
++import org.junit.Test;
++
++public class MaudeBuiltinMaxTest extends MaudeTests {
++    public MaudeBuiltinMaxTest() { super(MaudeCompiler.SIMULATOR.EQ_TIMED); }
++    @Before public void requireMaude() { Assume.assumeTrue(SemanticTests.checkMaude()); }
++    @Test public void integerMaximum() throws Exception {
++        assertTrueMaude("module BackendTest; { Bool testresult = max(2, 5) == 5 && max(5, 2) == 5 && max(3, 3) == 3; }");
++    }
++    @Test public void rationalMaximum() throws Exception {
++        assertTrueMaude("module BackendTest; { Bool testresult = max(1/2, 3/4) == 3/4 && max(3/4, 1/2) == 3/4; }");
++    }
++    @Test public void stringMaximum() throws Exception {
++        assertTrueMaude("module BackendTest; { Bool testresult = max(\"a\", \"b\") == \"b\"; }");
++    }
++    @Test public void booleanMaximum() throws Exception {
++        assertTrueMaude("module BackendTest; { Bool testresult = max(False, True) == True; }");
++    }
++}

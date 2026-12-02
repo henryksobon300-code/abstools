@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="org.abs_models.backend.java.lib.WeakValueHashMapTest" tests="5" skipped="0" failures="3" errors="0" timestamp="2026-12-02T18:45:56.734Z" hostname="5f8e647745f1" time="0.03">
+  <properties/>
+  <testcase name="snapshotPinsTheValueItRead" classname="org.abs_models.backend.java.lib.WeakValueHashMapTest" time="0.008"/>
+  <testcase name="valuesOmitClearedButNotEnqueuedValue" classname="org.abs_models.backend.java.lib.WeakValueHashMapTest" time="0.01">
+    <failure message="java.lang.AssertionError: expected:&lt;1&gt; but was:&lt;2&gt;" type="java.lang.AssertionError">java.lang.AssertionError: expected:&lt;1&gt; but was:&lt;2&gt;
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:647)
+	at org.junit.Assert.assertEquals(Assert.java:633)
+	at org.abs_models.backend.java.lib.WeakValueHashMapTest.valuesOmitClearedButNotEnqueuedValue(WeakValueHashMapTest.java:40)
+</failure>
+  </testcase>
+  <testcase name="queuedCurrentReferenceIsRemoved" classname="org.abs_models.backend.java.lib.WeakValueHashMapTest" time="0.0"/>
+  <testcase name="staleQueuedReferenceCannotRemoveReplacement" classname="org.abs_models.backend.java.lib.WeakValueHashMapTest" time="0.001">
+    <failure message="java.lang.AssertionError: expected same:&lt;java.lang.Object@2bef51f2&gt; was not:&lt;null&gt;" type="java.lang.AssertionError">java.lang.AssertionError: expected same:&lt;java.lang.Object@2bef51f2&gt; was not:&lt;null&gt;
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotSame(Assert.java:829)
+	at org.junit.Assert.assertSame(Assert.java:772)
+	at org.junit.Assert.assertSame(Assert.java:783)
+	at org.abs_models.backend.java.lib.WeakValueHashMapTest.staleQueuedReferenceCannotRemoveReplacement(WeakValueHashMapTest.java:62)
+</failure>
+  </testcase>
+  <testcase name="immutableSnapshotOmitsClearedButNotEnqueuedValue" classname="org.abs_models.backend.java.lib.WeakValueHashMapTest" time="0.001">
+    <failure message="java.lang.NullPointerException" type="java.lang.NullPointerException">java.lang.NullPointerException
+	at java.base/java.util.Objects.requireNonNull(Objects.java:220)
+	at java.base/java.util.ImmutableCollections$MapN.&lt;init&gt;(ImmutableCollections.java:1437)
+	at java.base/java.util.Map.ofEntries(Map.java:1678)
+	at java.base/java.util.Map.copyOf(Map.java:1746)
+	at org.abs_models.backend.java.lib.WeakValueHashMapTest.immutableSnapshotOmitsClearedButNotEnqueuedValue(WeakValueHashMapTest.java:27)
+</failure>
+  </testcase>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

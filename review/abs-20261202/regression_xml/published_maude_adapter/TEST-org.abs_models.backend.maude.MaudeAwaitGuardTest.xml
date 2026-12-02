@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="org.abs_models.backend.maude.MaudeAwaitGuardTest" tests="11" skipped="1" failures="0" errors="0" timestamp="2026-12-02T19:10:46.403Z" hostname="5f8e647745f1" time="4.432">
+  <properties/>
+  <testcase name="reversedDurationIntervals" classname="org.abs_models.backend.maude.MaudeAwaitGuardTest" time="0.843"/>
+  <testcase name="rationalDurationBounds" classname="org.abs_models.backend.maude.MaudeAwaitGuardTest" time="0.658"/>
+  <testcase name="durationSeveralFuturesAndBooleanTogether" classname="org.abs_models.backend.maude.MaudeAwaitGuardTest" time="0.428"/>
+  <testcase name="mutablePredicatesStayJointlyPolled" classname="org.abs_models.backend.maude.MaudeAwaitGuardTest" time="0.406"/>
+  <testcase name="mergeThreeDurations" classname="org.abs_models.backend.maude.MaudeAwaitGuardTest" time="0.35"/>
+  <testcase name="capturesDurationBoundsBeforeSuspending" classname="org.abs_models.backend.maude.MaudeAwaitGuardTest" time="0.347"/>
+  <testcase name="durationFutureAndBooleanTogether" classname="org.abs_models.backend.maude.MaudeAwaitGuardTest" time="0.346"/>
+  <testcase name="otherCogCanWakeInsideCombinedInterval" classname="org.abs_models.backend.maude.MaudeAwaitGuardTest" time="0.354"/>
+  <testcase name="mergeDurationIntervals" classname="org.abs_models.backend.maude.MaudeAwaitGuardTest" time="0.336"/>
+  <testcase name="boundExceptionOccursBeforeFirstSuspension" classname="org.abs_models.backend.maude.MaudeAwaitGuardTest" time="0.01">
+    <skipped message="org.junit.AssumptionViolatedException: got: &lt;false&gt;, expected: is &lt;true&gt;" type="org.junit.AssumptionViolatedException">org.junit.AssumptionViolatedException: got: &lt;false&gt;, expected: is &lt;true&gt;
+	at org.abs_models.backend.common.AwaitGuardTests.boundExceptionOccursBeforeFirstSuspension(AwaitGuardTests.java:98)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+</skipped>
+  </testcase>
+  <testcase name="durationStartsBeforeLocalFuture" classname="org.abs_models.backend.maude.MaudeAwaitGuardTest" time="0.338"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,21 @@
+{
+  "observed_shutdown_failures": [
+    {
+      "process": "1796236824830930140",
+      "exit_code": 143,
+      "seconds": 90.05081476500027,
+      "correct_result_was_printed": true,
+      "stdout": "testresult: True -- time: Time(1)\n__ABS_TESTRESULT=true\nException in thread \"ABS Scheduler Thread of COG [C_c] (1001)\" java.lang.NullPointerException\n\tat java.base/java.util.Objects.requireNonNull(Objects.java:220)\n\tat java.base/java.util.ImmutableCollections$MapN.<init>(ImmutableCollections.java:1437)\n\tat java.base/java.util.Map.ofEntries(Map.java:1678)\n\tat java.base/java.util.Map.copyOf(Map.java:1746)\n\tat org.abs_models.backend.java.observing.GraphObserver.freezeObserver(GraphObserver.java:225)\n\tat org.abs_models.backend.java.lib.runtime.StartUp$1.systemFinished(StartUp.java:47)\n\tat org.abs_models.backend.java.lib.runtime.ABSRuntime.systemFinished(ABSRuntime.java:516)\n\tat org.abs_models.backend.java.lib.runtime.ABSThreadManager.removeThread(ABSThreadManager.java:29)\n\tat org.abs_models.backend.java.lib.runtime.ABSThread.finished(ABSThread.java:64)\n\tat org.abs_models.backend.java.scheduling.DefaultTaskScheduler$SchedulerThread.run(DefaultTaskScheduler.java:90)\n\tat java.base/java.lang.VirtualThread.run(VirtualThread.java:460)\n",
+      "timeout_forced": true
+    },
+    {
+      "process": "1796236915323735644",
+      "exit_code": 143,
+      "seconds": 90.03168542399999,
+      "correct_result_was_printed": true,
+      "stdout": "testresult: True -- time: Time(1)\n__ABS_TESTRESULT=true\nException in thread \"ABS Scheduler Thread executing Task (32) [COG [C_c] (32), Method: C_c.m]\" java.lang.NullPointerException\n\tat java.base/java.util.Objects.requireNonNull(Objects.java:220)\n\tat java.base/java.util.ImmutableCollections$MapN.<init>(ImmutableCollections.java:1437)\n\tat java.base/java.util.Map.ofEntries(Map.java:1678)\n\tat java.base/java.util.Map.copyOf(Map.java:1746)\n\tat org.abs_models.backend.java.observing.GraphObserver.freezeObserver(GraphObserver.java:225)\n\tat org.abs_models.backend.java.lib.runtime.StartUp$1.systemFinished(StartUp.java:47)\n\tat org.abs_models.backend.java.lib.runtime.ABSRuntime.systemFinished(ABSRuntime.java:516)\n\tat org.abs_models.backend.java.lib.runtime.ABSThreadManager.removeThread(ABSThreadManager.java:29)\n\tat org.abs_models.backend.java.lib.runtime.ABSThread.finished(ABSThread.java:64)\n\tat org.abs_models.backend.java.scheduling.DefaultTaskScheduler$SchedulerThread.run(DefaultTaskScheduler.java:90)\n\tat java.base/java.lang.VirtualThread.run(VirtualThread.java:460)\n",
+      "timeout_forced": true
+    }
+  ],
+  "note": "The original stress run was interrupted after repeated hangs. Forced termination is never counted as a successful process exit."
+}

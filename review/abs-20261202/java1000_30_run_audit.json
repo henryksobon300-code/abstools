@@ -1,0 +1,219 @@
+{
+  "runs": 30,
+  "original_fixture_cogs": 1000,
+  "fixture_unchanged": true,
+  "all_correct_and_exit_zero": true,
+  "observed_runtime_flags_changed": false,
+  "rows": [
+    {
+      "process": "1796237212890019721",
+      "exit_code": 0,
+      "seconds": 0.6228016170002775,
+      "correct_result": true,
+      "exception": false
+    },
+    {
+      "process": "1796237214179946685",
+      "exit_code": 0,
+      "seconds": 0.5685774600001423,
+      "correct_result": true,
+      "exception": false
+    },
+    {
+      "process": "1796237215249763483",
+      "exit_code": 0,
+      "seconds": 0.6086875010000767,
+      "correct_result": true,
+      "exception": false
+    },
+    {
+      "process": "1796237216283247418",
+      "exit_code": 0,
+      "seconds": 0.5121542850001788,
+      "correct_result": true,
+      "exception": false
+    },
+    {
+      "process": "1796237217232543098",
+      "exit_code": 0,
+      "seconds": 0.5270358450002277,
+      "correct_result": true,
+      "exception": false
+    },
+    {
+      "process": "1796237218194252338",
+      "exit_code": 0,
+      "seconds": 0.5805981729999985,
+      "correct_result": true,
+      "exception": false
+    },
+    {
+      "process": "1796237219202044916",
+      "exit_code": 0,
+      "seconds": 0.646839287000148,
+      "correct_result": true,
+      "exception": false
+    },
+    {
+      "process": "1796237220250997437",
+      "exit_code": 0,
+      "seconds": 0.588292243000069,
+      "correct_result": true,
+      "exception": false
+    },
+    {
+      "process": "1796237221215018519",
+      "exit_code": 0,
+      "seconds": 0.5142027279998729,
+      "correct_result": true,
+      "exception": false
+    },
+    {
+      "process": "1796237222119965424",
+      "exit_code": 0,
+      "seconds": 0.49816210300014063,
+      "correct_result": true,
+      "exception": false
+    },
+    {
+      "process": "1796237222962116581",
+      "exit_code": 0,
+      "seconds": 0.47978074599996035,
+      "correct_result": true,
+      "exception": false
+    },
+    {
+      "process": "1796237223770271239",
+      "exit_code": 0,
+      "seconds": 0.5096901160000016,
+      "correct_result": true,
+      "exception": false
+    },
+    {
+      "process": "1796237224617244496",
+      "exit_code": 0,
+      "seconds": 0.43992577000017263,
+      "correct_result": true,
+      "exception": false
+    },
+    {
+      "process": "1796237225372286905",
+      "exit_code": 0,
+      "seconds": 0.5171171580000191,
+      "correct_result": true,
+      "exception": false
+    },
+    {
+      "process": "1796237226268816347",
+      "exit_code": 0,
+      "seconds": 0.4800534979999611,
+      "correct_result": true,
+      "exception": false
+    },
+    {
+      "process": "1796237227042910759",
+      "exit_code": 0,
+      "seconds": 0.4455005610002445,
+      "correct_result": true,
+      "exception": false
+    },
+    {
+      "process": "1796237227789899027",
+      "exit_code": 0,
+      "seconds": 0.511341481999807,
+      "correct_result": true,
+      "exception": false
+    },
+    {
+      "process": "1796237228627917852",
+      "exit_code": 0,
+      "seconds": 0.4595050150001043,
+      "correct_result": true,
+      "exception": false
+    },
+    {
+      "process": "1796237229398446000",
+      "exit_code": 0,
+      "seconds": 0.4561050020001858,
+      "correct_result": true,
+      "exception": false
+    },
+    {
+      "process": "1796237230149324230",
+      "exit_code": 0,
+      "seconds": 0.5916935830000511,
+      "correct_result": true,
+      "exception": false
+    },
+    {
+      "process": "1796237231082831352",
+      "exit_code": 0,
+      "seconds": 0.4751953949999006,
+      "correct_result": true,
+      "exception": false
+    },
+    {
+      "process": "1796237231844394746",
+      "exit_code": 0,
+      "seconds": 0.45608637000032104,
+      "correct_result": true,
+      "exception": false
+    },
+    {
+      "process": "1796237232626852780",
+      "exit_code": 0,
+      "seconds": 0.47806337000019994,
+      "correct_result": true,
+      "exception": false
+    },
+    {
+      "process": "1796237233395425626",
+      "exit_code": 0,
+      "seconds": 0.5445267179998154,
+      "correct_result": true,
+      "exception": false
+    },
+    {
+      "process": "1796237234223917627",
+      "exit_code": 0,
+      "seconds": 0.6107395779999933,
+      "correct_result": true,
+      "exception": false
+    },
+    {
+      "process": "1796237235128336609",
+      "exit_code": 0,
+      "seconds": 0.4615532530001474,
+      "correct_result": true,
+      "exception": false
+    },
+    {
+      "process": "1796237235896948814",
+      "exit_code": 0,
+      "seconds": 0.48139963699986765,
+      "correct_result": true,
+      "exception": false
+    },
+    {
+      "process": "1796237236644473458",
+      "exit_code": 0,
+      "seconds": 0.46046183499993276,
+      "correct_result": true,
+      "exception": false
+    },
+    {
+      "process": "1796237237406394885",
+      "exit_code": 0,
+      "seconds": 0.44693298600031994,
+      "correct_result": true,
+      "exception": false
+    },
+    {
+      "process": "1796237238156996580",
+      "exit_code": 0,
+      "seconds": 0.5052888720001647,
+      "correct_result": true,
+      "exception": false
+    }
+  ]
+}

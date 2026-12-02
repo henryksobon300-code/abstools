@@ -1,0 +1,4655 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.9.2/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :frontend:generateGrammarSource UP-TO-DATE
+
+> Task :frontend:generateJastAddAST
+Warning at /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/main/java/org/abs_models/frontend/analyser/VarResolution.jrag:359: missing inherited equation for attribute lookupVarOrFieldName in class PureExp when being child of BuiltinFunctionDef (path: CoreModel->CompilationUnit->DeltaDecl->AddFunctionModifier->FunctionDecl->BuiltinFunctionDef->PureExp), Annotation (path: TypedVarOrFieldDecl->TypeUse->Annotation->PureExp), TypedAnnotation (path: TypedVarOrFieldDecl->InterfaceTypeUse->TypedAnnotation->PureExp)
+Warning at /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/main/java/org/abs_models/frontend/analyser/ControlFlow.jrag:23: missing inherited equation for attribute entry 
+Warning at /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/main/java/org/abs_models/frontend/analyser/ControlFlow.jrag:23: missing inherited equation for attribute entry in class VirtualStmt when being child of PartialFunctionDef (path: CoreCompilationUnit->ModuleDecl->PartialFunctionDecl->PartialFunctionDef->VirtualStmt), FieldDecl (path: CoreModel->CompilationUnit->DeltaDecl->AddClassModifier->ClassDecl->FieldDecl->VirtualStmt), Annotation (path: TypedVarOrFieldDecl->TypeUse->TypedAnnotation->LetExp->ParamDecl->Annotation->VirtualStmt)
+Warning at /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/main/java/org/abs_models/frontend/analyser/VarResolution.jrag:321: missing inherited equation for attribute lookupVarOrFieldName in class CaseBranch when being child of CaseExp (path: CoreModel->CompilationUnit->DeltaDecl->AddFunctionModifier->FunctionDecl->BuiltinFunctionDef->CaseExp->CaseBranch)
+Warning at /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/main/java/org/abs_models/frontend/typechecker/nullable/Null.jrag:263: missing inherited equation for attribute null_in in class VirtualStmt when being child of PartialFunctionDef (path: CoreCompilationUnit->ModuleDecl->PartialFunctionDecl->PartialFunctionDef->VirtualStmt), FieldDecl (path: CoreModel->CompilationUnit->DeltaDecl->AddClassModifier->ClassDecl->FieldDecl->VirtualStmt), Annotation (path: TypedVarOrFieldDecl->TypeUse->TypedAnnotation->LetExp->ParamDecl->Annotation->VirtualStmt)
+Warning at /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/main/java/org/abs_models/frontend/analyser/VarResolution.jrag:370: missing inherited equation for attribute lookupVarOrFieldName in class CFGEntry when being child of ClassDecl (path: CoreModel->CompilationUnit->DeltaDecl->AddClassModifier->ClassDecl->CFGEntry), and in class VirtualStmt when being child of Annotation (path: TypedVarOrFieldDecl->TypeUse->Annotation->VirtualStmt), LetExp (path: TypedVarOrFieldDecl->InterfaceTypeUse->TypedAnnotation->LetExp->VirtualStmt)
+Warning at /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/main/java/org/abs_models/frontend/analyser/ControlFlow.jrag:370: missing inherited equation for attribute throwTarget in class VirtualStmt when being child of PartialFunctionDef (path: CoreCompilationUnit->ModuleDecl->PartialFunctionDecl->PartialFunctionDef->VirtualStmt), FieldDecl (path: CoreModel->CompilationUnit->DeltaDecl->AddClassModifier->ClassDecl->FieldDecl->VirtualStmt), Annotation (path: TypedVarOrFieldDecl->TypeUse->TypedAnnotation->LetExp->ParamDecl->Annotation->VirtualStmt)
+Warning at /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/main/java/org/abs_models/frontend/typechecker/nullable/NonNull.jrag:355: missing inherited equation for attribute nonnull_in in class VirtualStmt when being child of PartialFunctionDef (path: CoreCompilationUnit->ModuleDecl->PartialFunctionDecl->PartialFunctionDef->VirtualStmt), FieldDecl (path: CoreModel->CompilationUnit->DeltaDecl->AddClassModifier->ClassDecl->FieldDecl->VirtualStmt), Annotation (path: TypedVarOrFieldDecl->TypeUse->TypedAnnotation->LetExp->ParamDecl->Annotation->VirtualStmt)
+Warning at /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/main/java/org/abs_models/frontend/typechecker/NodeNames.jrag:60: missing inherited equation for attribute targetModuleName in class MethodModifier when being child of TraitModifyExpr (path: CoreCompilationUnit->ModuleDecl->TraitDecl->TraitModifyExpr->MethodModifier)
+Warning at /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/main/java/org/abs_models/frontend/analyser/VarResolution.jrag:371: missing inherited equation for attribute lookupVarOrFieldName in class PatternVarUse when being child of CaseBranch (path: CoreModel->CompilationUnit->DeltaDecl->AddFunctionModifier->FunctionDecl->BuiltinFunctionDef->CaseExp->CaseBranch->PatternVarUse)
+Warning at /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/main/java/org/abs_models/frontend/typechecker/NodeReferences.jrag:49: missing inherited equation for attribute getModifyClassModifier in class MethodModifier when being child of TraitModifyExpr (path: CoreCompilationUnit->ModuleDecl->TraitDecl->TraitModifyExpr->MethodModifier)
+Warning at /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/main/java/org/abs_models/frontend/typechecker/NodeReferences.jrag:20: missing inherited equation for attribute getDelta in class MethodModifier when being child of TraitModifyExpr (path: CoreCompilationUnit->ModuleDecl->TraitDecl->TraitModifyExpr->MethodModifier)
+Warning at /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/main/java/org/abs_models/frontend/typechecker/NodeNames.jrag:80: missing inherited equation for attribute targetQualifiedClassName in class MethodModifier when being child of TraitModifyExpr (path: CoreCompilationUnit->ModuleDecl->TraitDecl->TraitModifyExpr->MethodModifier)
+Warning at /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/main/java/org/abs_models/frontend/analyser/ControlFlow.jrag:201: missing inherited equation for attribute following in class VirtualStmt when being child of PartialFunctionDef (path: CoreCompilationUnit->ModuleDecl->PartialFunctionDecl->PartialFunctionDef->VirtualStmt), FieldDecl (path: CoreModel->CompilationUnit->DeltaDecl->AddClassModifier->ClassDecl->FieldDecl->VirtualStmt), Annotation (path: TypedVarOrFieldDecl->TypeUse->TypedAnnotation->LetExp->ParamDecl->Annotation->VirtualStmt)
+Warning at /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/main/java/org/abs_models/frontend/typechecker/NodeNames.jrag:69: missing inherited equation for attribute targetClassName in class MethodModifier when being child of TraitModifyExpr (path: CoreCompilationUnit->ModuleDecl->TraitDecl->TraitModifyExpr->MethodModifier)
+Warning at /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/main/java/org/abs_models/frontend/analyser/ControlFlow.jrag:27: missing inherited equation for attribute exit 
+Warning at /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/main/java/org/abs_models/frontend/analyser/FnAppContext.jrag:130: missing inherited equation for attribute isParamDeclImperative in class Annotation when being child of CFGEntry (path: CoreCompilationUnit->ModuleDecl->MainBlock->CFGEntry->Annotation)
+Warning at /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/main/java/org/abs_models/frontend/analyser/ControlFlow.jrag:27: missing inherited equation for attribute exit in class VirtualStmt when being child of PartialFunctionDef (path: CoreCompilationUnit->ModuleDecl->PartialFunctionDecl->PartialFunctionDef->VirtualStmt), FieldDecl (path: CoreModel->CompilationUnit->DeltaDecl->AddClassModifier->ClassDecl->FieldDecl->VirtualStmt), Annotation (path: TypedVarOrFieldDecl->TypeUse->TypedAnnotation->LetExp->ParamDecl->Annotation->VirtualStmt)
+Warning at /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/main/java/org/abs_models/frontend/analyser/ControlFlow.jrag:87: no contributions for this collection attribute. Target:CFGNode. Target attribute name:pred
+
+> Task :frontend:compileJava
+Note: /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/main/java/deadlock/analyser/Tester.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :frontend:copyErlangHtmlFiles UP-TO-DATE
+> Task :frontend:processResources UP-TO-DATE
+> Task :frontend:classes
+> Task :frontend:shadowJar
+> Task :frontend:generateTestGrammarSource NO-SOURCE
+
+> Task :frontend:compileTestJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/java/org/abs_models/backend/tests/ASTBasedABSTestRunnerGeneratorTest.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :frontend:plainJar
+> Task :frontend:processTestResources UP-TO-DATE
+> Task :frontend:testClasses
+
+> Task :frontend:test
+
+AwaitMaudeRegressionTest > reversedDurationIntervals STARTED
+
+AwaitGuardTests > [JavaBackend] > reversedDurationIntervals[JavaBackend] STARTED
+
+AwaitMaudeRegressionTest > reversedDurationIntervals PASSED
+
+AwaitMaudeRegressionTest > rationalDurationBounds STARTED
+
+AwaitMaudeRegressionTest > rationalDurationBounds PASSED
+
+AwaitMaudeRegressionTest > durationSeveralFuturesAndBooleanTogether STARTED
+
+AwaitMaudeRegressionTest > durationSeveralFuturesAndBooleanTogether PASSED
+
+AwaitMaudeRegressionTest > mutablePredicatesStayJointlyPolled STARTED
+
+AwaitMaudeRegressionTest > mutablePredicatesStayJointlyPolled PASSED
+
+AwaitMaudeRegressionTest > mergeThreeDurations STARTED
+
+AwaitGuardTests > [JavaBackend] > reversedDurationIntervals[JavaBackend] PASSED
+
+AwaitGuardTests > [JavaBackend] > rationalDurationBounds[JavaBackend] STARTED
+
+AwaitMaudeRegressionTest > mergeThreeDurations PASSED
+
+AwaitMaudeRegressionTest > capturesDurationBoundsBeforeSuspending STARTED
+
+AwaitMaudeRegressionTest > capturesDurationBoundsBeforeSuspending PASSED
+
+AwaitMaudeRegressionTest > durationFutureAndBooleanTogether STARTED
+
+AwaitGuardTests > [JavaBackend] > rationalDurationBounds[JavaBackend] PASSED
+
+AwaitGuardTests > [JavaBackend] > durationSeveralFuturesAndBooleanTogether[JavaBackend] STARTED
+
+AwaitMaudeRegressionTest > durationFutureAndBooleanTogether PASSED
+
+AwaitMaudeRegressionTest > otherCogCanWakeInsideCombinedInterval STARTED
+
+AwaitMaudeRegressionTest > otherCogCanWakeInsideCombinedInterval PASSED
+
+AwaitMaudeRegressionTest > mergeDurationIntervals STARTED
+
+AwaitGuardTests > [JavaBackend] > durationSeveralFuturesAndBooleanTogether[JavaBackend] PASSED
+
+AwaitGuardTests > [JavaBackend] > mutablePredicatesStayJointlyPolled[JavaBackend] STARTED
+
+AwaitMaudeRegressionTest > mergeDurationIntervals PASSED
+
+AwaitMaudeRegressionTest > boundExceptionOccursBeforeFirstSuspension STARTED
+
+AwaitMaudeRegressionTest > boundExceptionOccursBeforeFirstSuspension SKIPPED
+
+AwaitMaudeRegressionTest > durationStartsBeforeLocalFuture STARTED
+
+AwaitMaudeRegressionTest > durationStartsBeforeLocalFuture PASSED
+
+AwaitConcurrencyRegressionTest > ticket407_concise_await STARTED
+
+AwaitGuardTests > [JavaBackend] > mutablePredicatesStayJointlyPolled[JavaBackend] PASSED
+
+AwaitGuardTests > [JavaBackend] > mergeThreeDurations[JavaBackend] STARTED
+
+AwaitGuardTests > [JavaBackend] > mergeThreeDurations[JavaBackend] PASSED
+
+AwaitGuardTests > [JavaBackend] > capturesDurationBoundsBeforeSuspending[JavaBackend] STARTED
+
+AwaitGuardTests > [JavaBackend] > capturesDurationBoundsBeforeSuspending[JavaBackend] PASSED
+
+AwaitGuardTests > [JavaBackend] > durationFutureAndBooleanTogether[JavaBackend] STARTED
+
+AwaitConcurrencyRegressionTest > ticket407_concise_await PASSED
+
+AwaitConcurrencyRegressionTest > initBlockCOG2 STARTED
+
+AwaitGuardTests > [JavaBackend] > durationFutureAndBooleanTogether[JavaBackend] PASSED
+
+AwaitGuardTests > [JavaBackend] > otherCogCanWakeInsideCombinedInterval[JavaBackend] STARTED
+
+AwaitGuardTests > [JavaBackend] > otherCogCanWakeInsideCombinedInterval[JavaBackend] PASSED
+
+AwaitGuardTests > [JavaBackend] > mergeDurationIntervals[JavaBackend] STARTED
+
+AwaitGuardTests > [JavaBackend] > mergeDurationIntervals[JavaBackend] PASSED
+
+AwaitGuardTests > [JavaBackend] > boundExceptionOccursBeforeFirstSuspension[JavaBackend] STARTED
+
+AwaitGuardTests > [JavaBackend] > boundExceptionOccursBeforeFirstSuspension[JavaBackend] SKIPPED
+
+AwaitGuardTests > [JavaBackend] > durationStartsBeforeLocalFuture[JavaBackend] STARTED
+
+AwaitConcurrencyRegressionTest > initBlockCOG2 PASSED
+
+AwaitConcurrencyRegressionTest > initBlockCOG3 STARTED
+
+AwaitGuardTests > [JavaBackend] > durationStartsBeforeLocalFuture[JavaBackend] PASSED
+
+AwaitGuardTests > [JavaBackend seed=1] > reversedDurationIntervals[JavaBackend seed=1] STARTED
+
+AwaitGuardTests > [JavaBackend seed=1] > reversedDurationIntervals[JavaBackend seed=1] SKIPPED
+
+AwaitGuardTests > [JavaBackend seed=1] > rationalDurationBounds[JavaBackend seed=1] STARTED
+
+AwaitGuardTests > [JavaBackend seed=1] > rationalDurationBounds[JavaBackend seed=1] SKIPPED
+
+AwaitGuardTests > [JavaBackend seed=1] > durationSeveralFuturesAndBooleanTogether[JavaBackend seed=1] STARTED
+
+AwaitGuardTests > [JavaBackend seed=1] > durationSeveralFuturesAndBooleanTogether[JavaBackend seed=1] SKIPPED
+
+AwaitGuardTests > [JavaBackend seed=1] > mutablePredicatesStayJointlyPolled[JavaBackend seed=1] STARTED
+
+AwaitGuardTests > [JavaBackend seed=1] > mutablePredicatesStayJointlyPolled[JavaBackend seed=1] SKIPPED
+
+AwaitGuardTests > [JavaBackend seed=1] > mergeThreeDurations[JavaBackend seed=1] STARTED
+
+AwaitGuardTests > [JavaBackend seed=1] > mergeThreeDurations[JavaBackend seed=1] SKIPPED
+
+AwaitGuardTests > [JavaBackend seed=1] > capturesDurationBoundsBeforeSuspending[JavaBackend seed=1] STARTED
+
+AwaitGuardTests > [JavaBackend seed=1] > capturesDurationBoundsBeforeSuspending[JavaBackend seed=1] SKIPPED
+
+AwaitGuardTests > [JavaBackend seed=1] > durationFutureAndBooleanTogether[JavaBackend seed=1] STARTED
+
+AwaitGuardTests > [JavaBackend seed=1] > durationFutureAndBooleanTogether[JavaBackend seed=1] SKIPPED
+
+AwaitGuardTests > [JavaBackend seed=1] > otherCogCanWakeInsideCombinedInterval[JavaBackend seed=1] STARTED
+
+AwaitGuardTests > [JavaBackend seed=1] > otherCogCanWakeInsideCombinedInterval[JavaBackend seed=1] SKIPPED
+
+AwaitGuardTests > [JavaBackend seed=1] > mergeDurationIntervals[JavaBackend seed=1] STARTED
+
+AwaitGuardTests > [JavaBackend seed=1] > mergeDurationIntervals[JavaBackend seed=1] SKIPPED
+
+AwaitGuardTests > [JavaBackend seed=1] > boundExceptionOccursBeforeFirstSuspension[JavaBackend seed=1] STARTED
+
+AwaitGuardTests > [JavaBackend seed=1] > boundExceptionOccursBeforeFirstSuspension[JavaBackend seed=1] SKIPPED
+
+AwaitGuardTests > [JavaBackend seed=1] > durationStartsBeforeLocalFuture[JavaBackend seed=1] STARTED
+
+AwaitGuardTests > [JavaBackend seed=1] > durationStartsBeforeLocalFuture[JavaBackend seed=1] SKIPPED
+
+AwaitGuardTests > [Erlang] > reversedDurationIntervals[Erlang] STARTED
+
+AwaitConcurrencyRegressionTest > initBlockCOG3 PASSED
+
+AwaitConcurrencyRegressionTest > asyncCall STARTED
+
+AwaitGuardTests > [Erlang] > reversedDurationIntervals[Erlang] PASSED
+
+AwaitGuardTests > [Erlang] > rationalDurationBounds[Erlang] STARTED
+
+AwaitConcurrencyRegressionTest > asyncCall PASSED
+
+AwaitConcurrencyRegressionTest > bug438 STARTED
+
+AwaitGuardTests > [Erlang] > rationalDurationBounds[Erlang] PASSED
+
+AwaitGuardTests > [Erlang] > durationSeveralFuturesAndBooleanTogether[Erlang] STARTED
+
+AwaitConcurrencyRegressionTest > bug438 PASSED
+
+AwaitConcurrencyRegressionTest > threeFutureGuard STARTED
+
+AwaitGuardTests > [Erlang] > durationSeveralFuturesAndBooleanTogether[Erlang] PASSED
+
+AwaitGuardTests > [Erlang] > mutablePredicatesStayJointlyPolled[Erlang] STARTED
+
+AwaitConcurrencyRegressionTest > threeFutureGuard PASSED
+
+AwaitConcurrencyRegressionTest > futGet STARTED
+
+AwaitGuardTests > [Erlang] > mutablePredicatesStayJointlyPolled[Erlang] PASSED
+
+AwaitGuardTests > [Erlang] > mergeThreeDurations[Erlang] STARTED
+
+AwaitConcurrencyRegressionTest > futGet PASSED
+
+AwaitConcurrencyRegressionTest > runMethodCOG STARTED
+
+AwaitGuardTests > [Erlang] > mergeThreeDurations[Erlang] PASSED
+
+AwaitGuardTests > [Erlang] > capturesDurationBoundsBeforeSuspending[Erlang] STARTED
+
+AwaitConcurrencyRegressionTest > runMethodCOG PASSED
+
+AwaitConcurrencyRegressionTest > booleanGuard STARTED
+
+AwaitGuardTests > [Erlang] > capturesDurationBoundsBeforeSuspending[Erlang] PASSED
+
+AwaitGuardTests > [Erlang] > durationFutureAndBooleanTogether[Erlang] STARTED
+
+AwaitConcurrencyRegressionTest > booleanGuard PASSED
+
+AwaitConcurrencyRegressionTest > twoFutureGuard STARTED
+
+AwaitGuardTests > [Erlang] > durationFutureAndBooleanTogether[Erlang] PASSED
+
+AwaitGuardTests > [Erlang] > otherCogCanWakeInsideCombinedInterval[Erlang] STARTED
+
+AwaitConcurrencyRegressionTest > twoFutureGuard PASSED
+
+AwaitConcurrencyRegressionTest > futureAsParameter STARTED
+
+AwaitGuardTests > [Erlang] > otherCogCanWakeInsideCombinedInterval[Erlang] PASSED
+
+AwaitGuardTests > [Erlang] > mergeDurationIntervals[Erlang] STARTED
+
+AwaitConcurrencyRegressionTest > futureAsParameter PASSED
+
+AwaitConcurrencyRegressionTest > futureReturnCallResult STARTED
+
+AwaitGuardTests > [Erlang] > mergeDurationIntervals[Erlang] PASSED
+
+AwaitGuardTests > [Erlang] > boundExceptionOccursBeforeFirstSuspension[Erlang] STARTED
+
+AwaitConcurrencyRegressionTest > futureReturnCallResult PASSED
+
+AwaitConcurrencyRegressionTest > futAwaitAndGet STARTED
+
+AwaitGuardTests > [Erlang] > boundExceptionOccursBeforeFirstSuspension[Erlang] PASSED
+
+AwaitGuardTests > [Erlang] > durationStartsBeforeLocalFuture[Erlang] STARTED
+
+AwaitConcurrencyRegressionTest > futAwaitAndGet PASSED
+
+AwaitConcurrencyRegressionTest > await_field_future STARTED
+
+AwaitGuardTests > [Erlang] > durationStartsBeforeLocalFuture[Erlang] PASSED
+
+AwaitJavaTimeRegressionTest > no_time_advance1 STARTED
+
+AwaitJavaTimeRegressionTest > no_time_advance1 PASSED
+
+AwaitJavaTimeRegressionTest > time_advance_future_get STARTED
+
+AwaitConcurrencyRegressionTest > await_field_future PASSED
+
+AwaitConcurrencyRegressionTest > assertionFails STARTED
+
+AwaitJavaTimeRegressionTest > time_advance_future_get PASSED
+
+AwaitJavaTimeRegressionTest > time_advance_multiple_await1 STARTED
+
+AwaitJavaTimeRegressionTest > time_advance_multiple_await1 PASSED
+
+AwaitJavaTimeRegressionTest > time_advance_multiple_await2 STARTED
+
+AwaitJavaTimeRegressionTest > time_advance_multiple_await2 PASSED
+
+AwaitJavaTimeRegressionTest > duration1 STARTED
+
+AwaitConcurrencyRegressionTest > assertionFails STANDARD_OUT
+    Assertion failure at <unknown file>:5
+    Uncaught AssertionFailException in method m and no recovery block in class definition, killing object BackendTest.C:<0.92.0>-1
+    stacktrace: [{class_BackendTest_C,m_m,2,
+                     [{file,
+                          "/tmp/erlangtest16639430807402831600/absmodel/src/class_BackendTest_C.erl"},
+                      {line,61}]},
+                 {async_call_task,start,1,
+                     [{file,
+                          "/tmp/erlangtest16639430807402831600/absmodel/src/async_call_task.erl"},
+                      {line,27}]},
+                 {task,init,6,
+                     [{file,
+                          "/tmp/erlangtest16639430807402831600/absmodel/src/task.erl"},
+                      {line,37}]}]
+    Runtime terminating during boot (dataAssertionFailException)
+
+
+
+    Crash dump is being written to: erl_crash.dump...done
+
+
+
+AwaitConcurrencyRegressionTest > assertionFails PASSED
+
+AwaitConcurrencyRegressionTest > initBlockCOG STARTED
+
+AwaitJavaTimeRegressionTest > duration1 PASSED
+
+AwaitJavaTimeRegressionTest > deadline1 STARTED
+
+AwaitJavaTimeRegressionTest > deadline1 PASSED
+
+AwaitJavaTimeRegressionTest > resource_causes_time_advance2 STARTED
+
+AwaitConcurrencyRegressionTest > initBlockCOG PASSED
+
+AwaitConcurrencyRegressionTest > futureReturnValue STARTED
+
+AwaitJavaTimeRegressionTest > resource_causes_time_advance2 PASSED
+
+AwaitJavaTimeRegressionTest > cost_on_methodcall STARTED
+
+AwaitJavaTimeRegressionTest > cost_on_methodcall PASSED
+
+AwaitJavaTimeRegressionTest > bug274 STARTED
+
+AwaitJavaTimeRegressionTest > bug274 PASSED
+
+AwaitJavaTimeRegressionTest > bug276 STARTED
+
+AwaitConcurrencyRegressionTest > futureReturnValue PASSED
+
+AwaitConcurrencyRegressionTest > futGetDeadlock STARTED
+
+AwaitJavaTimeRegressionTest > bug276 PASSED
+
+AwaitJavaTimeRegressionTest > scheduler_deadline STARTED
+
+AwaitJavaTimeRegressionTest > scheduler_deadline SKIPPED
+
+AwaitJavaTimeRegressionTest > costStmtBug160 STARTED
+
+AwaitJavaTimeRegressionTest > costStmtBug160 PASSED
+
+AwaitJavaTimeRegressionTest > dc_in_main STARTED
+
+AwaitJavaTimeRegressionTest > dc_in_main PASSED
+
+AwaitJavaTimeRegressionTest > ticket258 STARTED
+
+AwaitJavaTimeRegressionTest > ticket258 PASSED
+
+AwaitJavaTimeRegressionTest > resource_and_methods STARTED
+
+AwaitJavaTimeRegressionTest > resource_and_methods PASSED
+
+AwaitJavaTimeRegressionTest > block_vs_await_time_advance STARTED
+
+AwaitJavaTimeRegressionTest > block_vs_await_time_advance PASSED
+
+AwaitJavaTimeRegressionTest > deadline1_1arg STARTED
+
+AwaitJavaTimeRegressionTest > deadline1_1arg PASSED
+
+AwaitJavaTimeRegressionTest > scheduler_fields STARTED
+
+AwaitJavaTimeRegressionTest > scheduler_fields SKIPPED
+
+AwaitJavaTimeRegressionTest > resource_causes_time_advance STARTED
+
+AwaitJavaTimeRegressionTest > resource_causes_time_advance PASSED
+
+AwaitJavaTimeRegressionTest > resource_accounting STARTED
+
+AwaitJavaTimeRegressionTest > resource_accounting PASSED
+
+AwaitJavaTimeRegressionTest > scheduler_fields2 STARTED
+
+AwaitJavaTimeRegressionTest > scheduler_fields2 SKIPPED
+
+AwaitJavaTimeRegressionTest > resource_and_time_advance2 STARTED
+
+AwaitJavaTimeRegressionTest > resource_and_time_advance2 PASSED
+
+AwaitJavaTimeRegressionTest > time_advance_multiple_duration STARTED
+
+AwaitJavaTimeRegressionTest > time_advance_multiple_duration PASSED
+
+WeakValueHashMapTest > snapshotPinsTheValueItRead STARTED
+
+WeakValueHashMapTest > snapshotPinsTheValueItRead PASSED
+
+WeakValueHashMapTest > valuesOmitClearedButNotEnqueuedValue STARTED
+
+WeakValueHashMapTest > valuesOmitClearedButNotEnqueuedValue PASSED
+
+WeakValueHashMapTest > queuedCurrentReferenceIsRemoved STARTED
+
+WeakValueHashMapTest > queuedCurrentReferenceIsRemoved PASSED
+
+WeakValueHashMapTest > staleQueuedReferenceCannotRemoveReplacement STARTED
+
+WeakValueHashMapTest > staleQueuedReferenceCannotRemoveReplacement PASSED
+
+WeakValueHashMapTest > immutableSnapshotOmitsClearedButNotEnqueuedValue STARTED
+
+WeakValueHashMapTest > immutableSnapshotOmitsClearedButNotEnqueuedValue PASSED
+
+FreeVarTest > asyncCallExp STARTED
+
+FreeVarTest > asyncCallExp PASSED
+
+FreeVarTest > getExp STARTED
+
+FreeVarTest > getExp PASSED
+
+FreeVarTest > ifExpr STARTED
+
+FreeVarTest > ifExpr PASSED
+
+FreeVarTest > letExp STARTED
+
+FreeVarTest > letExp PASSED
+
+FreeVarTest > newExp STARTED
+
+FreeVarTest > newExp PASSED
+
+FreeVarTest > binaryExp STARTED
+
+FreeVarTest > binaryExp PASSED
+
+FreeVarTest > fieldUse STARTED
+
+FreeVarTest > fieldUse PASSED
+
+FreeVarTest > binaryExp2 STARTED
+
+FreeVarTest > binaryExp2 PASSED
+
+FreeVarTest > binaryExp3 STARTED
+
+FreeVarTest > binaryExp3 PASSED
+
+FreeVarTest > varUseExp STARTED
+
+FreeVarTest > varUseExp PASSED
+
+FreeVarTest > unaryExp STARTED
+
+FreeVarTest > unaryExp PASSED
+
+FreeVarTest > parFnAppAnonymousFunction STARTED
+
+FreeVarTest > parFnAppAnonymousFunction PASSED
+
+FreeVarTest > callExp2 STARTED
+
+FreeVarTest > callExp2 PASSED
+
+FreeVarTest > letExp2 STARTED
+
+FreeVarTest > letExp2 PASSED
+
+FreeVarTest > letExp3 STARTED
+
+FreeVarTest > letExp3 PASSED
+
+FreeVarTest > letExp4 STARTED
+
+FreeVarTest > letExp4 PASSED
+
+FreeVarTest > fnApp STARTED
+
+FreeVarTest > fnApp PASSED
+
+FreeVarTest > listLiteral STARTED
+
+FreeVarTest > listLiteral PASSED
+
+FreeVarTest > callExp STARTED
+
+FreeVarTest > callExp PASSED
+
+FreeVarTest > caseExp STARTED
+
+FreeVarTest > caseExp PASSED
+
+FreeVarTest > parFnApp STARTED
+
+FreeVarTest > parFnApp PASSED
+
+FreeVarTest > constructorApp STARTED
+
+FreeVarTest > constructorApp PASSED
+
+FreeVarTest > dataConstrExp STARTED
+
+FreeVarTest > dataConstrExp PASSED
+
+OtherAnalysisTests > fullcopyTest STARTED
+
+OtherAnalysisTests > fullcopyTest PASSED
+
+OtherAnalysisTests > bug184 STARTED
+
+OtherAnalysisTests > bug184 PASSED
+
+OtherAnalysisTests > fullcopyTest1 STARTED
+
+OtherAnalysisTests > fullcopyTest1 PASSED
+
+OtherAnalysisTests > fullcopyTest2 STARTED
+
+OtherAnalysisTests > fullcopyTest2 PASSED
+
+OtherAnalysisTests > atomicTestFail1 STARTED
+
+OtherAnalysisTests > atomicTestFail1 PASSED
+
+OtherAnalysisTests > atomicTestFail2 STARTED
+
+OtherAnalysisTests > atomicTestFail2 PASSED
+
+OtherAnalysisTests > atomicTestFail3 STARTED
+
+OtherAnalysisTests > atomicTestFail3 PASSED
+
+OtherAnalysisTests > countCOG STARTED
+
+OtherAnalysisTests > countCOG PASSED
+
+OtherAnalysisTests > testContext1 STARTED
+
+OtherAnalysisTests > testContext1 PASSED
+
+OtherAnalysisTests > finalTest STARTED
+
+OtherAnalysisTests > finalTest PASSED
+
+OtherAnalysisTests > awaitRewriteDecl1 STARTED
+
+OtherAnalysisTests > awaitRewriteDecl1 PASSED
+
+OtherAnalysisTests > awaitRewriteDecl2 STARTED
+
+OtherAnalysisTests > awaitRewriteDecl2 PASSED
+
+OtherAnalysisTests > awaitRewriteTwice STARTED
+
+OtherAnalysisTests > awaitRewriteTwice PASSED
+
+OtherAnalysisTests > foreachRewriteEmptyListLiteral STARTED
+
+OtherAnalysisTests > foreachRewriteEmptyListLiteral PASSED
+
+OtherAnalysisTests > awaitRewriteModule1 STARTED
+
+OtherAnalysisTests > awaitRewriteModule1 PASSED
+
+OtherAnalysisTests > atomicTestOk1 STARTED
+
+OtherAnalysisTests > atomicTestOk1 PASSED
+
+OtherAnalysisTests > atomicTestOk2 STARTED
+
+OtherAnalysisTests > atomicTestOk2 PASSED
+
+AddImportsTest > addExport STARTED
+
+AddImportsTest > addExport PASSED
+
+AddImportsTest > addImport STARTED
+
+AddImportsTest > addImport PASSED
+
+AddRemoveModifyClassesTest > addClass STARTED
+
+AddRemoveModifyClassesTest > addClass PASSED
+
+AddRemoveModifyClassesTest > addField STARTED
+
+AddRemoveModifyClassesTest > addField PASSED
+
+AddRemoveModifyClassesTest > modifyField STARTED
+
+AddRemoveModifyClassesTest > modifyField PASSED
+
+AddRemoveModifyClassesTest > removeMethod STARTED
+
+AddRemoveModifyClassesTest > removeMethod PASSED
+
+AddRemoveModifyClassesTest > removeClass STARTED
+
+AddRemoveModifyClassesTest > removeClass PASSED
+
+AddRemoveModifyClassesTest > removeField STARTED
+
+AddRemoveModifyClassesTest > removeField PASSED
+
+AddRemoveModifyClassesTest > addMethod STARTED
+
+AddRemoveModifyClassesTest > addMethod PASSED
+
+AddRemoveModifyClassesTest > modifyMethod STARTED
+
+AddRemoveModifyClassesTest > modifyMethod PASSED
+
+DeltaAddFunctionalTest > addFun STARTED
+
+DeltaAddFunctionalTest > addFun PASSED
+
+DeltaAddFunctionalTest > addDataType STARTED
+
+DeltaAddFunctionalTest > addDataType PASSED
+
+DeltaAddFunctionalTest > addTypeSyn STARTED
+
+DeltaAddFunctionalTest > addTypeSyn PASSED
+
+DeltaAttributesIntegerTest > [0] > passIntegerFeatureAttribute[0] STARTED
+
+DeltaAttributesIntegerTest > [0] > passIntegerFeatureAttribute[0] PASSED
+
+DeltaAttributesIntegerTest > [1] > passIntegerFeatureAttribute[1] STARTED
+
+DeltaAttributesIntegerTest > [1] > passIntegerFeatureAttribute[1] PASSED
+
+DeltaOrderingTest > circularOrder1 STARTED
+
+DeltaOrderingTest > circularOrder1 PASSED
+
+DeltaOrderingTest > circularOrder2 STARTED
+
+DeltaOrderingTest > circularOrder2 PASSED
+
+DeltaOrderingTest > properSorting1 STARTED
+
+DeltaOrderingTest > properSorting1 PASSED
+
+DeltaOrderingTest > properSorting9 STARTED
+
+DeltaOrderingTest > properSorting9 PASSED
+
+DeltaSyntax > deltaUses STARTED
+
+DeltaSyntax > deltaUses PASSED
+
+DeltaSyntax > delta STARTED
+
+DeltaSyntax > delta PASSED
+
+DeltaTrieTest > trieContent STARTED
+
+DeltaTrieTest > trieContent PASSED
+
+DeltaTrieTest > trieStructure1 STARTED
+
+DeltaTrieTest > trieStructure1 PASSED
+
+DeltaTrieTest > trieStructure2 STARTED
+
+DeltaTrieTest > trieStructure2 PASSED
+
+OriginalCallTest > multipleCallsToSameMethod STARTED
+
+OriginalCallTest > multipleCallsToSameMethod PASSED
+
+OriginalCallTest > oneDeltaMultipleCalls STARTED
+
+OriginalCallTest > oneDeltaMultipleCalls PASSED
+
+OriginalCallTest > targetedOriginalNotFound STARTED
+
+OriginalCallTest > targetedOriginalNotFound PASSED
+
+OriginalCallTest > multipleTargetedOriginalCalls2 STARTED
+
+OriginalCallTest > multipleTargetedOriginalCalls2 PASSED
+
+OriginalCallTest > originalNotFound STARTED
+
+OriginalCallTest > originalNotFound PASSED
+
+OriginalCallTest > targetedDeltaNotYetApplied STARTED
+
+OriginalCallTest > targetedDeltaNotYetApplied PASSED
+
+OriginalCallTest > targetedAndUntargetedOriginalCall STARTED
+
+OriginalCallTest > targetedAndUntargetedOriginalCall PASSED
+
+OriginalCallTest > targetedOriginalCall STARTED
+
+OriginalCallTest > targetedOriginalCall PASSED
+
+OriginalCallTest > multipleTargetedOriginalCalls STARTED
+
+OriginalCallTest > multipleTargetedOriginalCalls PASSED
+
+OriginalCallTest > originalCall2 STARTED
+
+OriginalCallTest > originalCall2 PASSED
+
+OriginalCallTest > originalCall3 STARTED
+
+OriginalCallTest > originalCall3 PASSED
+
+OriginalCallTest > originalCall STARTED
+
+OriginalCallTest > originalCall PASSED
+
+ProductLineTypeAnalysisTest > wellFormedProductLine1 STARTED
+
+ProductLineTypeAnalysisTest > wellFormedProductLine1 PASSED
+
+ProductLineTypeAnalysisTest > wellFormedProductLine2 STARTED
+
+ProductLineTypeAnalysisTest > wellFormedProductLine2 PASSED
+
+ProductLineTypeAnalysisTest > stronglyUnambiguousProductLine1 STARTED
+
+ProductLineTypeAnalysisTest > stronglyUnambiguousProductLine1 PASSED
+
+ProductLineTypeAnalysisTest > stronglyUnambiguousProductLine2 STARTED
+
+ProductLineTypeAnalysisTest > stronglyUnambiguousProductLine2 PASSED
+
+ProductLineTypeAnalysisTest > stronglyUnambiguousProductLine3 STARTED
+
+ProductLineTypeAnalysisTest > stronglyUnambiguousProductLine3 PASSED
+
+ProductLineTypeAnalysisTest > stronglyUnambiguousProductLine4 STARTED
+
+ProductLineTypeAnalysisTest > stronglyUnambiguousProductLine4 PASSED
+
+ProductLineTypeAnalysisTest > stronglyUnambiguousProductLine5 STARTED
+
+ProductLineTypeAnalysisTest > stronglyUnambiguousProductLine5 STANDARD_OUT
+    3 ambiguity due to D2<>D1
+
+ProductLineTypeAnalysisTest > stronglyUnambiguousProductLine5 PASSED
+
+ProductLineTypeAnalysisTest > stronglyUnambiguousProductLine6 STARTED
+
+ProductLineTypeAnalysisTest > stronglyUnambiguousProductLine6 STANDARD_OUT
+    3 ambiguity due to D2<>D1
+    3 ambiguity due to D3<>D1
+
+ProductLineTypeAnalysisTest > stronglyUnambiguousProductLine6 PASSED
+
+ProductLineTypeAnalysisTest > stronglyUnambiguousProductLinePerformance STARTED
+
+ProductLineTypeAnalysisTest > stronglyUnambiguousProductLinePerformance PASSED
+
+SourceCodePositionTest > test STARTED
+
+SourceCodePositionTest > test STANDARD_ERROR
+    /tmp/junit11442524905503841769/core.abs:1:0:Warning: no main block found.
+    module M;class C0 { Unit m() {} }
+    ^
+
+SourceCodePositionTest > test PASSED
+
+TraitTest > modifyTwiceExistingMethod STARTED
+
+TraitTest > modifyTwiceExistingMethod PASSED
+
+TraitTest > sameTraitNameDifferentModules STARTED
+
+TraitTest > sameTraitNameDifferentModules PASSED
+
+TraitTest > collapseTest2 STARTED
+
+TraitTest > collapseTest2 PASSED
+
+TraitTest > collapseTest3 STARTED
+
+TraitTest > collapseTest3 PASSED
+
+TraitTest > removeExistingMethodInClassSucc STARTED
+
+TraitTest > removeExistingMethodInClassSucc PASSED
+
+TraitTest > multipleNameResolveSteps STARTED
+
+TraitTest > multipleNameResolveSteps PASSED
+
+TraitTest > modifyNonExistingMethods STARTED
+
+TraitTest > modifyNonExistingMethods PASSED
+
+TraitTest > addRemoveModifyMethod STARTED
+
+TraitTest > addRemoveModifyMethod PASSED
+
+TraitTest > modifyExistingMethod STARTED
+
+TraitTest > modifyExistingMethod PASSED
+
+TraitTest > removeInClass STARTED
+
+TraitTest > removeInClass PASSED
+
+TraitTest > addRemoveModifierAtRuntime STARTED
+
+TraitTest > addRemoveModifierAtRuntime PASSED
+
+TraitTest > modifyTwiceTwoTraitsExistingMethod STARTED
+
+TraitTest > modifyTwiceTwoTraitsExistingMethod PASSED
+
+TraitTest > addMethod STARTED
+
+TraitTest > addMethod PASSED
+
+TraitTest > addAndModifyExistingMethodInTwoClasses STARTED
+
+TraitTest > addAndModifyExistingMethodInTwoClasses PASSED
+
+TraitTest > removeSetFromDelta STARTED
+
+TraitTest > removeSetFromDelta PASSED
+
+TraitTest > circularTraitsMultiMod STARTED
+
+TraitTest > circularTraitsMultiMod PASSED
+
+TraitTest > addAndModifyExistingMethod STARTED
+
+TraitTest > addAndModifyExistingMethod PASSED
+
+TraitTest > resolveTest2 STARTED
+
+TraitTest > resolveTest2 PASSED
+
+TraitTest > resolveTest3 STARTED
+
+TraitTest > resolveTest3 PASSED
+
+TraitTest > resolveTest4 STARTED
+
+TraitTest > resolveTest4 PASSED
+
+TraitTest > removeNonExistingMethodInTrait STARTED
+
+TraitTest > removeNonExistingMethodInTrait PASSED
+
+TraitTest > frameTest STARTED
+
+TraitTest > frameTest PASSED
+
+TraitTest > addSameMethodsTwice STARTED
+
+TraitTest > addSameMethodsTwice PASSED
+
+TraitTest > removeInClassVsRemoveInTrait STARTED
+
+TraitTest > removeInClassVsRemoveInTrait PASSED
+
+TraitTest > addModifyRemoveMethod STARTED
+
+TraitTest > addModifyRemoveMethod PASSED
+
+TraitTest > removeExistingMethodSetInClassSucc STARTED
+
+TraitTest > removeExistingMethodSetInClassSucc PASSED
+
+TraitTest > addAddModifierAtRuntimeBackComp STARTED
+
+TraitTest > addAddModifierAtRuntimeBackComp PASSED
+
+TraitTest > circularTraits1 STARTED
+
+TraitTest > circularTraits1 PASSED
+
+TraitTest > addTwoMethods STARTED
+
+TraitTest > addTwoMethods PASSED
+
+TraitTest > addMethodWithImportedTrait STARTED
+
+TraitTest > addMethodWithImportedTrait PASSED
+
+TraitTest > addModifyModifierAtRuntimeBackComp STARTED
+
+TraitTest > addModifyModifierAtRuntimeBackComp PASSED
+
+TraitTest > collapseTest STARTED
+
+TraitTest > collapseTest PASSED
+
+TraitTest > removeExistingMethodInTrait STARTED
+
+TraitTest > removeExistingMethodInTrait PASSED
+
+TraitTest > addAndRemoveExistingMethod STARTED
+
+TraitTest > addAndRemoveExistingMethod PASSED
+
+TraitTest > resolveTest STARTED
+
+TraitTest > resolveTest PASSED
+
+TraitTest > originalCallMethod STARTED
+
+TraitTest > originalCallMethod PASSED
+
+FeatureModel > minimalFMwithProduct STARTED
+
+FeatureModel > minimalFMwithProduct PASSED
+
+FeatureModel > attributeUnbounded2 STARTED
+
+FeatureModel > attributeUnbounded2 PASSED
+
+FeatureModel > attributeBounded STARTED
+
+FeatureModel > attributeBounded PASSED
+
+FeatureModel > minimalFM STARTED
+
+FeatureModel > minimalFM PASSED
+
+FeatureModel > attributeUnbounded STARTED
+
+FeatureModel > attributeUnbounded PASSED
+
+ParametricPartialFunctionTest > boundParametricDataTypeReturnType STARTED
+
+ParametricPartialFunctionTest > boundParametricDataTypeReturnType PASSED
+
+ParametricPartialFunctionTest > multipleFunctionsExpectingDifferentTypeParam STARTED
+
+ParametricPartialFunctionTest > multipleFunctionsExpectingDifferentTypeParam PASSED
+
+ParametricPartialFunctionTest > nestedParametricReturnType STARTED
+
+ParametricPartialFunctionTest > nestedParametricReturnType PASSED
+
+ParametricPartialFunctionTest > unboundParametricDataTypeReturnType STARTED
+
+ParametricPartialFunctionTest > unboundParametricDataTypeReturnType PASSED
+
+ParametricPartialFunctionTest > simpleReturnType STARTED
+
+ParametricPartialFunctionTest > simpleReturnType PASSED
+
+PartialFunctionTest > noMaudeCodeGenerated STARTED
+
+PartialFunctionTest > noMaudeCodeGenerated PASSED
+
+PartialFunctionTest > noErlangCodeGenerated STARTED
+
+PartialFunctionTest > noErlangCodeGenerated PASSED
+
+PartialFunctionTest > definitionContainsParFnApp STARTED
+
+PartialFunctionTest > definitionContainsParFnApp PASSED
+
+PartialFunctionTest > functionCorrectlyExpanded STARTED
+
+PartialFunctionTest > functionCorrectlyExpanded PASSED
+
+PartialFunctionTest > unusedFunctionNotRemoved STARTED
+
+PartialFunctionTest > unusedFunctionNotRemoved PASSED
+
+PartialFunctionTest > prettyPrintImplemented STARTED
+
+PartialFunctionTest > prettyPrintImplemented PASSED
+
+PartialFunctionTest > noJavaCodeGenerated STARTED
+
+PartialFunctionTest > noJavaCodeGenerated PASSED
+
+PartialFunctionTest > noDynamicJavaCodeGenerated STARTED
+
+PartialFunctionTest > noDynamicJavaCodeGenerated PASSED
+
+PartialFunctionTest > passFuncParam STARTED
+
+PartialFunctionTest > passFuncParam PASSED
+
+PartialFunctionTest > noPrologCodeGenerated STARTED
+
+PartialFunctionTest > noPrologCodeGenerated PASSED
+
+BackPositionTest > testDeltaClause STARTED
+
+BackPositionTest > testDeltaClause PASSED
+
+BackPositionTest > testEndLine STARTED
+
+BackPositionTest > testEndLine PASSED
+
+BackPositionTest > testFuncDef STARTED
+
+BackPositionTest > testFuncDef PASSED
+
+BackPositionTest > testListFunction STARTED
+
+BackPositionTest > testListFunction PASSED
+
+BackPositionTest > test1 STARTED
+
+BackPositionTest > test1 PASSED
+
+BackPositionTest > test2 STARTED
+
+BackPositionTest > test2 PASSED
+
+BackPositionTest > test3 STARTED
+
+BackPositionTest > test3 PASSED
+
+BackPositionTest > test4 STARTED
+
+BackPositionTest > test4 PASSED
+
+BackPositionTest > test5 STARTED
+
+BackPositionTest > test5 PASSED
+
+BackPositionTest > test6 STARTED
+
+BackPositionTest > test6 PASSED
+
+BackPositionTest > testMainBlock STARTED
+
+BackPositionTest > testMainBlock PASSED
+
+BackPositionTest > testDeltaId STARTED
+
+BackPositionTest > testDeltaId PASSED
+
+BackPositionTest > testSourcePosLoop STARTED
+
+BackPositionTest > testSourcePosLoop PASSED
+
+BackPositionTest > testString STARTED
+
+BackPositionTest > testString PASSED
+
+BackPositionTest > testString2 STARTED
+
+BackPositionTest > testString2 PASSED
+
+ParserTest > testParametricDatatypeDecl STARTED
+
+ParserTest > testParametricDatatypeDecl PASSED
+
+ParserTest > multipleAnonymousFunctions STARTED
+
+ParserTest > multipleAnonymousFunctions PASSED
+
+ParserTest > testStmtList STARTED
+
+ParserTest > testStmtList PASSED
+
+ParserTest > testEmptyBlock STARTED
+
+ParserTest > testEmptyBlock PASSED
+
+ParserTest > testAnnotations STARTED
+
+ParserTest > testAnnotations PASSED
+
+ParserTest > partialFunctionDecl STARTED
+
+ParserTest > partialFunctionDecl PASSED
+
+ParserTest > anonymousFunction STARTED
+
+ParserTest > anonymousFunction PASSED
+
+ParserTest > testStmts STARTED
+
+ParserTest > testStmts PASSED
+
+ParserTest > testProg STARTED
+
+ParserTest > testProg PASSED
+
+ParserTest > moduleDeclQualName STARTED
+
+ParserTest > moduleDeclQualName PASSED
+
+ParserTest > dataTypeSelectors STARTED
+
+ParserTest > dataTypeSelectors PASSED
+
+ParserTest > testOtherStmts STARTED
+
+ParserTest > testOtherStmts PASSED
+
+ParserTest > exportSimple STARTED
+
+ParserTest > exportSimple PASSED
+
+ParserTest > importFromList STARTED
+
+ParserTest > importFromList PASSED
+
+ParserTest > testControlStmts STARTED
+
+ParserTest > testControlStmts PASSED
+
+ParserTest > callPartialFunctionInvalidParams STARTED
+
+ParserTest > callPartialFunctionInvalidParams PASSED
+
+ParserTest > ticket203 STARTED
+
+ParserTest > ticket203 PASSED
+
+ParserTest > ticket238 STARTED
+
+ParserTest > ticket238 PASSED
+
+ParserTest > ticket267 STARTED
+
+ParserTest > ticket267 PASSED
+
+ParserTest > anonymousFunctionFreeVarsInList STARTED
+
+ParserTest > anonymousFunctionFreeVarsInList PASSED
+
+ParserTest > ifExp STARTED
+
+ParserTest > ifExp PASSED
+
+ParserTest > entry_deltadecl STARTED
+
+ParserTest > entry_deltadecl PASSED
+
+ParserTest > exportList STARTED
+
+ParserTest > exportList PASSED
+
+ParserTest > exportQual STARTED
+
+ParserTest > exportQual PASSED
+
+ParserTest > exportStar STARTED
+
+ParserTest > exportStar PASSED
+
+ParserTest > anonymousFunctionNoParamBraces STARTED
+
+ParserTest > anonymousFunctionNoParamBraces PASSED
+
+ParserTest > callPartialFunction STARTED
+
+ParserTest > callPartialFunction PASSED
+
+ParserTest > testComment STARTED
+
+ParserTest > testComment PASSED
+
+ParserTest > testStmtBlock STARTED
+
+ParserTest > testStmtBlock PASSED
+
+ParserTest > testClassDecl STARTED
+
+ParserTest > testClassDecl PASSED
+
+ParserTest > testAwaitStmts STARTED
+
+ParserTest > testAwaitStmts PASSED
+
+ParserTest > testFunctionDecl STARTED
+
+ParserTest > testFunctionDecl PASSED
+
+ParserTest > partialFunctionInvalidParameterSymbols STARTED
+
+ParserTest > partialFunctionInvalidParameterSymbols PASSED
+
+ParserTest > partialFunctionTypedFunctionParameter STARTED
+
+ParserTest > partialFunctionTypedFunctionParameter PASSED
+
+ParserTest > testAssignStmts STARTED
+
+ParserTest > testAssignStmts PASSED
+
+ParserTest > testBuiltinFunctionDecl STARTED
+
+ParserTest > testBuiltinFunctionDecl PASSED
+
+ParserTest > testParametricFunctionDecl STARTED
+
+ParserTest > testParametricFunctionDecl PASSED
+
+ParserTest > testIfDecl STARTED
+
+ParserTest > testIfDecl PASSED
+
+ParserTest > testTraitDecl STARTED
+
+ParserTest > testTraitDecl PASSED
+
+ParserTest > testDatatypeDecl STARTED
+
+ParserTest > testDatatypeDecl PASSED
+
+ParserTest > testNAryConstructors STARTED
+
+ParserTest > testNAryConstructors PASSED
+
+ParserTest > testNothing STARTED
+
+ParserTest > testNothing PASSED
+
+ParserTest > importStarFrom STARTED
+
+ParserTest > importStarFrom PASSED
+
+ParserTest > parametricPartialFunctionDecl STARTED
+
+ParserTest > parametricPartialFunctionDecl PASSED
+
+ParserTest > importFrom STARTED
+
+ParserTest > importFrom PASSED
+
+ParserTest > importQual STARTED
+
+ParserTest > importQual PASSED
+
+AtomicityTests > overridingAtomic STARTED
+
+AtomicityTests > overridingAtomic PASSED
+
+AtomicityTests > getExp STARTED
+
+AtomicityTests > getExp PASSED
+
+AtomicityTests > syncCallStmt STARTED
+
+AtomicityTests > syncCallStmt PASSED
+
+AtomicityTests > suspendStmt STARTED
+
+AtomicityTests > suspendStmt PASSED
+
+AtomicityTests > awaitStmt STARTED
+
+AtomicityTests > awaitStmt PASSED
+
+AtomicityTests > overridingReadonly STARTED
+
+AtomicityTests > overridingReadonly PASSED
+
+AtomicityTests > checkReadonlyAssign STARTED
+
+AtomicityTests > checkReadonlyAssign PASSED
+
+ClassKindTests > cogKind STARTED
+
+ClassKindTests > cogKind PASSED
+
+ClassKindTests > plainKind STARTED
+
+ClassKindTests > plainKind PASSED
+
+DestinyTypeTests > invalidDestinyTypeUses STARTED
+
+DestinyTypeTests > invalidDestinyTypeUses PASSED
+
+LocationTypeTests > nullLit STARTED
+
+LocationTypeTests > nullLit PASSED
+
+LocationTypeTests > overrideOK STARTED
+
+LocationTypeTests > overrideOK PASSED
+
+LocationTypeTests > asyncCall STARTED
+
+LocationTypeTests > asyncCall PASSED
+
+LocationTypeTests > callNullParam2 STARTED
+
+LocationTypeTests > callNullParam2 PASSED
+
+LocationTypeTests > syncCallOnMaybeThis STARTED
+
+LocationTypeTests > syncCallOnMaybeThis PASSED
+
+LocationTypeTests > callNullParam STARTED
+
+LocationTypeTests > callNullParam PASSED
+
+LocationTypeTests > newCog STARTED
+
+LocationTypeTests > newCog PASSED
+
+LocationTypeTests > typeSynFail STARTED
+
+LocationTypeTests > typeSynFail PASSED
+
+LocationTypeTests > overrideParameterFailed STARTED
+
+LocationTypeTests > overrideParameterFailed PASSED
+
+LocationTypeTests > typeSyn STARTED
+
+LocationTypeTests > typeSyn PASSED
+
+LocationTypeTests > newObjectInfer STARTED
+
+LocationTypeTests > newObjectInfer PASSED
+
+LocationTypeTests > newObject STARTED
+
+LocationTypeTests > newObject PASSED
+
+LocationTypeTests > typeParamInference STARTED
+
+LocationTypeTests > typeParamInference PASSED
+
+LocationTypeTests > multipleError STARTED
+
+LocationTypeTests > multipleError PASSED
+
+LocationTypeTests > typeMaybeError STARTED
+
+LocationTypeTests > typeMaybeError PASSED
+
+LocationTypeTests > syncCallOnThis STARTED
+
+LocationTypeTests > syncCallOnThis PASSED
+
+LocationTypeTests > patternMatch STARTED
+
+LocationTypeTests > patternMatch PASSED
+
+LocationTypeTests > fnapp STARTED
+
+LocationTypeTests > fnapp PASSED
+
+LocationTypeTests > asyncCallInfer STARTED
+
+LocationTypeTests > asyncCallInfer PASSED
+
+LocationTypeTests > varDecl STARTED
+
+LocationTypeTests > varDecl PASSED
+
+LocationTypeTests > annotatedlocaVarInfer STARTED
+
+LocationTypeTests > annotatedlocaVarInfer PASSED
+
+LocationTypeTests > typeMaybe STARTED
+
+LocationTypeTests > typeMaybe PASSED
+
+LocationTypeTests > caseExp STARTED
+
+LocationTypeTests > caseExp PASSED
+
+LocationTypeTests > callReturn2 STARTED
+
+LocationTypeTests > callReturn2 PASSED
+
+LocationTypeTests > testListConstruct STARTED
+
+LocationTypeTests > testListConstruct PASSED
+
+LocationTypeTests > syncCallWrongParam STARTED
+
+LocationTypeTests > syncCallWrongParam PASSED
+
+LocationTypeTests > testInferenceRetypeChecking STARTED
+
+LocationTypeTests > testInferenceRetypeChecking PASSED
+
+LocationTypeTests > defaultTyping STARTED
+
+LocationTypeTests > defaultTyping PASSED
+
+LocationTypeTests > overrideminimal STARTED
+
+LocationTypeTests > overrideminimal PASSED
+
+LocationTypeTests > illegalSyncCall STARTED
+
+LocationTypeTests > illegalSyncCall SKIPPED
+
+LocationTypeTests > newCOGInferAnn STARTED
+
+LocationTypeTests > newCOGInferAnn PASSED
+
+LocationTypeTests > newObjectInfer2 STARTED
+
+LocationTypeTests > newObjectInfer2 PASSED
+
+LocationTypeTests > newObjectInfer3 STARTED
+
+LocationTypeTests > newObjectInfer3 PASSED
+
+LocationTypeTests > simpleAssignInfer STARTED
+
+LocationTypeTests > simpleAssignInfer PASSED
+
+LocationTypeTests > newCOGInfer STARTED
+
+LocationTypeTests > newCOGInfer PASSED
+
+LocationTypeTests > futureTyping STARTED
+
+LocationTypeTests > futureTyping PASSED
+
+LocationTypeTests > fieldDecl STARTED
+
+LocationTypeTests > fieldDecl PASSED
+
+LocationTypeTests > callWrongParam STARTED
+
+LocationTypeTests > callWrongParam PASSED
+
+LocationTypeTests > function STARTED
+
+LocationTypeTests > function PASSED
+
+LocationTypeTests > dataExp STARTED
+
+LocationTypeTests > dataExp PASSED
+
+LocationTypeTests > callReturn STARTED
+
+LocationTypeTests > callReturn PASSED
+
+LocationTypeTests > assignWrong STARTED
+
+LocationTypeTests > assignWrong PASSED
+
+LocationTypeTests > typeListError STARTED
+
+LocationTypeTests > typeListError PASSED
+
+LocationTypeTests > syncCall STARTED
+
+LocationTypeTests > syncCall PASSED
+
+LocationTypeTests > syncCallInfer STARTED
+
+LocationTypeTests > syncCallInfer SKIPPED
+
+LocationTypeTests > syncCallParam STARTED
+
+LocationTypeTests > syncCallParam PASSED
+
+LocationTypeTests > illegalAsyncCall STARTED
+
+LocationTypeTests > illegalAsyncCall PASSED
+
+LocationTypeTests > overrideReturnFailed STARTED
+
+LocationTypeTests > overrideReturnFailed PASSED
+
+NegativeTypeCheckerTests > missingInterface STARTED
+
+NegativeTypeCheckerTests > missingInterface PASSED
+
+NegativeTypeCheckerTests > parametricFunctionTypeShadowingParameter STARTED
+
+NegativeTypeCheckerTests > parametricFunctionTypeShadowingParameter PASSED
+
+NegativeTypeCheckerTests > negTestError STARTED
+
+NegativeTypeCheckerTests > negTestError PASSED
+
+NegativeTypeCheckerTests > functionNestedErrors STARTED
+
+NegativeTypeCheckerTests > functionNestedErrors PASSED
+
+NegativeTypeCheckerTests > dataTypeDuplicateConstructors STARTED
+
+NegativeTypeCheckerTests > dataTypeDuplicateConstructors PASSED
+
+NegativeTypeCheckerTests > testClassDuplicateMethods STARTED
+
+NegativeTypeCheckerTests > testClassDuplicateMethods PASSED
+
+NegativeTypeCheckerTests > dataTypeNestedErrors STARTED
+
+NegativeTypeCheckerTests > dataTypeNestedErrors PASSED
+
+NegativeTypeCheckerTests > uninitializedVariable STARTED
+
+NegativeTypeCheckerTests > uninitializedVariable PASSED
+
+NegativeTypeCheckerTests > caseBoundVarWrongType STARTED
+
+NegativeTypeCheckerTests > caseBoundVarWrongType PASSED
+
+NegativeTypeCheckerTests > fnAppWrongArgNum STARTED
+
+NegativeTypeCheckerTests > fnAppWrongArgNum PASSED
+
+NegativeTypeCheckerTests > fnAppWrongArgType STARTED
+
+NegativeTypeCheckerTests > fnAppWrongArgType PASSED
+
+NegativeTypeCheckerTests > testGetNoFut STARTED
+
+NegativeTypeCheckerTests > testGetNoFut PASSED
+
+NegativeTypeCheckerTests > parametricDataTypesOK STARTED
+
+NegativeTypeCheckerTests > parametricDataTypesOK PASSED
+
+NegativeTypeCheckerTests > plusError STARTED
+
+NegativeTypeCheckerTests > plusError PASSED
+
+NegativeTypeCheckerTests > testVarDeclInitNoSubtypeError STARTED
+
+NegativeTypeCheckerTests > testVarDeclInitNoSubtypeError PASSED
+
+NegativeTypeCheckerTests > missingTypArg STARTED
+
+NegativeTypeCheckerTests > missingTypArg PASSED
+
+NegativeTypeCheckerTests > functionDuplicateParams STARTED
+
+NegativeTypeCheckerTests > functionDuplicateParams PASSED
+
+NegativeTypeCheckerTests > unknownVarError STARTED
+
+NegativeTypeCheckerTests > unknownVarError PASSED
+
+NegativeTypeCheckerTests > classFieldAccess STARTED
+
+NegativeTypeCheckerTests > classFieldAccess PASSED
+
+NegativeTypeCheckerTests > annotationDeadlineInvalid STARTED
+
+NegativeTypeCheckerTests > annotationDeadlineInvalid PASSED
+
+NegativeTypeCheckerTests > bug323 STARTED
+
+NegativeTypeCheckerTests > bug323 PASSED
+
+NegativeTypeCheckerTests > classMethodWrongParamType STARTED
+
+NegativeTypeCheckerTests > classMethodWrongParamType PASSED
+
+NegativeTypeCheckerTests > interfaceCyclicExtend STARTED
+
+NegativeTypeCheckerTests > interfaceCyclicExtend PASSED
+
+NegativeTypeCheckerTests > testClassTypeUseError STARTED
+
+NegativeTypeCheckerTests > testClassTypeUseError PASSED
+
+NegativeTypeCheckerTests > parametricFunctionUnboundType STARTED
+
+NegativeTypeCheckerTests > parametricFunctionUnboundType PASSED
+
+NegativeTypeCheckerTests > domainAnnotationWrongType STARTED
+
+NegativeTypeCheckerTests > domainAnnotationWrongType PASSED
+
+NegativeTypeCheckerTests > orError STARTED
+
+NegativeTypeCheckerTests > orError PASSED
+
+NegativeTypeCheckerTests > testNull STARTED
+
+NegativeTypeCheckerTests > testNull PASSED
+
+NegativeTypeCheckerTests > dataTypeDuplicateSelectorNames STARTED
+
+NegativeTypeCheckerTests > dataTypeDuplicateSelectorNames PASSED
+
+NegativeTypeCheckerTests > testClassError STARTED
+
+NegativeTypeCheckerTests > testClassError PASSED
+
+NegativeTypeCheckerTests > newError2 STARTED
+
+NegativeTypeCheckerTests > newError2 PASSED
+
+NegativeTypeCheckerTests > newError3 STARTED
+
+NegativeTypeCheckerTests > newError3 PASSED
+
+NegativeTypeCheckerTests > andError STARTED
+
+NegativeTypeCheckerTests > andError PASSED
+
+NegativeTypeCheckerTests > deltaWithoutUseClause STARTED
+
+NegativeTypeCheckerTests > deltaWithoutUseClause PASSED
+
+NegativeTypeCheckerTests > methodDuplicateParams STARTED
+
+NegativeTypeCheckerTests > methodDuplicateParams PASSED
+
+NegativeTypeCheckerTests > testClassFieldAccessWithoutThis STARTED
+
+NegativeTypeCheckerTests > testClassFieldAccessWithoutThis PASSED
+
+NegativeTypeCheckerTests > constructorTypeArgsError STARTED
+
+NegativeTypeCheckerTests > constructorTypeArgsError PASSED
+
+NegativeTypeCheckerTests > localVariableHiding STARTED
+
+NegativeTypeCheckerTests > localVariableHiding PASSED
+
+NegativeTypeCheckerTests > parametricDataTypeIndirect STARTED
+
+NegativeTypeCheckerTests > parametricDataTypeIndirect PASSED
+
+NegativeTypeCheckerTests > localVariableHiding2 STARTED
+
+NegativeTypeCheckerTests > localVariableHiding2 PASSED
+
+NegativeTypeCheckerTests > localVariableHiding3 STARTED
+
+NegativeTypeCheckerTests > localVariableHiding3 PASSED
+
+NegativeTypeCheckerTests > foreachWithNoList STARTED
+
+NegativeTypeCheckerTests > foreachWithNoList PASSED
+
+NegativeTypeCheckerTests > fnTypecheckNoCrash STARTED
+
+NegativeTypeCheckerTests > fnTypecheckNoCrash PASSED
+
+NegativeTypeCheckerTests > methodReturnNotLastStmt STARTED
+
+NegativeTypeCheckerTests > methodReturnNotLastStmt PASSED
+
+NegativeTypeCheckerTests > testClassDuplicateFields STARTED
+
+NegativeTypeCheckerTests > testClassDuplicateFields PASSED
+
+NegativeTypeCheckerTests > dataTypeSelectorNameLikeFunctionName STARTED
+
+NegativeTypeCheckerTests > dataTypeSelectorNameLikeFunctionName PASSED
+
+NegativeTypeCheckerTests > testVarDeclInitMissingError STARTED
+
+NegativeTypeCheckerTests > testVarDeclInitMissingError PASSED
+
+NegativeTypeCheckerTests > testUnresolvableType STARTED
+
+NegativeTypeCheckerTests > testUnresolvableType PASSED
+
+NegativeTypeCheckerTests > sparqlSelect STARTED
+
+NegativeTypeCheckerTests > sparqlSelect PASSED
+
+NegativeTypeCheckerTests > init_this STARTED
+
+NegativeTypeCheckerTests > init_this PASSED
+
+NegativeTypeCheckerTests > constNull1 STARTED
+
+NegativeTypeCheckerTests > constNull1 PASSED
+
+NegativeTypeCheckerTests > constNull2 STARTED
+
+NegativeTypeCheckerTests > constNull2 PASSED
+
+NegativeTypeCheckerTests > caseErrorConstructorNotResolvable STARTED
+
+NegativeTypeCheckerTests > caseErrorConstructorNotResolvable PASSED
+
+NegativeTypeCheckerTests > testAwaitAndError STARTED
+
+NegativeTypeCheckerTests > testAwaitAndError PASSED
+
+NegativeTypeCheckerTests > fnAppListIncompatibleListType STARTED
+
+NegativeTypeCheckerTests > fnAppListIncompatibleListType PASSED
+
+NegativeTypeCheckerTests > ticket188 STARTED
+
+NegativeTypeCheckerTests > ticket188 PASSED
+
+NegativeTypeCheckerTests > interfaceDupParams STARTED
+
+NegativeTypeCheckerTests > interfaceDupParams PASSED
+
+NegativeTypeCheckerTests > caseErrorConstructorWrongArgNum STARTED
+
+NegativeTypeCheckerTests > caseErrorConstructorWrongArgNum PASSED
+
+NegativeTypeCheckerTests > caseErrorDuplicateDatatypeTypeParameter STARTED
+
+NegativeTypeCheckerTests > caseErrorDuplicateDatatypeTypeParameter PASSED
+
+NegativeTypeCheckerTests > methodNotImplemented STARTED
+
+NegativeTypeCheckerTests > methodNotImplemented PASSED
+
+NegativeTypeCheckerTests > declarationQualifiedName STARTED
+
+NegativeTypeCheckerTests > declarationQualifiedName PASSED
+
+NegativeTypeCheckerTests > caseErrorNoDataType STARTED
+
+NegativeTypeCheckerTests > caseErrorNoDataType PASSED
+
+NegativeTypeCheckerTests > typeRecursive1 STARTED
+
+NegativeTypeCheckerTests > typeRecursive1 PASSED
+
+NegativeTypeCheckerTests > typeRecursive2 STARTED
+
+NegativeTypeCheckerTests > typeRecursive2 PASSED
+
+NegativeTypeCheckerTests > localVariableHidingOk2 STARTED
+
+NegativeTypeCheckerTests > localVariableHidingOk2 PASSED
+
+NegativeTypeCheckerTests > localVariableHidingOk3 STARTED
+
+NegativeTypeCheckerTests > localVariableHidingOk3 PASSED
+
+NegativeTypeCheckerTests > localVariableHidingOk4 STARTED
+
+NegativeTypeCheckerTests > localVariableHidingOk4 PASSED
+
+NegativeTypeCheckerTests > rightInitOrder STARTED
+
+NegativeTypeCheckerTests > rightInitOrder PASSED
+
+NegativeTypeCheckerTests > initCodeBlock STARTED
+
+NegativeTypeCheckerTests > initCodeBlock PASSED
+
+NegativeTypeCheckerTests > localVariableHidingOk STARTED
+
+NegativeTypeCheckerTests > localVariableHidingOk PASSED
+
+NegativeTypeCheckerTests > classParamsError STARTED
+
+NegativeTypeCheckerTests > classParamsError PASSED
+
+NegativeTypeCheckerTests > syncCallNoMethodIntf STARTED
+
+NegativeTypeCheckerTests > syncCallNoMethodIntf PASSED
+
+NegativeTypeCheckerTests > syncCallNoMethodThis STARTED
+
+NegativeTypeCheckerTests > syncCallNoMethodThis PASSED
+
+NegativeTypeCheckerTests > fnAppListIncompatibleElement STARTED
+
+NegativeTypeCheckerTests > fnAppListIncompatibleElement PASSED
+
+NegativeTypeCheckerTests > testAwaitNoBool STARTED
+
+NegativeTypeCheckerTests > testAwaitNoBool PASSED
+
+NegativeTypeCheckerTests > classInitializerBlockError STARTED
+
+NegativeTypeCheckerTests > classInitializerBlockError PASSED
+
+NegativeTypeCheckerTests > parametricDataTypeNoTypeArgs2 STARTED
+
+NegativeTypeCheckerTests > parametricDataTypeNoTypeArgs2 PASSED
+
+NegativeTypeCheckerTests > parametricDataTypeNoTypeArgs3 STARTED
+
+NegativeTypeCheckerTests > parametricDataTypeNoTypeArgs3 PASSED
+
+NegativeTypeCheckerTests > parametricDataTypeNoTypeArgs4 STARTED
+
+NegativeTypeCheckerTests > parametricDataTypeNoTypeArgs4 PASSED
+
+NegativeTypeCheckerTests > schedulerInvalid1 STARTED
+
+NegativeTypeCheckerTests > schedulerInvalid1 PASSED
+
+NegativeTypeCheckerTests > schedulerInvalid2 STARTED
+
+NegativeTypeCheckerTests > schedulerInvalid2 PASSED
+
+NegativeTypeCheckerTests > schedulerInvalid3 STARTED
+
+NegativeTypeCheckerTests > schedulerInvalid3 PASSED
+
+NegativeTypeCheckerTests > schedulerInvalid4 STARTED
+
+NegativeTypeCheckerTests > schedulerInvalid4 PASSED
+
+NegativeTypeCheckerTests > schedulerInvalid5 STARTED
+
+NegativeTypeCheckerTests > schedulerInvalid5 PASSED
+
+NegativeTypeCheckerTests > schedulerInvalid6 STARTED
+
+NegativeTypeCheckerTests > schedulerInvalid6 PASSED
+
+NegativeTypeCheckerTests > plusError2 STARTED
+
+NegativeTypeCheckerTests > plusError2 PASSED
+
+NegativeTypeCheckerTests > plusError3 STARTED
+
+NegativeTypeCheckerTests > plusError3 PASSED
+
+NegativeTypeCheckerTests > caseError STARTED
+
+NegativeTypeCheckerTests > caseError PASSED
+
+NegativeTypeCheckerTests > testAwaitNoFut STARTED
+
+NegativeTypeCheckerTests > testAwaitNoFut PASSED
+
+NegativeTypeCheckerTests > testClassDuplicateFields2 STARTED
+
+NegativeTypeCheckerTests > testClassDuplicateFields2 PASSED
+
+NegativeTypeCheckerTests > annotationDataSizeInvalid STARTED
+
+NegativeTypeCheckerTests > annotationDataSizeInvalid PASSED
+
+NegativeTypeCheckerTests > returnInInitBlock STARTED
+
+NegativeTypeCheckerTests > returnInInitBlock PASSED
+
+NegativeTypeCheckerTests > returnInMainBlock STARTED
+
+NegativeTypeCheckerTests > returnInMainBlock PASSED
+
+NegativeTypeCheckerTests > syncCallWrongArgNum STARTED
+
+NegativeTypeCheckerTests > syncCallWrongArgNum PASSED
+
+NegativeTypeCheckerTests > wrongInitOrder STARTED
+
+NegativeTypeCheckerTests > wrongInitOrder PASSED
+
+NegativeTypeCheckerTests > classDuplicateFields STARTED
+
+NegativeTypeCheckerTests > classDuplicateFields PASSED
+
+NegativeTypeCheckerTests > parametricDataTypeNoTypeArgs STARTED
+
+NegativeTypeCheckerTests > parametricDataTypeNoTypeArgs PASSED
+
+NegativeTypeCheckerTests > listLiteralUnknownType STARTED
+
+NegativeTypeCheckerTests > listLiteralUnknownType PASSED
+
+NegativeTypeCheckerTests > testUnresolvableType2 STARTED
+
+NegativeTypeCheckerTests > testUnresolvableType2 PASSED
+
+NegativeTypeCheckerTests > testUnresolvableType3 STARTED
+
+NegativeTypeCheckerTests > testUnresolvableType3 PASSED
+
+NegativeTypeCheckerTests > missingConstructorNoSO STARTED
+
+NegativeTypeCheckerTests > missingConstructorNoSO PASSED
+
+NegativeTypeCheckerTests > varDelcaredLater STARTED
+
+NegativeTypeCheckerTests > varDelcaredLater PASSED
+
+NegativeTypeCheckerTests > functionWrongReturnType STARTED
+
+NegativeTypeCheckerTests > functionWrongReturnType PASSED
+
+NegativeTypeCheckerTests > methodReturnError STARTED
+
+NegativeTypeCheckerTests > methodReturnError PASSED
+
+NegativeTypeCheckerTests > domainAnnotationUnknownVariable STARTED
+
+NegativeTypeCheckerTests > domainAnnotationUnknownVariable PASSED
+
+NegativeTypeCheckerTests > parametricDataTypeShadowingParameter STARTED
+
+NegativeTypeCheckerTests > parametricDataTypeShadowingParameter PASSED
+
+NegativeTypeCheckerTests > constructorPatternBorked1 STARTED
+
+NegativeTypeCheckerTests > constructorPatternBorked1 PASSED
+
+NegativeTypeCheckerTests > newError STARTED
+
+NegativeTypeCheckerTests > newError PASSED
+
+NegativeTypeCheckerTests > methodMissingReturn STARTED
+
+NegativeTypeCheckerTests > methodMissingReturn PASSED
+
+NegativeTypeCheckerTests > duplicateVarDecls STARTED
+
+NegativeTypeCheckerTests > duplicateVarDecls PASSED
+
+NegativeTypeCheckerTests > annotationDCInvalid STARTED
+
+NegativeTypeCheckerTests > annotationDCInvalid PASSED
+
+NegativeTypeCheckerTests > syncCallWrongTarget STARTED
+
+NegativeTypeCheckerTests > syncCallWrongTarget PASSED
+
+NegativeTypeCheckerTests > methodOverrideWrongReturnType STARTED
+
+NegativeTypeCheckerTests > methodOverrideWrongReturnType PASSED
+
+NegativeTypeCheckerTests > caseErrorConstructorExpWrongArgType STARTED
+
+NegativeTypeCheckerTests > caseErrorConstructorExpWrongArgType PASSED
+
+NegativeTypeCheckerTests > overloadingOfImplementedInterfacesInInterface STARTED
+
+NegativeTypeCheckerTests > overloadingOfImplementedInterfacesInInterface PASSED
+
+NegativeTypeCheckerTests > interfaceNestedParamError STARTED
+
+NegativeTypeCheckerTests > interfaceNestedParamError PASSED
+
+NegativeTypeCheckerTests > classFieldError STARTED
+
+NegativeTypeCheckerTests > classFieldError PASSED
+
+NegativeTypeCheckerTests > sqlite3Wrong STARTED
+
+NegativeTypeCheckerTests > sqlite3Wrong PASSED
+
+NegativeTypeCheckerTests > interfaceNestedError STARTED
+
+NegativeTypeCheckerTests > interfaceNestedError PASSED
+
+NegativeTypeCheckerTests > testWhileNoBool STARTED
+
+NegativeTypeCheckerTests > testWhileNoBool PASSED
+
+NegativeTypeCheckerTests > interfaceDuplicateMethods STARTED
+
+NegativeTypeCheckerTests > interfaceDuplicateMethods PASSED
+
+NegativeTypeCheckerTests > fnAppMissingDef STARTED
+
+NegativeTypeCheckerTests > fnAppMissingDef PASSED
+
+NegativeTypeCheckerTests > duplicateVarDeclsParams STARTED
+
+NegativeTypeCheckerTests > duplicateVarDeclsParams PASSED
+
+NegativeTypeCheckerTests > wrongNumberOfParams STARTED
+
+NegativeTypeCheckerTests > wrongNumberOfParams PASSED
+
+NegativeTypeCheckerTests > classInitializerInvalidDurationStmt STARTED
+
+NegativeTypeCheckerTests > classInitializerInvalidDurationStmt PASSED
+
+NegativeTypeCheckerTests > testIfNoBool STARTED
+
+NegativeTypeCheckerTests > testIfNoBool PASSED
+
+NegativeTypeCheckerTests > annotationCostInvalid STARTED
+
+NegativeTypeCheckerTests > annotationCostInvalid PASSED
+
+NegativeTypeCheckerTests > caseErrorDuplicateFunctionTypeParameter STARTED
+
+NegativeTypeCheckerTests > caseErrorDuplicateFunctionTypeParameter PASSED
+
+NegativeTypeCheckerTests > classInitializerInvalidGetExp STARTED
+
+NegativeTypeCheckerTests > classInitializerInvalidGetExp PASSED
+
+NegativeTypeCheckerTests > caseErrorConstructorWrongArgType STARTED
+
+NegativeTypeCheckerTests > caseErrorConstructorWrongArgType PASSED
+
+NegativeTypeCheckerTests > getError STARTED
+
+NegativeTypeCheckerTests > getError PASSED
+
+NegativeTypeCheckerTests > interfaceWrongExtend STARTED
+
+NegativeTypeCheckerTests > interfaceWrongExtend PASSED
+
+NegativeTypeCheckerTests > interfaceMethodOverride STARTED
+
+NegativeTypeCheckerTests > interfaceMethodOverride PASSED
+
+NegativeTypeCheckerTests > syncCallWrongArgType STARTED
+
+NegativeTypeCheckerTests > syncCallWrongArgType PASSED
+
+NegativeTypeCheckerTests > overloadingOfImplementedInterfacesInClass STARTED
+
+NegativeTypeCheckerTests > overloadingOfImplementedInterfacesInClass PASSED
+
+NegativeTypeCheckerTests > wrongInitOrder1 STARTED
+
+NegativeTypeCheckerTests > wrongInitOrder1 PASSED
+
+NegativeTypeCheckerTests > wrongInitOrder2 STARTED
+
+NegativeTypeCheckerTests > wrongInitOrder2 PASSED
+
+NegativeTypeCheckerTests > classInitializerInvalidMethodCall STARTED
+
+NegativeTypeCheckerTests > classInitializerInvalidMethodCall PASSED
+
+NegativeTypeCheckerTests > letError STARTED
+
+NegativeTypeCheckerTests > letError PASSED
+
+NegativeTypeCheckerTests > varDeclAssign STARTED
+
+NegativeTypeCheckerTests > varDeclAssign PASSED
+
+NegativeTypeCheckerTests > classMethodWrongNumParams STARTED
+
+NegativeTypeCheckerTests > classMethodWrongNumParams PASSED
+
+NullableTests > testClassFieldMethod STARTED
+
+NullableTests > testClassFieldMethod PASSED
+
+NullableTests > testMethodAssignOriginal STARTED
+
+NullableTests > testMethodAssignOriginal PASSED
+
+NullableTests > testIfNoElseNull STARTED
+
+NullableTests > testIfNoElseNull PASSED
+
+NullableTests > testMethodSecondCall STARTED
+
+NullableTests > testMethodSecondCall PASSED
+
+NullableTests > varDeclNoInit STARTED
+
+NullableTests > varDeclNoInit PASSED
+
+NullableTests > testClassParamMethod STARTED
+
+NullableTests > testClassParamMethod PASSED
+
+NullableTests > testMethodAssignAsyncCall1 STARTED
+
+NullableTests > testMethodAssignAsyncCall1 PASSED
+
+NullableTests > testMethodAssignAsyncCall2 STARTED
+
+NullableTests > testMethodAssignAsyncCall2 PASSED
+
+NullableTests > testAfterIf STARTED
+
+NullableTests > testAfterIf PASSED
+
+NullableTests > testMethodAssignGet1 STARTED
+
+NullableTests > testMethodAssignGet1 PASSED
+
+NullableTests > testMethodAssignGet2 STARTED
+
+NullableTests > testMethodAssignGet2 PASSED
+
+NullableTests > testMethodAssignLet1 STARTED
+
+NullableTests > testMethodAssignLet1 PASSED
+
+NullableTests > testMethodAssignLet2 STARTED
+
+NullableTests > testMethodAssignLet2 PASSED
+
+NullableTests > testMethodAssignNull STARTED
+
+NullableTests > testMethodAssignNull PASSED
+
+NullableTests > testMethodAssignThis STARTED
+
+NullableTests > testMethodAssignThis PASSED
+
+NullableTests > testMethodAssertCatch1 STARTED
+
+NullableTests > testMethodAssertCatch1 PASSED
+
+NullableTests > testMethodAssertCatch2 STARTED
+
+NullableTests > testMethodAssertCatch2 PASSED
+
+NullableTests > testCatch STARTED
+
+NullableTests > testCatch PASSED
+
+NullableTests > testMethodAssignAs STARTED
+
+NullableTests > testMethodAssignAs PASSED
+
+NullableTests > testMethodAssignImplements STARTED
+
+NullableTests > testMethodAssignImplements PASSED
+
+NullableTests > testMethodIfCondition STARTED
+
+NullableTests > testMethodIfCondition PASSED
+
+NullableTests > testMethodAssignLiteral STARTED
+
+NullableTests > testMethodAssignLiteral PASSED
+
+NullableTests > testMethodDeclCall STARTED
+
+NullableTests > testMethodDeclCall PASSED
+
+NullableTests > adt STARTED
+
+NullableTests > adt STANDARD_OUT
+    FnApp(l)
+
+NullableTests > adt PASSED
+
+NullableTests > varDeclInitNull STARTED
+
+NullableTests > varDeclInitNull PASSED
+
+NullableTests > assignWhen STARTED
+
+NullableTests > assignWhen PASSED
+
+NullableTests > testMethodIfInvertedCondition STARTED
+
+NullableTests > testMethodIfInvertedCondition PASSED
+
+NullableTests > testClassParamInitB STARTED
+
+NullableTests > testClassParamInitB PASSED
+
+NullableTests > testClassFieldInitB STARTED
+
+NullableTests > testClassFieldInitB PASSED
+
+NullableTests > testMethodAssignAccess STARTED
+
+NullableTests > testMethodAssignAccess PASSED
+
+NullableTests > testMethodAssignFn1 STARTED
+
+NullableTests > testMethodAssignFn1 PASSED
+
+NullableTests > testMethodAssignFn2 STARTED
+
+NullableTests > testMethodAssignFn2 PASSED
+
+NullableTests > testMethodAssignFn3 STARTED
+
+NullableTests > testMethodAssignFn3 PASSED
+
+NullableTests > testMethodAssignBinary STARTED
+
+NullableTests > testMethodAssignBinary PASSED
+
+NullableTests > testMethodAssert STARTED
+
+NullableTests > testMethodAssert PASSED
+
+NullableTests > testMethodAnnotatedParam STARTED
+
+NullableTests > testMethodAnnotatedParam PASSED
+
+NullableTests > testIfNoElse STARTED
+
+NullableTests > testIfNoElse PASSED
+
+NullableTests > testMethodAssignNewExp STARTED
+
+NullableTests > testMethodAssignNewExp PASSED
+
+NullableTests > testMethodDeclNewExp STARTED
+
+NullableTests > testMethodDeclNewExp PASSED
+
+NullableTests > testMethodAssignParFn1 STARTED
+
+NullableTests > testMethodAssignParFn1 PASSED
+
+NullableTests > testMethodAssignParFn2 STARTED
+
+NullableTests > testMethodAssignParFn2 PASSED
+
+NullableTests > testWhile1 STARTED
+
+NullableTests > testWhile1 PASSED
+
+NullableTests > testWhile2 STARTED
+
+NullableTests > testWhile2 PASSED
+
+NullableTests > testWhile3 STARTED
+
+NullableTests > testWhile3 PASSED
+
+NullableTests > testWhile4 STARTED
+
+NullableTests > testWhile4 PASSED
+
+NullableTests > testMethodAssignDataConstructor STARTED
+
+NullableTests > testMethodAssignDataConstructor PASSED
+
+NullableTests > testMethodAssignCall1 STARTED
+
+NullableTests > testMethodAssignCall1 PASSED
+
+NullableTests > testMethodAssignCall2 STARTED
+
+NullableTests > testMethodAssignCall2 PASSED
+
+NullableTests > testMethodAssignCase1 STARTED
+
+NullableTests > testMethodAssignCase1 PASSED
+
+NullableTests > testMethodAssignUnary STARTED
+
+NullableTests > testMethodAssignUnary PASSED
+
+TypeCheckerTest > sqlite3 STARTED
+
+TypeCheckerTest > sqlite3 PASSED
+
+TypeCheckerTest > constructorTypeArgs2 STARTED
+
+TypeCheckerTest > constructorTypeArgs2 PASSED
+
+TypeCheckerTest > constructorTypeArgs3 STARTED
+
+TypeCheckerTest > constructorTypeArgs3 PASSED
+
+TypeCheckerTest > constructorTypeArgs4 STARTED
+
+TypeCheckerTest > constructorTypeArgs4 PASSED
+
+TypeCheckerTest > deltaParseBS STARTED
+
+TypeCheckerTest > deltaParseBS PASSED
+
+TypeCheckerTest > negTestOk STARTED
+
+TypeCheckerTest > negTestOk PASSED
+
+TypeCheckerTest > dataTypeSelectorsParamType STARTED
+
+TypeCheckerTest > dataTypeSelectorsParamType PASSED
+
+TypeCheckerTest > dataTypeParamTest STARTED
+
+TypeCheckerTest > dataTypeParamTest PASSED
+
+TypeCheckerTest > testWhenExp1 STARTED
+
+TypeCheckerTest > testWhenExp1 PASSED
+
+TypeCheckerTest > testWhenExp2 STARTED
+
+TypeCheckerTest > testWhenExp2 PASSED
+
+TypeCheckerTest > dataTypeSelectors2 STARTED
+
+TypeCheckerTest > dataTypeSelectors2 PASSED
+
+TypeCheckerTest > tch_npe STARTED
+
+TypeCheckerTest > tch_npe PASSED
+
+TypeCheckerTest > caseOk STARTED
+
+TypeCheckerTest > caseOk PASSED
+
+TypeCheckerTest > exception1 STARTED
+
+TypeCheckerTest > exception1 PASSED
+
+TypeCheckerTest > exception2 STARTED
+
+TypeCheckerTest > exception2 PASSED
+
+TypeCheckerTest > exception3 STARTED
+
+TypeCheckerTest > exception3 PASSED
+
+TypeCheckerTest > classParamsMethodShadowsField STARTED
+
+TypeCheckerTest > classParamsMethodShadowsField PASSED
+
+TypeCheckerTest > testClass STARTED
+
+TypeCheckerTest > testClass PASSED
+
+TypeCheckerTest > testMaybeDataType STARTED
+
+TypeCheckerTest > testMaybeDataType PASSED
+
+TypeCheckerTest > testIfOk STARTED
+
+TypeCheckerTest > testIfOk PASSED
+
+TypeCheckerTest > fnAppTypeArgs STARTED
+
+TypeCheckerTest > fnAppTypeArgs PASSED
+
+TypeCheckerTest > test_dataTypeParam2base STARTED
+
+TypeCheckerTest > test_dataTypeParam2base PASSED
+
+TypeCheckerTest > newExp STARTED
+
+TypeCheckerTest > newExp PASSED
+
+TypeCheckerTest > dataTypeSelectors STARTED
+
+TypeCheckerTest > dataTypeSelectors PASSED
+
+TypeCheckerTest > plusOk STARTED
+
+TypeCheckerTest > plusOk PASSED
+
+TypeCheckerTest > patternMatching STARTED
+
+TypeCheckerTest > patternMatching PASSED
+
+TypeCheckerTest > covariantTypeArgs STARTED
+
+TypeCheckerTest > covariantTypeArgs PASSED
+
+TypeCheckerTest > classParams STARTED
+
+TypeCheckerTest > classParams PASSED
+
+TypeCheckerTest > testAwaitTooPure1OK STARTED
+
+TypeCheckerTest > testAwaitTooPure1OK PASSED
+
+TypeCheckerTest > testAwaitTooPure2OK STARTED
+
+TypeCheckerTest > testAwaitTooPure2OK PASSED
+
+TypeCheckerTest > methodSigs STARTED
+
+TypeCheckerTest > methodSigs PASSED
+
+TypeCheckerTest > asyncCallMethodIntf STARTED
+
+TypeCheckerTest > asyncCallMethodIntf PASSED
+
+TypeCheckerTest > methodNoReturnOk STARTED
+
+TypeCheckerTest > methodNoReturnOk PASSED
+
+TypeCheckerTest > test_Movecogto1 STARTED
+
+TypeCheckerTest > test_Movecogto1 PASSED
+
+TypeCheckerTest > sparqlSelect STARTED
+
+TypeCheckerTest > sparqlSelect PASSED
+
+TypeCheckerTest > methodParameterOk STARTED
+
+TypeCheckerTest > methodParameterOk PASSED
+
+TypeCheckerTest > syncCallMethodIntf STARTED
+
+TypeCheckerTest > syncCallMethodIntf PASSED
+
+TypeCheckerTest > syncCallMethodThis STARTED
+
+TypeCheckerTest > syncCallMethodThis PASSED
+
+TypeCheckerTest > sparqlSelectWithParameters STARTED
+
+TypeCheckerTest > sparqlSelectWithParameters PASSED
+
+TypeCheckerTest > testVarDecl STARTED
+
+TypeCheckerTest > testVarDecl PASSED
+
+TypeCheckerTest > testAwaitTooPure3 STARTED
+
+TypeCheckerTest > testAwaitTooPure3 PASSED
+
+TypeCheckerTest > ticket256 STARTED
+
+TypeCheckerTest > ticket256 PASSED
+
+TypeCheckerTest > ticket296 STARTED
+
+TypeCheckerTest > ticket296 PASSED
+
+TypeCheckerTest > andOk STARTED
+
+TypeCheckerTest > andOk PASSED
+
+TypeCheckerTest > getOk STARTED
+
+TypeCheckerTest > getOk PASSED
+
+TypeCheckerTest > letOk STARTED
+
+TypeCheckerTest > letOk PASSED
+
+TypeCheckerTest > methodReturnOk STARTED
+
+TypeCheckerTest > methodReturnOk PASSED
+
+TypeCheckerTest > fnAppTypeArgs2 STARTED
+
+TypeCheckerTest > fnAppTypeArgs2 PASSED
+
+TypeCheckerTest > fnAppTypeArgs3 STARTED
+
+TypeCheckerTest > fnAppTypeArgs3 PASSED
+
+TypeCheckerTest > fnAppTypeArgs4 STARTED
+
+TypeCheckerTest > fnAppTypeArgs4 PASSED
+
+TypeCheckerTest > fnAppTypeArgs5 STARTED
+
+TypeCheckerTest > fnAppTypeArgs5 PASSED
+
+TypeCheckerTest > testAwaitBoolOk STARTED
+
+TypeCheckerTest > testAwaitBoolOk PASSED
+
+TypeCheckerTest > methodInSuperType STARTED
+
+TypeCheckerTest > methodInSuperType PASSED
+
+TypeCheckerTest > classParamsRewrite STARTED
+
+TypeCheckerTest > classParamsRewrite PASSED
+
+TypeCheckerTest > classParamsRewrite2 STARTED
+
+TypeCheckerTest > classParamsRewrite2 PASSED
+
+TypeCheckerTest > fnAppListUpgradableListType2 STARTED
+
+TypeCheckerTest > fnAppListUpgradableListType2 PASSED
+
+TypeCheckerTest > syncCallThis STARTED
+
+TypeCheckerTest > syncCallThis PASSED
+
+TypeCheckerTest > fnAppListUpgradableListType STARTED
+
+TypeCheckerTest > fnAppListUpgradableListType PASSED
+
+TypeCheckerTest > dataTypeTest STARTED
+
+TypeCheckerTest > dataTypeTest PASSED
+
+TypeCheckerTest > test_dataTypeParam2 STARTED
+
+TypeCheckerTest > test_dataTypeParam2 PASSED
+
+TypeCheckerTest > caseVarOk STARTED
+
+TypeCheckerTest > caseVarOk PASSED
+
+TypeCheckerTest > testAwaitAndOk STARTED
+
+TypeCheckerTest > testAwaitAndOk PASSED
+
+TypeCheckerTest > methodEmptyOk STARTED
+
+TypeCheckerTest > methodEmptyOk PASSED
+
+TypeCheckerTest > ticket414_futNeedsDataType1 STARTED
+
+TypeCheckerTest > ticket414_futNeedsDataType1 PASSED
+
+TypeCheckerTest > ticket414_futNeedsDataType2 STARTED
+
+TypeCheckerTest > ticket414_futNeedsDataType2 PASSED
+
+TypeCheckerTest > testVarDeclInit STARTED
+
+TypeCheckerTest > testVarDeclInit PASSED
+
+TypeCheckerTest > subtypingTicket101 STARTED
+
+TypeCheckerTest > subtypingTicket101 PASSED
+
+TypeCheckerTest > testWhileOk STARTED
+
+TypeCheckerTest > testWhileOk PASSED
+
+TypeCheckerTest > dataTypeSelectorsTypeParam STARTED
+
+TypeCheckerTest > dataTypeSelectorsTypeParam PASSED
+
+TypeCheckerTest > rosetreeTicket187 STARTED
+
+TypeCheckerTest > rosetreeTicket187 SKIPPED
+
+TypeCheckerTest > testClass2 STARTED
+
+TypeCheckerTest > testClass2 PASSED
+
+TypeCheckerTest > fieldInit STARTED
+
+TypeCheckerTest > fieldInit PASSED
+
+TypeCheckerTest > constructorTypeArgs STARTED
+
+TypeCheckerTest > constructorTypeArgs PASSED
+
+TypeCheckerTest > syncCallMethodThis2 STARTED
+
+TypeCheckerTest > syncCallMethodThis2 PASSED
+
+TypeCheckerTest > syncCallMethodThis3 STARTED
+
+TypeCheckerTest > syncCallMethodThis3 PASSED
+
+TypeCheckerTest > testAwaitClaimOk STARTED
+
+TypeCheckerTest > testAwaitClaimOk PASSED
+
+TypeCheckerTest > synonym1 STARTED
+
+TypeCheckerTest > synonym1 PASSED
+
+TypeCheckerTest > testListArgs STARTED
+
+TypeCheckerTest > testListArgs PASSED
+
+TypeCheckerTest > dataTypeSelectorsTypeParam2 STARTED
+
+TypeCheckerTest > dataTypeSelectorsTypeParam2 PASSED
+
+TreeUtilsTest > closestParentNotFound STARTED
+
+TreeUtilsTest > closestParentNotFound PASSED
+
+TreeUtilsTest > findChildrenListNotNull STARTED
+
+TreeUtilsTest > findChildrenListNotNull PASSED
+
+TreeUtilsTest > findChildrenMultipleTypes STARTED
+
+TreeUtilsTest > findChildrenMultipleTypes PASSED
+
+TreeUtilsTest > recurseCorrect STARTED
+
+TreeUtilsTest > recurseCorrect PASSED
+
+TreeUtilsTest > findChildrenList STARTED
+
+TreeUtilsTest > findChildrenList PASSED
+
+TreeUtilsTest > findChildrenIncludeOnlySelf STARTED
+
+TreeUtilsTest > findChildrenIncludeOnlySelf PASSED
+
+TreeUtilsTest > findChildrenIncludeSelf STARTED
+
+TreeUtilsTest > findChildrenIncludeSelf PASSED
+
+TreeUtilsTest > closestParentIgnoresSelf STARTED
+
+TreeUtilsTest > closestParentIgnoresSelf PASSED
+
+TreeUtilsTest > findChildrenListLazy STARTED
+
+TreeUtilsTest > findChildrenListLazy PASSED
+
+TreeUtilsTest > recurseForSome STARTED
+
+TreeUtilsTest > recurseForSome PASSED
+
+TreeUtilsTest > castCorrect STARTED
+
+TreeUtilsTest > castCorrect PASSED
+
+TreeUtilsTest > multiCastCorrect STARTED
+
+TreeUtilsTest > multiCastCorrect PASSED
+
+TreeUtilsTest > closestParent STARTED
+
+TreeUtilsTest > closestParent PASSED
+
+Gradle Test Executor 1 STANDARD_ERROR
+    Dec 02, 2026 7:53:47 PM org.junit.platform.launcher.core.DiscoveryIssueNotifier logIssues
+    INFO: TestEngine with ID 'junit-vintage' encountered a non-critical issue during test discovery:
+
+    (1) [INFO] The JUnit Vintage engine is deprecated and should only be used temporarily while migrating tests to JUnit Jupiter or another testing framework with native JUnit Platform support.
+
+AwaitConcurrencyRegressionTest > futGetDeadlock PASSED
+
+AwaitTimeRegressionTest > no_time_advance1 STARTED
+
+AwaitTimeRegressionTest > no_time_advance1 PASSED
+
+AwaitTimeRegressionTest > time_advance_future_get STARTED
+
+AwaitTimeRegressionTest > time_advance_future_get PASSED
+
+AwaitTimeRegressionTest > time_advance_multiple_await1 STARTED
+
+AwaitTimeRegressionTest > time_advance_multiple_await1 PASSED
+
+AwaitTimeRegressionTest > time_advance_multiple_await2 STARTED
+
+AwaitTimeRegressionTest > time_advance_multiple_await2 PASSED
+
+AwaitTimeRegressionTest > duration1 STARTED
+
+AwaitTimeRegressionTest > duration1 PASSED
+
+AwaitTimeRegressionTest > deadline1 STARTED
+
+AwaitTimeRegressionTest > deadline1 PASSED
+
+AwaitTimeRegressionTest > resource_causes_time_advance2 STARTED
+
+AwaitTimeRegressionTest > resource_causes_time_advance2 PASSED
+
+AwaitTimeRegressionTest > cost_on_methodcall STARTED
+
+AwaitTimeRegressionTest > cost_on_methodcall PASSED
+
+AwaitTimeRegressionTest > bug274 STARTED
+
+AwaitTimeRegressionTest > bug274 PASSED
+
+AwaitTimeRegressionTest > bug276 STARTED
+
+AwaitTimeRegressionTest > bug276 PASSED
+
+AwaitTimeRegressionTest > scheduler_deadline STARTED
+
+AwaitTimeRegressionTest > scheduler_deadline PASSED
+
+AwaitTimeRegressionTest > costStmtBug160 STARTED
+
+AwaitTimeRegressionTest > costStmtBug160 PASSED
+
+AwaitTimeRegressionTest > dc_in_main STARTED
+
+AwaitTimeRegressionTest > dc_in_main PASSED
+
+AwaitTimeRegressionTest > ticket258 STARTED
+
+AwaitTimeRegressionTest > ticket258 PASSED
+
+AwaitTimeRegressionTest > resource_and_methods STARTED
+
+AwaitTimeRegressionTest > resource_and_methods PASSED
+
+AwaitTimeRegressionTest > block_vs_await_time_advance STARTED
+
+AwaitTimeRegressionTest > block_vs_await_time_advance PASSED
+
+AwaitTimeRegressionTest > deadline1_1arg STARTED
+
+AwaitTimeRegressionTest > deadline1_1arg PASSED
+
+AwaitTimeRegressionTest > scheduler_fields STARTED
+
+AwaitTimeRegressionTest > scheduler_fields PASSED
+
+AwaitTimeRegressionTest > resource_causes_time_advance STARTED
+
+AwaitTimeRegressionTest > resource_causes_time_advance PASSED
+
+AwaitTimeRegressionTest > resource_accounting STARTED
+
+AwaitTimeRegressionTest > resource_accounting PASSED
+
+AwaitTimeRegressionTest > scheduler_fields2 STARTED
+
+AwaitTimeRegressionTest > scheduler_fields2 PASSED
+
+AwaitTimeRegressionTest > resource_and_time_advance2 STARTED
+
+AwaitTimeRegressionTest > resource_and_time_advance2 PASSED
+
+AwaitTimeRegressionTest > time_advance_multiple_duration STARTED
+
+AwaitTimeRegressionTest > time_advance_multiple_duration PASSED
+
+MaudeBuiltinMaxTest > booleanMaximum STARTED
+
+MaudeBuiltinMaxTest > booleanMaximum PASSED
+
+MaudeBuiltinMaxTest > rationalMaximum STARTED
+
+MaudeBuiltinMaxTest > rationalMaximum PASSED
+
+MaudeBuiltinMaxTest > integerMaximum STARTED
+
+MaudeBuiltinMaxTest > integerMaximum PASSED
+
+MaudeBuiltinMaxTest > stringMaximum STARTED
+
+MaudeBuiltinMaxTest > stringMaximum PASSED
+
+DuplicateCheckTest > interfaceDuplicates STARTED
+
+DuplicateCheckTest > interfaceDuplicates PASSED
+
+DuplicateCheckTest > duplicateClasses STARTED
+
+DuplicateCheckTest > duplicateClasses PASSED
+
+DuplicateCheckTest > duplicatePartialFunctions STARTED
+
+DuplicateCheckTest > duplicatePartialFunctions PASSED
+
+DuplicateCheckTest > datatypeDuplicates STARTED
+
+DuplicateCheckTest > datatypeDuplicates PASSED
+
+DuplicateCheckTest > typeDuplicates2 STARTED
+
+DuplicateCheckTest > typeDuplicates2 PASSED
+
+DuplicateCheckTest > duplicateFunctions STARTED
+
+DuplicateCheckTest > duplicateFunctions PASSED
+
+DuplicateCheckTest > typeDuplicates STARTED
+
+DuplicateCheckTest > typeDuplicates PASSED
+
+InterfaceDeclarationTest > extendingReversed STARTED
+
+InterfaceDeclarationTest > extendingReversed PASSED
+
+InterfaceDeclarationTest > circular STARTED
+
+InterfaceDeclarationTest > circular PASSED
+
+InterfaceDeclarationTest > trivial STARTED
+
+InterfaceDeclarationTest > trivial PASSED
+
+InterfaceDeclarationTest > extending STARTED
+
+InterfaceDeclarationTest > extending PASSED
+
+InterfaceDeclarationTest > extendingUndefined STARTED
+
+InterfaceDeclarationTest > extendingUndefined PASSED
+
+InterfaceDeclarationTest > mutuallyCircular STARTED
+
+InterfaceDeclarationTest > mutuallyCircular PASSED
+
+InterfaceDeclarationTest > mutuallyCircularIndirect STARTED
+
+InterfaceDeclarationTest > mutuallyCircularIndirect PASSED
+
+VarResolutionTest > testLocalVar STARTED
+
+VarResolutionTest > testLocalVar PASSED
+
+VarResolutionTest > testPatternVar STARTED
+
+VarResolutionTest > testPatternVar PASSED
+
+VarResolutionTest > testFunctionParam STARTED
+
+VarResolutionTest > testFunctionParam PASSED
+
+VarResolutionTest > testFieldUse STARTED
+
+VarResolutionTest > testFieldUse PASSED
+
+VarResolutionTest > testNestedLetExp2 STARTED
+
+VarResolutionTest > testNestedLetExp2 PASSED
+
+VarResolutionTest > testNestedLetExp3 STARTED
+
+VarResolutionTest > testNestedLetExp3 PASSED
+
+VarResolutionTest > testNestedLetExp4 STARTED
+
+VarResolutionTest > testNestedLetExp4 PASSED
+
+VarResolutionTest > testNestedLetExp5 STARTED
+
+VarResolutionTest > testNestedLetExp5 PASSED
+
+VarResolutionTest > testNestedPatternVar STARTED
+
+VarResolutionTest > testNestedPatternVar PASSED
+
+VarResolutionTest > testLetExp STARTED
+
+VarResolutionTest > testLetExp PASSED
+
+VarResolutionTest > testNestedLetExp STARTED
+
+VarResolutionTest > testNestedLetExp PASSED
+
+AddRemoveInterfacesTest > addImplements STARTED
+
+AddRemoveInterfacesTest > addImplements PASSED
+
+AddRemoveInterfacesTest > addIfaceDecl STARTED
+
+AddRemoveInterfacesTest > addIfaceDecl PASSED
+
+AddRemoveInterfacesTest > removeImplements STARTED
+
+AddRemoveInterfacesTest > removeImplements PASSED
+
+AddRemoveInterfacesTest > addRemoveImplements STARTED
+
+AddRemoveInterfacesTest > addRemoveImplements PASSED
+
+AddRemoveInterfacesTest > modifyIfaceDeclAddMethodSig STARTED
+
+AddRemoveInterfacesTest > modifyIfaceDeclAddMethodSig PASSED
+
+AddRemoveInterfacesTest > addRemove2Implements STARTED
+
+AddRemoveInterfacesTest > addRemove2Implements PASSED
+
+AddRemoveInterfacesTest > modifyIfaceDeclRemoveMethodSig STARTED
+
+AddRemoveInterfacesTest > modifyIfaceDeclRemoveMethodSig PASSED
+
+AddRemoveInterfacesTest > removeIfaceDecl STARTED
+
+AddRemoveInterfacesTest > removeIfaceDecl PASSED
+
+AddRemoveInterfacesTest > removeImplementsNotFound STARTED
+
+AddRemoveInterfacesTest > removeImplementsNotFound PASSED
+
+ApplicationConditionsTest > complexExpression1 STARTED
+
+ApplicationConditionsTest > complexExpression1 PASSED
+
+ApplicationConditionsTest > evaluateFalse STARTED
+
+ApplicationConditionsTest > evaluateFalse PASSED
+
+ApplicationConditionsTest > disjunction STARTED
+
+ApplicationConditionsTest > disjunction PASSED
+
+ApplicationConditionsTest > evaluateTrue STARTED
+
+ApplicationConditionsTest > evaluateTrue PASSED
+
+ApplicationConditionsTest > conjunction STARTED
+
+ApplicationConditionsTest > conjunction PASSED
+
+ApplicationConditionsTest > negation STARTED
+
+ApplicationConditionsTest > negation PASSED
+
+ApplicationConditionsTest > parenthesis STARTED
+
+ApplicationConditionsTest > parenthesis PASSED
+
+ApplicationConditionsTest > singleAppCondFeature STARTED
+
+ApplicationConditionsTest > singleAppCondFeature PASSED
+
+ApplicationConditionsTest > withAttributes STARTED
+
+ApplicationConditionsTest > withAttributes SKIPPED
+
+DeltaAttributesBooleanTest > [0] > passFeatureAsBoolean[0] STARTED
+
+DeltaAttributesBooleanTest > [0] > passFeatureAsBoolean[0] PASSED
+
+DeltaAttributesBooleanTest > [0] > passBooleanConstant[0] STARTED
+
+DeltaAttributesBooleanTest > [0] > passBooleanConstant[0] PASSED
+
+DeltaAttributesBooleanTest > [0] > passFeatureAsBoolean2[0] STARTED
+
+DeltaAttributesBooleanTest > [0] > passFeatureAsBoolean2[0] PASSED
+
+DeltaAttributesBooleanTest > [0] > passBooleanFeatureAttribute[0] STARTED
+
+DeltaAttributesBooleanTest > [0] > passBooleanFeatureAttribute[0] PASSED
+
+DeltaAttributesBooleanTest > [1] > passFeatureAsBoolean[1] STARTED
+
+DeltaAttributesBooleanTest > [1] > passFeatureAsBoolean[1] PASSED
+
+DeltaAttributesBooleanTest > [1] > passBooleanConstant[1] STARTED
+
+DeltaAttributesBooleanTest > [1] > passBooleanConstant[1] PASSED
+
+DeltaAttributesBooleanTest > [1] > passFeatureAsBoolean2[1] STARTED
+
+DeltaAttributesBooleanTest > [1] > passFeatureAsBoolean2[1] PASSED
+
+DeltaAttributesBooleanTest > [1] > passBooleanFeatureAttribute[1] STARTED
+
+DeltaAttributesBooleanTest > [1] > passBooleanFeatureAttribute[1] PASSED
+
+DeltaAttributesMixedTest > deltaParserIlltyped STARTED
+
+DeltaAttributesMixedTest > deltaParserIlltyped PASSED
+
+DeltaAttributesMixedTest > passBooleanFeatureAttributes1b STARTED
+
+DeltaAttributesMixedTest > passBooleanFeatureAttributes1b PASSED
+
+DeltaAttributesMixedTest > passBooleanFeatureAttributes2b STARTED
+
+DeltaAttributesMixedTest > passBooleanFeatureAttributes2b PASSED
+
+DeltaAttributesMixedTest > passBooleanFeatureAttributes4b STARTED
+
+DeltaAttributesMixedTest > passBooleanFeatureAttributes4b PASSED
+
+DeltaAttributesMixedTest > passBooleanFeatureAttributes4Flat STARTED
+
+DeltaAttributesMixedTest > passBooleanFeatureAttributes4Flat PASSED
+
+DeltaAttributesMixedTest > passBooleanFeatureAttributes1 STARTED
+
+DeltaAttributesMixedTest > passBooleanFeatureAttributes1 PASSED
+
+DeltaAttributesMixedTest > passBooleanFeatureAttributes2 STARTED
+
+DeltaAttributesMixedTest > passBooleanFeatureAttributes2 PASSED
+
+DeltaAttributesMixedTest > passBooleanFeatureAttributes3 STARTED
+
+DeltaAttributesMixedTest > passBooleanFeatureAttributes3 PASSED
+
+DeltaAttributesMixedTest > passBooleanFeatureAttributes4 STARTED
+
+DeltaAttributesMixedTest > passBooleanFeatureAttributes4 PASSED
+
+DeltaAttributesMixedTest > deltaParserNPE1 STARTED
+
+DeltaAttributesMixedTest > deltaParserNPE1 PASSED
+
+DeltaAttributesMixedTest > passFeaturesAsBooleans STARTED
+
+DeltaAttributesMixedTest > passFeaturesAsBooleans PASSED
+
+DeltaSamplesTest > test_P2P_P1 STARTED
+
+DeltaSamplesTest > test_P2P_P1 STANDARD_ERROR
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/deltas/PeerToPeer.abs:49:9:Warning: The constructor ABS.StdLib.InsertAssoc is deprecated (use exported functions instead).
+        db = InsertAssoc(Pair(fId,file), db);
+    --------^
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/deltas/PeerToPeer.abs:119:23:Warning: The constructor ABS.StdLib.EmptySet is deprecated (use exported functions instead).
+        Filenames fNames = EmptySet;
+    ----------------------^
+
+DeltaSamplesTest > test_P2P_P1 PASSED
+
+DeltaSamplesTest > test_P2P_P2 STARTED
+
+DeltaSamplesTest > test_P2P_P2 STANDARD_ERROR
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/deltas/PeerToPeer.abs:49:9:Warning: The constructor ABS.StdLib.InsertAssoc is deprecated (use exported functions instead).
+        db = InsertAssoc(Pair(fId,file), db);
+    --------^
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/deltas/PeerToPeer.abs:119:23:Warning: The constructor ABS.StdLib.EmptySet is deprecated (use exported functions instead).
+        Filenames fNames = EmptySet;
+    ----------------------^
+
+DeltaSamplesTest > test_P2P_P2 PASSED
+
+DeltaSamplesTest > test_P2P_P4 STARTED
+
+DeltaSamplesTest > test_P2P_P4 STANDARD_ERROR
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/deltas/PeerToPeer.abs:49:9:Warning: The constructor ABS.StdLib.InsertAssoc is deprecated (use exported functions instead).
+        db = InsertAssoc(Pair(fId,file), db);
+    --------^
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/deltas/PeerToPeer.abs:119:23:Warning: The constructor ABS.StdLib.EmptySet is deprecated (use exported functions instead).
+        Filenames fNames = EmptySet;
+    ----------------------^
+
+DeltaSamplesTest > test_P2P_P4 PASSED
+
+DeltaSamplesTest > test_P2P_tc STARTED
+
+DeltaSamplesTest > test_P2P_tc STANDARD_ERROR
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/deltas/PeerToPeer.abs:49:9:Warning: The constructor ABS.StdLib.InsertAssoc is deprecated (use exported functions instead).
+        db = InsertAssoc(Pair(fId,file), db);
+    --------^
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/deltas/PeerToPeer.abs:119:23:Warning: The constructor ABS.StdLib.EmptySet is deprecated (use exported functions instead).
+        Filenames fNames = EmptySet;
+    ----------------------^
+
+DeltaSamplesTest > test_P2P_tc PASSED
+
+DeltaSamplesTest > test_ticket280 STARTED
+
+DeltaSamplesTest > test_ticket280 STANDARD_ERROR
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/deltas/bug280.abs:1:0:Warning: no main block found.
+    module M; export *;
+    ^
+
+DeltaSamplesTest > test_ticket280 PASSED
+
+DeltaSamplesTest > test_ticket329 STARTED
+
+DeltaSamplesTest > test_ticket329 STANDARD_ERROR
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/deltas/bug329.abs:10:6:Name Derr cannot be resolved.
+    delta Derr when F;
+    -----^
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/deltas/bug329.abs:8:0:Warning: Deltas missing in product line PL (dead deltas): D.
+    productline PL;
+    ^
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/deltas/bug329.abs:1:0:Warning: no main block found.
+    module M;
+    ^
+
+DeltaSamplesTest > test_ticket329 PASSED
+
+DeltaSamplesTest > test_ticket332_check STARTED
+
+DeltaSamplesTest > test_ticket332_check STANDARD_ERROR
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/deltas/ticket332.abs:1:0:Warning: no main block found.
+    module DE;
+    ^
+
+DeltaSamplesTest > test_ticket332_check PASSED
+
+DeltaSamplesTest > test_ticket332_parse STARTED
+
+DeltaSamplesTest > test_ticket332_parse STANDARD_ERROR
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/deltas/ticket332.abs:1:0:Warning: no main block found.
+    module DE;
+    ^
+
+DeltaSamplesTest > test_ticket332_parse PASSED
+
+DeltaSamplesTest > test_ticket322_P STARTED
+
+DeltaSamplesTest > test_ticket322_P STANDARD_ERROR
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/deltas/bug322.abs:1:0:Warning: no main block found.
+    module M;
+    ^
+
+DeltaSamplesTest > test_ticket322_P PASSED
+
+DeltaSamplesTest > test_ticket322_Q STARTED
+
+DeltaSamplesTest > test_ticket322_Q STANDARD_ERROR
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/deltas/bug322.abs:1:0:Warning: no main block found.
+    module M;
+    ^
+
+DeltaSamplesTest > test_ticket322_Q PASSED
+
+DeltaSamplesTest > test_ticket324_A STARTED
+
+DeltaSamplesTest > test_ticket324_A SKIPPED
+
+DeltaSamplesTest > test_ticket324_B STARTED
+
+DeltaSamplesTest > test_ticket324_B STANDARD_ERROR
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/deltas/bug324.abs:1:0:Warning: no main block found.
+    module C;
+    ^
+
+DeltaSamplesTest > test_ticket324_B PASSED
+
+DeltaSamplesTest > test_ticket361_P STARTED
+
+DeltaSamplesTest > test_ticket361_P STANDARD_ERROR
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/deltas/ticket361.abs:1:0:Warning: no main block found.
+    module M1;
+    ^
+
+DeltaSamplesTest > test_ticket361_P PASSED
+
+DeltaSamplesTest > test_ticket329_missingLineNo STARTED
+
+DeltaSamplesTest > test_ticket329_missingLineNo STANDARD_ERROR
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/deltas/bug329.abs:10:6:Name Derr cannot be resolved.
+    delta Derr when F;
+    -----^
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/deltas/bug329.abs:8:0:Warning: Deltas missing in product line PL (dead deltas): D.
+    productline PL;
+    ^
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/deltas/bug329.abs:1:0:Warning: no main block found.
+    module M;
+    ^
+
+DeltaSamplesTest > test_ticket329_missingLineNo PASSED
+
+ModifyInterfacesTest > addMethodSig STARTED
+
+ModifyInterfacesTest > addMethodSig PASSED
+
+ModifyInterfacesTest > removeMethodSig STARTED
+
+ModifyInterfacesTest > removeMethodSig PASSED
+
+ProductDeclarationTest > complexExpression STARTED
+
+ProductDeclarationTest > complexExpression PASSED
+
+ProductDeclarationTest > rightSideProductName STARTED
+
+ProductDeclarationTest > rightSideProductName PASSED
+
+ProductDeclarationTest > productName STARTED
+
+ProductDeclarationTest > productName PASSED
+
+ProductDeclarationTest > cylicProduct STARTED
+
+ProductDeclarationTest > cylicProduct PASSED
+
+ProductDeclarationTest > validProduct STARTED
+
+ProductDeclarationTest > validProduct PASSED
+
+ProductDeclarationTest > unorderedProduct STARTED
+
+ProductDeclarationTest > unorderedProduct PASSED
+
+ProductDeclarationTest > productFeatureSet STARTED
+
+ProductDeclarationTest > productFeatureSet PASSED
+
+ProductDeclarationTest > invalidProduct STARTED
+
+ProductDeclarationTest > invalidProduct PASSED
+
+ProductDeclarationTest > undeclaredProduct STARTED
+
+ProductDeclarationTest > undeclaredProduct PASSED
+
+ProductDeclarationTest > productIntersect STARTED
+
+ProductDeclarationTest > productIntersect PASSED
+
+ProductDeclarationTest > complexExpressionWithParenthesis STARTED
+
+ProductDeclarationTest > complexExpressionWithParenthesis PASSED
+
+ProductDeclarationTest > productUnion STARTED
+
+ProductDeclarationTest > productUnion PASSED
+
+ProductDeclarationTest > productDifference STARTED
+
+ProductDeclarationTest > productDifference PASSED
+
+ProductDeclarationTest > oldProductSyntax STARTED
+
+ProductDeclarationTest > oldProductSyntax PASSED
+
+ProgramAbstractionTest > addClass STARTED
+
+ProgramAbstractionTest > addClass PASSED
+
+ProgramAbstractionTest > modifyClass STARTED
+
+ProgramAbstractionTest > modifyClass PASSED
+
+ProgramAbstractionTest > removeClass STARTED
+
+ProgramAbstractionTest > removeClass STANDARD_OUT
+    ******
+      Class: ABS.DC.CloudProvider
+        Fields:
+          String name
+          Int nextInstanceId
+          Rat accumulatedCostOfKilledDCs
+          Map<String,Map<Resourcetype,Rat>> instanceDescriptions
+          Set<DeploymentComponent> launchedInstances
+          Set<DeploymentComponent> acquiredInstances
+          Set<DeploymentComponent> killedInstances
+        Methods:
+          DeploymentComponent createInstance(String,Map<Resourcetype,Rat>)
+          Unit addInstanceDescription(Pair<String,Map<Resourcetype,Rat>>)
+          DeploymentComponent prelaunchInstanceNamed(String)
+          Bool acquireInstance(DeploymentComponent)
+          DeploymentComponent prelaunchInstance(Map<Resourcetype,Rat>)
+          Rat getAccumulatedCost()
+          Unit setInstanceDescriptions(Map<String,Map<Resourcetype,Rat>>)
+          Map<String,Map<Resourcetype,Rat>> getInstanceDescriptions()
+          Unit removeInstanceDescription(String)
+          Bool releaseInstance(DeploymentComponent)
+          DeploymentComponent launchInstance(Map<Resourcetype,Rat>)
+          Unit internalShutdownInstance(DeploymentComponentForCloudProvider)
+          DeploymentComponent launchInstanceNamed(String)
+          Bool shutdownInstance(DeploymentComponent)
+          Unit shutdown()
+      Class: ABS.DC.DeploymentComponent
+        Fields:
+          List<Rat> bwhistory
+          InfRat memory
+          List<Rat> bwhistorytotal
+          Time creationTime
+          String description
+          Rat memoryconsumed
+          List<Rat> memoryhistory
+          InfRat cpunext
+          CloudProviderForDeploymentComponent cloudprovider
+          Rat cpuconsumed
+          Rat costPerInterval
+          Bool is_shutdown
+          Int paymentInterval
+          Rat shutdownDuration
+          InfRat bw
+          Bool initialized
+          Maybe<Time> shutdownTime
+          Rat startupDuration
+          Map<Resourcetype,Rat> initconfig
+          Rat bwconsumed
+          InfRat cpu
+          InfRat memorynext
+          Rat numberOfCores
+          List<Rat> cpuhistory
+          List<Rat> cpuhistorytotal
+          InfRat bwnext
+          List<Rat> memoryhistorytotal
+        Methods:
+          Rat getNumberOfCores()
+          String getName()
+          Unit setProvider(CloudProviderForDeploymentComponent)
+          Bool release()
+          Rat getStartupDuration()
+          Rat consumeCost(Rat)
+          Rat incrementResources(Rat,Resourcetype)
+          Unit advanceTimeBy1Tick()
+          Rat getAccumulatedCost()
+          Bool acquire()
+          DeploymentComponent convertToDC()
+          InfRat total(Resourcetype)
+          Rat transfer(DeploymentComponent,Rat,Resourcetype)
+          Rat load(Resourcetype,Int)
+          Int getPaymentInterval()
+          Rat getShutdownDuration()
+          Rat decrementResources(Rat,Resourcetype)
+          CloudProvider getProvider()
+          Time getCreationTime()
+          Rat getCostPerInterval()
+          Bool shutdown()
+      Class: ABS.Meta.Runtime
+        Fields:
+        Methods:
+          ProductLine getProductLine()
+      Interface: ABS.DC.CloudProvider
+        Methods:
+          Unit addInstanceDescription(Pair<String,Map<Resourcetype,Rat>>)
+          Bool acquireInstance(DeploymentComponent)
+          DeploymentComponent prelaunchInstanceNamed(String)
+          DeploymentComponent prelaunchInstance(Map<Resourcetype,Rat>)
+          Rat getAccumulatedCost()
+          Unit setInstanceDescriptions(Map<String,Map<Resourcetype,Rat>>)
+          Map<String,Map<Resourcetype,Rat>> getInstanceDescriptions()
+          Unit removeInstanceDescription(String)
+          Bool releaseInstance(DeploymentComponent)
+          DeploymentComponent launchInstance(Map<Resourcetype,Rat>)
+          DeploymentComponent launchInstanceNamed(String)
+          Bool shutdownInstance(DeploymentComponent)
+          Unit shutdown()
+      Interface: ABS.DC.CloudProviderForDeploymentComponent
+        Methods:
+          Unit internalShutdownInstance(DeploymentComponentForCloudProvider)
+      Interface: ABS.DC.DeploymentComponent
+        Methods:
+          Rat getNumberOfCores()
+          String getName()
+          Bool release()
+          Rat getStartupDuration()
+          Rat incrementResources(Rat,Resourcetype)
+          Rat getAccumulatedCost()
+          Bool acquire()
+          InfRat total(Resourcetype)
+          Rat transfer(DeploymentComponent,Rat,Resourcetype)
+          Rat load(Resourcetype,Int)
+          Int getPaymentInterval()
+          Rat getShutdownDuration()
+          Rat decrementResources(Rat,Resourcetype)
+          CloudProvider getProvider()
+          Time getCreationTime()
+          Rat getCostPerInterval()
+          Bool shutdown()
+      Interface: ABS.DC.DeploymentComponentForCloudProvider
+        Methods:
+          Unit setProvider(CloudProviderForDeploymentComponent)
+      Interface: ABS.Meta.Class
+        Methods:
+          String getName()
+          Unit removeMethod(String)
+          Method getMethod(String)
+          Unit addMethod(String,Method)
+      Interface: ABS.Meta.Cog
+        Methods:
+          Unit setScheduler(ProcessScheduler)
+          Unit info()
+      Interface: ABS.Meta.Delta
+        Methods:
+          String getName()
+          Unit apply()
+      Interface: ABS.Meta.Feature
+        Methods:
+          String getName()
+      Interface: ABS.Meta.Method
+        Methods:
+      Interface: ABS.Meta.ObjectMirror
+        Methods:
+          Class getClass()
+          Bool respondsTo(String)
+          Object getFieldValue()
+          Unit setFieldValue(Object)
+          Unit setClass(Class)
+          String getClassName()
+          Unit setCog(Cog)
+          Cog getCog()
+      Interface: ABS.Meta.ProcessScheduler
+        Methods:
+          Process schedule(List<Process>)
+      Interface: ABS.Meta.Product
+        Methods:
+          String getName()
+          Set<String> getFeatures()
+      Interface: ABS.Meta.ProductLine
+        Methods:
+          Product getProduct(String)
+          Unit removeProduct(Product)
+          Unit addProduct(Product)
+          Product getCurrentProduct()
+      Interface: ABS.Meta.Runtime
+        Methods:
+          ProductLine getProductLine()
+      Interface: ABS.SmartDeploy.SmartDeployInterface
+        Methods:
+      Interface: ABS.StdLib.Object
+        Methods:
+
+
+ProgramAbstractionTest > removeClass PASSED
+
+ProgramAbstractionTest > core STARTED
+
+ProgramAbstractionTest > core PASSED
+
+TopologicalSortingTest > test0_1 STARTED
+
+TopologicalSortingTest > test0_1 PASSED
+
+TopologicalSortingTest > testCycle STARTED
+
+TopologicalSortingTest > testCycle PASSED
+
+TopologicalSortingTest > testCycle2 STARTED
+
+TopologicalSortingTest > testCycle2 PASSED
+
+VarResolutionTest > nonFieldTest STARTED
+
+VarResolutionTest > nonFieldTest PASSED
+
+VarResolutionTest > fromModifierToSameClassModifierTest STARTED
+
+VarResolutionTest > fromModifierToSameClassModifierTest PASSED
+
+VarResolutionTest > fromModifyMethodModifierToCoreTest STARTED
+
+VarResolutionTest > fromModifyMethodModifierToCoreTest PASSED
+
+VarResolutionTest > fromAddFieldModifierToCoreTest STARTED
+
+VarResolutionTest > fromAddFieldModifierToCoreTest PASSED
+
+VarResolutionTest > fromModifierToOtherModifyClassModifierTest STARTED
+
+VarResolutionTest > fromModifierToOtherModifyClassModifierTest PASSED
+
+VarResolutionTest > fromAddFieldModifierToCoreTest2 STARTED
+
+VarResolutionTest > fromAddFieldModifierToCoreTest2 PASSED
+
+VarResolutionTest > fromModifierToOtherAddClassModifierTest STARTED
+
+VarResolutionTest > fromModifierToOtherAddClassModifierTest PASSED
+
+VarResolutionTest > defUseMultipleFiles STARTED
+
+VarResolutionTest > defUseMultipleFiles PASSED
+
+VarResolutionTest > fromAddMethodModifierToCoreTest STARTED
+
+VarResolutionTest > fromAddMethodModifierToCoreTest PASSED
+
+SearchSolutionsTest > SearchSolutionsNoAttr STARTED
+
+SearchSolutionsTest > SearchSolutionsNoAttr PASSED
+
+SearchSolutionsTest > SearchSolutions STARTED
+
+SearchSolutionsTest > SearchSolutions PASSED
+
+SearchSolutionsTest > CheckEmptyProduct STARTED
+
+SearchSolutionsTest > CheckEmptyProduct PASSED
+
+ParFnAppTest > callWithAnonymousFunction STARTED
+
+ParFnAppTest > callWithAnonymousFunction PASSED
+
+ParFnAppTest > deepParametricCall STARTED
+
+ParFnAppTest > deepParametricCall PASSED
+
+ParFnAppTest > nestedCalls STARTED
+
+ParFnAppTest > nestedCalls PASSED
+
+ParFnAppTest > parametricIdentity STARTED
+
+ParFnAppTest > parametricIdentity PASSED
+
+ParFnAppTest > anonymousSimpleClosure STARTED
+
+ParFnAppTest > anonymousSimpleClosure PASSED
+
+ParFnAppTest > simpleCycle STARTED
+
+ParFnAppTest > simpleCycle PASSED
+
+ParFnAppTest > simpleParametricCall STARTED
+
+ParFnAppTest > simpleParametricCall PASSED
+
+ParFnAppTest > tooManyArgs STARTED
+
+ParFnAppTest > tooManyArgs PASSED
+
+ParFnAppTest > anonymousNestedClosure STARTED
+
+ParFnAppTest > anonymousNestedClosure PASSED
+
+ParFnAppTest > indirectCycle STARTED
+
+ParFnAppTest > indirectCycle PASSED
+
+ParFnAppTest > tooManyArgsForFuncParam STARTED
+
+ParFnAppTest > tooManyArgsForFuncParam PASSED
+
+ParFnAppTest > callingUnknown STARTED
+
+ParFnAppTest > callingUnknown PASSED
+
+ParFnAppTest > closureParamSameNameAsFunctionParam STARTED
+
+ParFnAppTest > closureParamSameNameAsFunctionParam PASSED
+
+ParFnAppTest > sameAnonTwiceTwoClosureParams STARTED
+
+ParFnAppTest > sameAnonTwiceTwoClosureParams PASSED
+
+ParFnAppTest > parametricCallInBody STARTED
+
+ParFnAppTest > parametricCallInBody PASSED
+
+ParFnAppTest > deepFieldUseInAnon STARTED
+
+ParFnAppTest > deepFieldUseInAnon PASSED
+
+ParFnAppTest > recursionWithClosure STARTED
+
+ParFnAppTest > recursionWithClosure PASSED
+
+ParFnAppTest > bigCycle STARTED
+
+ParFnAppTest > bigCycle PASSED
+
+ParFnAppTest > importExpansion STARTED
+
+ParFnAppTest > importExpansion PASSED
+
+ParFnAppTest > tooManyFuncArgs STARTED
+
+ParFnAppTest > tooManyFuncArgs PASSED
+
+ParFnAppTest > tooFewArgs STARTED
+
+ParFnAppTest > tooFewArgs PASSED
+
+ParFnAppTest > parametricFunctionReturnType STARTED
+
+ParFnAppTest > parametricFunctionReturnType PASSED
+
+ParFnAppTest > sameAnonTwiceTwoExpansions STARTED
+
+ParFnAppTest > sameAnonTwiceTwoExpansions PASSED
+
+ParFnAppTest > recursion STARTED
+
+ParFnAppTest > recursion PASSED
+
+ParFnAppTest > tooFewArgsForFuncParam STARTED
+
+ParFnAppTest > tooFewArgsForFuncParam PASSED
+
+ParFnAppTest > fieldUseInAnon STARTED
+
+ParFnAppTest > fieldUseInAnon PASSED
+
+ParFnAppTest > anonymousTooFewArgs STARTED
+
+ParFnAppTest > anonymousTooFewArgs PASSED
+
+ParFnAppTest > anonymousTooManyArgs STARTED
+
+ParFnAppTest > anonymousTooManyArgs PASSED
+
+ParFnAppTest > usageInTrait STARTED
+
+ParFnAppTest > usageInTrait PASSED
+
+ParFnAppTest > tooFewFuncArgs STARTED
+
+ParFnAppTest > tooFewFuncArgs PASSED
+
+ParFnAppTest > multipleAnonsUsingSameClosureVar STARTED
+
+ParFnAppTest > multipleAnonsUsingSameClosureVar PASSED
+
+ParFnAppTest > fieldUseInParametric STARTED
+
+ParFnAppTest > fieldUseInParametric PASSED
+
+ParFnAppTest > invalidCallToAlreadyExpanded STARTED
+
+ParFnAppTest > invalidCallToAlreadyExpanded PASSED
+
+AwaitGuardNormalizationTest > normalizeClassMethodAndDeltaMethod STARTED
+
+AwaitGuardNormalizationTest > normalizeClassMethodAndDeltaMethod PASSED
+
+AwaitGuardNormalizationTest > fieldFutureRemainsAFieldReference STARTED
+
+AwaitGuardNormalizationTest > fieldFutureRemainsAFieldReference PASSED
+
+AwaitGuardNormalizationTest > mergeDurationBoundsAtRuntime STARTED
+
+AwaitGuardNormalizationTest > mergeDurationBoundsAtRuntime PASSED
+
+AwaitGuardNormalizationTest > orderDurationFuturesAndOneBooleanGuard STARTED
+
+AwaitGuardNormalizationTest > orderDurationFuturesAndOneBooleanGuard PASSED
+
+AwaitGuardNormalizationTest > mergeOnlyBooleanGuards STARTED
+
+AwaitGuardNormalizationTest > mergeOnlyBooleanGuards PASSED
+
+AwaitGuardNormalizationTest > normalizationIsIdempotent STARTED
+
+AwaitGuardNormalizationTest > normalizationIsIdempotent PASSED
+
+AwaitGuardNormalizationTest > generatedMaximumIsFullyQualified STARTED
+
+AwaitGuardNormalizationTest > generatedMaximumIsFullyQualified PASSED
+
+AwaitGuardNormalizationTest > futureOnlyConjunctionKeepsOrder STARTED
+
+AwaitGuardNormalizationTest > futureOnlyConjunctionKeepsOrder PASSED
+
+AwaitGuardNormalizationTest > singleGuardIsUnchanged STARTED
+
+AwaitGuardNormalizationTest > singleGuardIsUnchanged PASSED
+
+AwaitGuardNormalizationTest > everyOrderingHasTheSameNormalForm STARTED
+
+AwaitGuardNormalizationTest > everyOrderingHasTheSameNormalForm PASSED
+
+ParseSamplesTest > [examples/PeerToPeer.abs, null] > test[examples/PeerToPeer.abs, null] STARTED
+
+ParseSamplesTest > [examples/PeerToPeer.abs, null] > test[examples/PeerToPeer.abs, null] PASSED
+
+ParseSamplesTest > [examples/PingPong.abs, null] > test[examples/PingPong.abs, null] STARTED
+
+ParseSamplesTest > [examples/PingPong.abs, null] > test[examples/PingPong.abs, null] PASSED
+
+ParseSamplesTest > [examples/BoundedBuffer.abs, null] > test[examples/BoundedBuffer.abs, null] STARTED
+
+ParseSamplesTest > [examples/BoundedBuffer.abs, null] > test[examples/BoundedBuffer.abs, null] PASSED
+
+ParseSamplesTest > [examples/SmartHome/abs/, null] > test[examples/SmartHome/abs/, null] STARTED
+
+ParseSamplesTest > [examples/SmartHome/abs/, null] > test[examples/SmartHome/abs/, null] PASSED
+
+ParseSamplesTest > [examples/SmartHome/abs/, OilHeating] > test[examples/SmartHome/abs/, OilHeating] STARTED
+
+ParseSamplesTest > [examples/SmartHome/abs/, OilHeating] > test[examples/SmartHome/abs/, OilHeating] PASSED
+
+ParseSamplesTest > [examples/SmartHome/abs/, ElectricHeating] > test[examples/SmartHome/abs/, ElectricHeating] STARTED
+
+ParseSamplesTest > [examples/SmartHome/abs/, ElectricHeating] > test[examples/SmartHome/abs/, ElectricHeating] PASSED
+
+ParseSamplesTest > [examples/SmartHome/abs/, Test] > test[examples/SmartHome/abs/, Test] STARTED
+
+ParseSamplesTest > [examples/SmartHome/abs/, Test] > test[examples/SmartHome/abs/, Test] PASSED
+
+ParseSamplesTest > [examples/chatPL/, null] > test[examples/chatPL/, null] STARTED
+
+ParseSamplesTest > [examples/chatPL/, null] > test[examples/chatPL/, null] STANDARD_ERROR
+    examples/chatPL/ChatPL.abs:1:0:Warning: Deltas missing in product line ChatPL (dead deltas): DNoVoice,DNoFiles,DNoVideo,NoVoice.
+    productline ChatPL;
+    ^
+
+ParseSamplesTest > [examples/chatPL/, null] > test[examples/chatPL/, null] PASSED
+
+ParseSamplesTest > [examples/chatPL/, LowEnd] > test[examples/chatPL/, LowEnd] STARTED
+
+ParseSamplesTest > [examples/chatPL/, LowEnd] > test[examples/chatPL/, LowEnd] STANDARD_ERROR
+    examples/chatPL/ChatPL.abs:1:0:Warning: Deltas missing in product line ChatPL (dead deltas): DNoVoice,DNoFiles,DNoVideo,NoVoice.
+    productline ChatPL;
+    ^
+
+ParseSamplesTest > [examples/chatPL/, LowEnd] > test[examples/chatPL/, LowEnd] PASSED
+
+ParseSamplesTest > [abssamples/RandomBool.abs, null] > test[abssamples/RandomBool.abs, null] STARTED
+
+ParseSamplesTest > [abssamples/RandomBool.abs, null] > test[abssamples/RandomBool.abs, null] STANDARD_ERROR
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/RandomBool.abs:1:0:Warning: no main block found.
+    module Random;
+    ^
+
+ParseSamplesTest > [abssamples/RandomBool.abs, null] > test[abssamples/RandomBool.abs, null] PASSED
+
+ParseSamplesTest > [abssamples/ReplicationSystem.abs, null] > test[abssamples/ReplicationSystem.abs, null] STARTED
+
+ParseSamplesTest > [abssamples/ReplicationSystem.abs, null] > test[abssamples/ReplicationSystem.abs, null] STANDARD_ERROR
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/ReplicationSystem.abs:1692:8:Warning: The constructor ABS.StdLib.EmptyMap is deprecated (use exported functions instead).
+            EmptyMap => set[];
+    -------^
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/ReplicationSystem.abs:1693:8:Warning: The constructor ABS.StdLib.InsertAssoc is deprecated (use exported functions instead).
+            InsertAssoc(Pair(i,c),fs) =>
+    -------^
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/ReplicationSystem.abs:1692:8:Warning: The constructor ABS.StdLib.EmptyMap is deprecated (use exported functions instead).
+            EmptyMap => set[];
+    -------^
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/ReplicationSystem.abs:1693:8:Warning: The constructor ABS.StdLib.InsertAssoc is deprecated (use exported functions instead).
+            InsertAssoc(Pair(i,c),fs) =>
+    -------^
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/ReplicationSystem.abs:1701:8:Warning: The constructor ABS.StdLib.EmptyMap is deprecated (use exported functions instead).
+            EmptyMap => set[];
+    -------^
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/ReplicationSystem.abs:1702:8:Warning: The constructor ABS.StdLib.InsertAssoc is deprecated (use exported functions instead).
+            InsertAssoc(Pair(i,c),fs) =>
+    -------^
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/ReplicationSystem.abs:1701:8:Warning: The constructor ABS.StdLib.EmptyMap is deprecated (use exported functions instead).
+            EmptyMap => set[];
+    -------^
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/ReplicationSystem.abs:1702:8:Warning: The constructor ABS.StdLib.InsertAssoc is deprecated (use exported functions instead).
+            InsertAssoc(Pair(i,c),fs) =>
+    -------^
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/ReplicationSystem.abs:1725:8:Warning: The constructor ABS.StdLib.InsertAssoc is deprecated (use exported functions instead).
+            InsertAssoc(Pair(i,Content(_)),fm) => findFromEntry(fm,id);
+    -------^
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/ReplicationSystem.abs:1726:8:Warning: The constructor ABS.StdLib.InsertAssoc is deprecated (use exported functions instead).
+            InsertAssoc(Pair(i,Entries(g)),fm) =>
+    -------^
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/ReplicationSystem.abs:1731:8:Warning: The constructor ABS.StdLib.EmptyMap is deprecated (use exported functions instead).
+            EmptyMap => Nothing; // end of listing
+    -------^
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/ReplicationSystem.abs:1725:8:Warning: The constructor ABS.StdLib.InsertAssoc is deprecated (use exported functions instead).
+            InsertAssoc(Pair(i,Content(_)),fm) => findFromEntry(fm,id);
+    -------^
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/ReplicationSystem.abs:1726:8:Warning: The constructor ABS.StdLib.InsertAssoc is deprecated (use exported functions instead).
+            InsertAssoc(Pair(i,Entries(g)),fm) =>
+    -------^
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/ReplicationSystem.abs:1731:8:Warning: The constructor ABS.StdLib.EmptyMap is deprecated (use exported functions instead).
+            EmptyMap => Nothing; // end of listing
+    -------^
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/ReplicationSystem.abs:1788:4:Warning: The constructor ABS.StdLib.EmptyMap is deprecated (use exported functions instead).
+        EmptyMap => d;
+    ---^
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/ReplicationSystem.abs:1789:4:Warning: The constructor ABS.StdLib.InsertAssoc is deprecated (use exported functions instead).
+        InsertAssoc(Pair(i,c),cs) => updateDirWithContents(updateDirWithContent(d,i,c),cs);
+    ---^
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/ReplicationSystem.abs:1788:4:Warning: The constructor ABS.StdLib.EmptyMap is deprecated (use exported functions instead).
+        EmptyMap => d;
+    ---^
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/ReplicationSystem.abs:1789:4:Warning: The constructor ABS.StdLib.InsertAssoc is deprecated (use exported functions instead).
+        InsertAssoc(Pair(i,c),cs) => updateDirWithContents(updateDirWithContent(d,i,c),cs);
+    ---^
+
+ParseSamplesTest > [abssamples/ReplicationSystem.abs, null] > test[abssamples/ReplicationSystem.abs, null] PASSED
+
+ParseSamplesTest > [abssamples/10wikipediadocstokenized.abs, null] > test[abssamples/10wikipediadocstokenized.abs, null] STARTED
+
+ParseSamplesTest > [abssamples/10wikipediadocstokenized.abs, null] > test[abssamples/10wikipediadocstokenized.abs, null] PASSED
+
+ParseSamplesTest > [examples/MapReduce.abs, null] > test[examples/MapReduce.abs, null] STARTED
+
+ParseSamplesTest > [examples/MapReduce.abs, null] > test[examples/MapReduce.abs, null] PASSED
+
+ParseSamplesTest > [examples/MapReduce.abs, WordcountModel] > test[examples/MapReduce.abs, WordcountModel] STARTED
+
+ParseSamplesTest > [examples/MapReduce.abs, WordcountModel] > test[examples/MapReduce.abs, WordcountModel] PASSED
+
+ParseSamplesTest > [examples/MapReduce.abs, WordcountFull] > test[examples/MapReduce.abs, WordcountFull] STARTED
+
+ParseSamplesTest > [examples/MapReduce.abs, WordcountFull] > test[examples/MapReduce.abs, WordcountFull] PASSED
+
+ParseSamplesTest > [examples/MapReduce.abs, WordcountDemo] > test[examples/MapReduce.abs, WordcountDemo] STARTED
+
+ParseSamplesTest > [examples/MapReduce.abs, WordcountDemo] > test[examples/MapReduce.abs, WordcountDemo] PASSED
+
+ParseSamplesTest > [examples/MapReduce.abs, WordsearchModel] > test[examples/MapReduce.abs, WordsearchModel] STARTED
+
+ParseSamplesTest > [examples/MapReduce.abs, WordsearchModel] > test[examples/MapReduce.abs, WordsearchModel] PASSED
+
+ParseSamplesTest > [examples/MapReduce.abs, WordsearchFull] > test[examples/MapReduce.abs, WordsearchFull] STARTED
+
+ParseSamplesTest > [examples/MapReduce.abs, WordsearchFull] > test[examples/MapReduce.abs, WordsearchFull] PASSED
+
+ParseSamplesTest > [examples/MapReduce.abs, WordsearchDemo] > test[examples/MapReduce.abs, WordsearchDemo] STARTED
+
+ParseSamplesTest > [examples/MapReduce.abs, WordsearchDemo] > test[examples/MapReduce.abs, WordsearchDemo] PASSED
+
+ParseSamplesTest > [examples/MapReduce.abs, IndexingModel] > test[examples/MapReduce.abs, IndexingModel] STARTED
+
+ParseSamplesTest > [examples/MapReduce.abs, IndexingModel] > test[examples/MapReduce.abs, IndexingModel] PASSED
+
+ParseSamplesTest > [examples/MapReduce.abs, IndexingFull] > test[examples/MapReduce.abs, IndexingFull] STARTED
+
+ParseSamplesTest > [examples/MapReduce.abs, IndexingFull] > test[examples/MapReduce.abs, IndexingFull] PASSED
+
+ParseSamplesTest > [examples/MapReduce.abs, IndexingDemo] > test[examples/MapReduce.abs, IndexingDemo] STARTED
+
+ParseSamplesTest > [examples/MapReduce.abs, IndexingDemo] > test[examples/MapReduce.abs, IndexingDemo] PASSED
+
+AnnotationTests > testMethodParam STARTED
+
+AnnotationTests > testMethodParam PASSED
+
+AnnotationTests > testClassParam STARTED
+
+AnnotationTests > testClassParam PASSED
+
+AnnotationTests > testVarDecl STARTED
+
+AnnotationTests > testVarDecl PASSED
+
+AnnotationTests > testFieldDecl STARTED
+
+AnnotationTests > testFieldDecl PASSED
+
+CaseStudyTypeChecking > [../examples/T4.2/D4.2.1/Indexing.abs] > test[../examples/T4.2/D4.2.1/Indexing.abs] STARTED
+
+CaseStudyTypeChecking > [../examples/T4.2/D4.2.1/Indexing.abs] > test[../examples/T4.2/D4.2.1/Indexing.abs] PASSED
+
+CaseStudyTypeChecking > [../examples/T4.2/D4.2.1/Crawling.abs] > test[../examples/T4.2/D4.2.1/Crawling.abs] STARTED
+
+CaseStudyTypeChecking > [../examples/T4.2/D4.2.1/Crawling.abs] > test[../examples/T4.2/D4.2.1/Crawling.abs] STANDARD_ERROR
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/../examples/T4.2/D4.2.1/Crawling.abs:1:0:Warning: no main block found.
+    module Crawling;
+    ^
+
+CaseStudyTypeChecking > [../examples/T4.2/D4.2.1/Crawling.abs] > test[../examples/T4.2/D4.2.1/Crawling.abs] PASSED
+
+CaseStudyTypeChecking > [../examples/T4.2/D4.2.1/MapReduce.abs] > test[../examples/T4.2/D4.2.1/MapReduce.abs] STARTED
+
+CaseStudyTypeChecking > [../examples/T4.2/D4.2.1/MapReduce.abs] > test[../examples/T4.2/D4.2.1/MapReduce.abs] PASSED
+
+CaseStudyTypeChecking > [../examples/T4.2/D4.2.1/Downloading.abs] > test[../examples/T4.2/D4.2.1/Downloading.abs] STARTED
+
+CaseStudyTypeChecking > [../examples/T4.2/D4.2.1/Downloading.abs] > test[../examples/T4.2/D4.2.1/Downloading.abs] STANDARD_ERROR
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/../examples/T4.2/D4.2.1/Downloading.abs:1:0:Warning: no main block found.
+    module Downloading;
+    ^
+
+CaseStudyTypeChecking > [../examples/T4.2/D4.2.1/Downloading.abs] > test[../examples/T4.2/D4.2.1/Downloading.abs] PASSED
+
+CaseStudyTypeChecking > [../examples/T4.4/D4.4.1/ETICS.abs] > test[../examples/T4.4/D4.4.1/ETICS.abs] STARTED
+
+CaseStudyTypeChecking > [../examples/T4.4/D4.4.1/ETICS.abs] > test[../examples/T4.4/D4.4.1/ETICS.abs] PASSED
+
+CaseStudyTypeChecking > [~/envisage/WP4/T4.2/integrated/Atbrox.abs] > test[~/envisage/WP4/T4.2/integrated/Atbrox.abs] STARTED
+
+CaseStudyTypeChecking > [~/envisage/WP4/T4.2/integrated/Atbrox.abs] > test[~/envisage/WP4/T4.2/integrated/Atbrox.abs] SKIPPED
+
+CaseStudyTypeChecking > [~/envisage/WP4/T4.2/integrated/AtbroxMultiHandset.abs] > test[~/envisage/WP4/T4.2/integrated/AtbroxMultiHandset.abs] STARTED
+
+CaseStudyTypeChecking > [~/envisage/WP4/T4.2/integrated/AtbroxMultiHandset.abs] > test[~/envisage/WP4/T4.2/integrated/AtbroxMultiHandset.abs] SKIPPED
+
+CaseStudyTypeChecking > [~/envisage/WP4/T4.3/model/FredhopperCloudServices_NoDeltas.abs] > test[~/envisage/WP4/T4.3/model/FredhopperCloudServices_NoDeltas.abs] STARTED
+
+CaseStudyTypeChecking > [~/envisage/WP4/T4.3/model/FredhopperCloudServices_NoDeltas.abs] > test[~/envisage/WP4/T4.3/model/FredhopperCloudServices_NoDeltas.abs] SKIPPED
+
+CaseStudyTypeChecking > [~/envisage/WP4/T4.3/model/FredhopperCloudServices_NoDeltas_v2.abs] > test[~/envisage/WP4/T4.3/model/FredhopperCloudServices_NoDeltas_v2.abs] STARTED
+
+CaseStudyTypeChecking > [~/envisage/WP4/T4.3/model/FredhopperCloudServices_NoDeltas_v2.abs] > test[~/envisage/WP4/T4.3/model/FredhopperCloudServices_NoDeltas_v2.abs] SKIPPED
+
+CaseStudyTypeChecking > [~/envisage/WP4/T4.3/model/FredhopperCloudServices_NoDeltas_v2_CloudProvider.abs] > test[~/envisage/WP4/T4.3/model/FredhopperCloudServices_NoDeltas_v2_CloudProvider.abs] STARTED
+
+CaseStudyTypeChecking > [~/envisage/WP4/T4.3/model/FredhopperCloudServices_NoDeltas_v2_CloudProvider.abs] > test[~/envisage/WP4/T4.3/model/FredhopperCloudServices_NoDeltas_v2_CloudProvider.abs] SKIPPED
+
+ControlFlowTests > testExpressionStmt_Call1 STARTED
+
+ControlFlowTests > testExpressionStmt_Call1 PASSED
+
+ControlFlowTests > testExpressionStmt_Call2 STARTED
+
+ControlFlowTests > testExpressionStmt_Call2 PASSED
+
+ControlFlowTests > testExpressionStmt_Case1 STARTED
+
+ControlFlowTests > testExpressionStmt_Case1 PASSED
+
+ControlFlowTests > testExpressionStmt_Case2 STARTED
+
+ControlFlowTests > testExpressionStmt_Case2 PASSED
+
+ControlFlowTests > testExpressionStmt_ParFnApp1 STARTED
+
+ControlFlowTests > testExpressionStmt_ParFnApp1 PASSED
+
+ControlFlowTests > testExpressionStmt_ParFnApp2 STARTED
+
+ControlFlowTests > testExpressionStmt_ParFnApp2 PASSED
+
+ControlFlowTests > testExpressionStmt_ParFnApp3 STARTED
+
+ControlFlowTests > testExpressionStmt_ParFnApp3 PASSED
+
+ControlFlowTests > testTry STARTED
+
+ControlFlowTests > testTry PASSED
+
+ControlFlowTests > testRecoverBlock STARTED
+
+ControlFlowTests > testRecoverBlock PASSED
+
+ControlFlowTests > testDuration STARTED
+
+ControlFlowTests > testDuration PASSED
+
+ControlFlowTests > testCase1 STARTED
+
+ControlFlowTests > testCase1 PASSED
+
+ControlFlowTests > testCase2 STARTED
+
+ControlFlowTests > testCase2 PASSED
+
+ControlFlowTests > testThrow STARTED
+
+ControlFlowTests > testThrow PASSED
+
+ControlFlowTests > testForEach STARTED
+
+ControlFlowTests > testForEach PASSED
+
+ControlFlowTests > simple STARTED
+
+ControlFlowTests > simple PASSED
+
+ControlFlowTests > testIf STARTED
+
+ControlFlowTests > testIf PASSED
+
+ControlFlowTests > testExpressionStmt_OriginalCall STARTED
+
+ControlFlowTests > testExpressionStmt_OriginalCall PASSED
+
+ControlFlowTests > testExpressionStmt_Let1 STARTED
+
+ControlFlowTests > testExpressionStmt_Let1 PASSED
+
+ControlFlowTests > testExpressionStmt_Let2 STARTED
+
+ControlFlowTests > testExpressionStmt_Let2 PASSED
+
+ControlFlowTests > testExpressionStmt_Let3 STARTED
+
+ControlFlowTests > testExpressionStmt_Let3 PASSED
+
+ControlFlowTests > testExpressionStmt_New1 STARTED
+
+ControlFlowTests > testExpressionStmt_New1 PASSED
+
+ControlFlowTests > testExpressionStmt_New2 STARTED
+
+ControlFlowTests > testExpressionStmt_New2 PASSED
+
+ControlFlowTests > testTryFinally STARTED
+
+ControlFlowTests > testTryFinally PASSED
+
+ControlFlowTests > testVarDecl1 STARTED
+
+ControlFlowTests > testVarDecl1 PASSED
+
+ControlFlowTests > testVarDecl2 STARTED
+
+ControlFlowTests > testVarDecl2 PASSED
+
+ControlFlowTests > testVarDecl3 STARTED
+
+ControlFlowTests > testVarDecl3 PASSED
+
+ControlFlowTests > testInitBlock STARTED
+
+ControlFlowTests > testInitBlock PASSED
+
+ControlFlowTests > testExpressionStmt_DataConstructor1 STARTED
+
+ControlFlowTests > testExpressionStmt_DataConstructor1 PASSED
+
+ControlFlowTests > testExpressionStmt_DataConstructor2 STARTED
+
+ControlFlowTests > testExpressionStmt_DataConstructor2 PASSED
+
+ControlFlowTests > testExpressionStmt_FnApp1 STARTED
+
+ControlFlowTests > testExpressionStmt_FnApp1 PASSED
+
+ControlFlowTests > testExpressionStmt_FnApp2 STARTED
+
+ControlFlowTests > testExpressionStmt_FnApp2 PASSED
+
+ControlFlowTests > testExpressionStmt_Implements1 STARTED
+
+ControlFlowTests > testExpressionStmt_Implements1 PASSED
+
+ControlFlowTests > testExpressionStmt_Implements2 STARTED
+
+ControlFlowTests > testExpressionStmt_Implements2 PASSED
+
+ControlFlowTests > testAssert STARTED
+
+ControlFlowTests > testAssert PASSED
+
+ControlFlowTests > testAssign STARTED
+
+ControlFlowTests > testAssign PASSED
+
+ControlFlowTests > testExpressionStmt_Unary1 STARTED
+
+ControlFlowTests > testExpressionStmt_Unary1 PASSED
+
+ControlFlowTests > testExpressionStmt_Unary2 STARTED
+
+ControlFlowTests > testExpressionStmt_Unary2 PASSED
+
+ControlFlowTests > testExpressionStmt_Binary1 STARTED
+
+ControlFlowTests > testExpressionStmt_Binary1 PASSED
+
+ControlFlowTests > testExpressionStmt_Binary2 STARTED
+
+ControlFlowTests > testExpressionStmt_Binary2 PASSED
+
+ControlFlowTests > testExpressionStmt_Binary3 STARTED
+
+ControlFlowTests > testExpressionStmt_Binary3 PASSED
+
+ControlFlowTests > testMoveCogTo STARTED
+
+ControlFlowTests > testMoveCogTo PASSED
+
+ControlFlowTests > testExpressionStmt_BinaryDiv1 STARTED
+
+ControlFlowTests > testExpressionStmt_BinaryDiv1 PASSED
+
+ControlFlowTests > testExpressionStmt_BinaryDiv2 STARTED
+
+ControlFlowTests > testExpressionStmt_BinaryDiv2 PASSED
+
+ControlFlowTests > testExpressionStmt_BinaryDiv3 STARTED
+
+ControlFlowTests > testExpressionStmt_BinaryDiv3 PASSED
+
+ControlFlowTests > testWhile1 STARTED
+
+ControlFlowTests > testWhile1 PASSED
+
+ControlFlowTests > testWhile2 STARTED
+
+ControlFlowTests > testWhile2 PASSED
+
+ControlFlowTests > testExpressionStmt_As1 STARTED
+
+ControlFlowTests > testExpressionStmt_As1 PASSED
+
+ControlFlowTests > testExpressionStmt_As2 STARTED
+
+ControlFlowTests > testExpressionStmt_As2 PASSED
+
+ControlFlowTests > testExpressionStmt_Get STARTED
+
+ControlFlowTests > testExpressionStmt_Get PASSED
+
+ControlFlowTests > testExpressionStmt_If1 STARTED
+
+ControlFlowTests > testExpressionStmt_If1 PASSED
+
+ControlFlowTests > testExpressionStmt_If2 STARTED
+
+ControlFlowTests > testExpressionStmt_If2 PASSED
+
+ControlFlowTests > testExpressionStmt_If3 STARTED
+
+ControlFlowTests > testExpressionStmt_If3 PASSED
+
+ControlFlowTests > testExpressionStmt_If4 STARTED
+
+ControlFlowTests > testExpressionStmt_If4 PASSED
+
+ExamplesTypeChecking > [examples/PeerToPeer.abs, null] > test[examples/PeerToPeer.abs, null] STARTED
+
+ExamplesTypeChecking > [examples/PeerToPeer.abs, null] > test[examples/PeerToPeer.abs, null] PASSED
+
+ExamplesTypeChecking > [examples/PingPong.abs, null] > test[examples/PingPong.abs, null] STARTED
+
+ExamplesTypeChecking > [examples/PingPong.abs, null] > test[examples/PingPong.abs, null] PASSED
+
+ExamplesTypeChecking > [examples/BoundedBuffer.abs, null] > test[examples/BoundedBuffer.abs, null] STARTED
+
+ExamplesTypeChecking > [examples/BoundedBuffer.abs, null] > test[examples/BoundedBuffer.abs, null] PASSED
+
+ExamplesTypeChecking > [examples/SmartHome/abs/, null] > test[examples/SmartHome/abs/, null] STARTED
+
+ExamplesTypeChecking > [examples/SmartHome/abs/, null] > test[examples/SmartHome/abs/, null] PASSED
+
+ExamplesTypeChecking > [examples/SmartHome/abs/, OilHeating] > test[examples/SmartHome/abs/, OilHeating] STARTED
+
+ExamplesTypeChecking > [examples/SmartHome/abs/, OilHeating] > test[examples/SmartHome/abs/, OilHeating] PASSED
+
+ExamplesTypeChecking > [examples/SmartHome/abs/, ElectricHeating] > test[examples/SmartHome/abs/, ElectricHeating] STARTED
+
+ExamplesTypeChecking > [examples/SmartHome/abs/, ElectricHeating] > test[examples/SmartHome/abs/, ElectricHeating] PASSED
+
+ExamplesTypeChecking > [examples/SmartHome/abs/, Test] > test[examples/SmartHome/abs/, Test] STARTED
+
+ExamplesTypeChecking > [examples/SmartHome/abs/, Test] > test[examples/SmartHome/abs/, Test] PASSED
+
+ExamplesTypeChecking > [examples/chatPL/, null] > test[examples/chatPL/, null] STARTED
+
+ExamplesTypeChecking > [examples/chatPL/, null] > test[examples/chatPL/, null] STANDARD_ERROR
+    examples/chatPL/ChatPL.abs:1:0:Warning: Deltas missing in product line ChatPL (dead deltas): DNoVoice,DNoFiles,DNoVideo,NoVoice.
+    productline ChatPL;
+    ^
+
+ExamplesTypeChecking > [examples/chatPL/, null] > test[examples/chatPL/, null] PASSED
+
+ExamplesTypeChecking > [examples/chatPL/, LowEnd] > test[examples/chatPL/, LowEnd] STARTED
+
+ExamplesTypeChecking > [examples/chatPL/, LowEnd] > test[examples/chatPL/, LowEnd] STANDARD_ERROR
+    examples/chatPL/ChatPL.abs:1:0:Warning: Deltas missing in product line ChatPL (dead deltas): DNoVoice,DNoFiles,DNoVideo,NoVoice.
+    productline ChatPL;
+    ^
+
+ExamplesTypeChecking > [examples/chatPL/, LowEnd] > test[examples/chatPL/, LowEnd] PASSED
+
+ExamplesTypeChecking > [abssamples/RandomBool.abs, null] > test[abssamples/RandomBool.abs, null] STARTED
+
+ExamplesTypeChecking > [abssamples/RandomBool.abs, null] > test[abssamples/RandomBool.abs, null] STANDARD_ERROR
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/RandomBool.abs:1:0:Warning: no main block found.
+    module Random;
+    ^
+
+ExamplesTypeChecking > [abssamples/RandomBool.abs, null] > test[abssamples/RandomBool.abs, null] PASSED
+
+ExamplesTypeChecking > [abssamples/ReplicationSystem.abs, null] > test[abssamples/ReplicationSystem.abs, null] STARTED
+
+ExamplesTypeChecking > [abssamples/ReplicationSystem.abs, null] > test[abssamples/ReplicationSystem.abs, null] STANDARD_ERROR
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/ReplicationSystem.abs:1692:8:Warning: The constructor ABS.StdLib.EmptyMap is deprecated (use exported functions instead).
+            EmptyMap => set[];
+    -------^
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/ReplicationSystem.abs:1693:8:Warning: The constructor ABS.StdLib.InsertAssoc is deprecated (use exported functions instead).
+            InsertAssoc(Pair(i,c),fs) =>
+    -------^
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/ReplicationSystem.abs:1692:8:Warning: The constructor ABS.StdLib.EmptyMap is deprecated (use exported functions instead).
+            EmptyMap => set[];
+    -------^
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/ReplicationSystem.abs:1693:8:Warning: The constructor ABS.StdLib.InsertAssoc is deprecated (use exported functions instead).
+            InsertAssoc(Pair(i,c),fs) =>
+    -------^
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/ReplicationSystem.abs:1701:8:Warning: The constructor ABS.StdLib.EmptyMap is deprecated (use exported functions instead).
+            EmptyMap => set[];
+    -------^
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/ReplicationSystem.abs:1702:8:Warning: The constructor ABS.StdLib.InsertAssoc is deprecated (use exported functions instead).
+            InsertAssoc(Pair(i,c),fs) =>
+    -------^
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/ReplicationSystem.abs:1701:8:Warning: The constructor ABS.StdLib.EmptyMap is deprecated (use exported functions instead).
+            EmptyMap => set[];
+    -------^
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/ReplicationSystem.abs:1702:8:Warning: The constructor ABS.StdLib.InsertAssoc is deprecated (use exported functions instead).
+            InsertAssoc(Pair(i,c),fs) =>
+    -------^
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/ReplicationSystem.abs:1725:8:Warning: The constructor ABS.StdLib.InsertAssoc is deprecated (use exported functions instead).
+            InsertAssoc(Pair(i,Content(_)),fm) => findFromEntry(fm,id);
+    -------^
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/ReplicationSystem.abs:1726:8:Warning: The constructor ABS.StdLib.InsertAssoc is deprecated (use exported functions instead).
+            InsertAssoc(Pair(i,Entries(g)),fm) =>
+    -------^
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/ReplicationSystem.abs:1731:8:Warning: The constructor ABS.StdLib.EmptyMap is deprecated (use exported functions instead).
+            EmptyMap => Nothing; // end of listing
+    -------^
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/ReplicationSystem.abs:1725:8:Warning: The constructor ABS.StdLib.InsertAssoc is deprecated (use exported functions instead).
+            InsertAssoc(Pair(i,Content(_)),fm) => findFromEntry(fm,id);
+    -------^
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/ReplicationSystem.abs:1726:8:Warning: The constructor ABS.StdLib.InsertAssoc is deprecated (use exported functions instead).
+            InsertAssoc(Pair(i,Entries(g)),fm) =>
+    -------^
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/ReplicationSystem.abs:1731:8:Warning: The constructor ABS.StdLib.EmptyMap is deprecated (use exported functions instead).
+            EmptyMap => Nothing; // end of listing
+    -------^
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/ReplicationSystem.abs:1788:4:Warning: The constructor ABS.StdLib.EmptyMap is deprecated (use exported functions instead).
+        EmptyMap => d;
+    ---^
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/ReplicationSystem.abs:1789:4:Warning: The constructor ABS.StdLib.InsertAssoc is deprecated (use exported functions instead).
+        InsertAssoc(Pair(i,c),cs) => updateDirWithContents(updateDirWithContent(d,i,c),cs);
+    ---^
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/ReplicationSystem.abs:1788:4:Warning: The constructor ABS.StdLib.EmptyMap is deprecated (use exported functions instead).
+        EmptyMap => d;
+    ---^
+    /workspace/scratch/e99bb3725b9d/abs481_revision/frontend/src/test/resources/abssamples/ReplicationSystem.abs:1789:4:Warning: The constructor ABS.StdLib.InsertAssoc is deprecated (use exported functions instead).
+        InsertAssoc(Pair(i,c),cs) => updateDirWithContents(updateDirWithContent(d,i,c),cs);
+    ---^
+
+ExamplesTypeChecking > [abssamples/ReplicationSystem.abs, null] > test[abssamples/ReplicationSystem.abs, null] PASSED
+
+ExamplesTypeChecking > [abssamples/10wikipediadocstokenized.abs, null] > test[abssamples/10wikipediadocstokenized.abs, null] STARTED
+
+ExamplesTypeChecking > [abssamples/10wikipediadocstokenized.abs, null] > test[abssamples/10wikipediadocstokenized.abs, null] PASSED
+
+ExamplesTypeChecking > [examples/MapReduce.abs, null] > test[examples/MapReduce.abs, null] STARTED
+
+ExamplesTypeChecking > [examples/MapReduce.abs, null] > test[examples/MapReduce.abs, null] PASSED
+
+ExamplesTypeChecking > [examples/MapReduce.abs, WordcountModel] > test[examples/MapReduce.abs, WordcountModel] STARTED
+
+ExamplesTypeChecking > [examples/MapReduce.abs, WordcountModel] > test[examples/MapReduce.abs, WordcountModel] PASSED
+
+ExamplesTypeChecking > [examples/MapReduce.abs, WordcountFull] > test[examples/MapReduce.abs, WordcountFull] STARTED
+
+ExamplesTypeChecking > [examples/MapReduce.abs, WordcountFull] > test[examples/MapReduce.abs, WordcountFull] PASSED
+
+ExamplesTypeChecking > [examples/MapReduce.abs, WordcountDemo] > test[examples/MapReduce.abs, WordcountDemo] STARTED
+
+ExamplesTypeChecking > [examples/MapReduce.abs, WordcountDemo] > test[examples/MapReduce.abs, WordcountDemo] PASSED
+
+ExamplesTypeChecking > [examples/MapReduce.abs, WordsearchModel] > test[examples/MapReduce.abs, WordsearchModel] STARTED
+
+ExamplesTypeChecking > [examples/MapReduce.abs, WordsearchModel] > test[examples/MapReduce.abs, WordsearchModel] PASSED
+
+ExamplesTypeChecking > [examples/MapReduce.abs, WordsearchFull] > test[examples/MapReduce.abs, WordsearchFull] STARTED
+
+ExamplesTypeChecking > [examples/MapReduce.abs, WordsearchFull] > test[examples/MapReduce.abs, WordsearchFull] PASSED
+
+ExamplesTypeChecking > [examples/MapReduce.abs, WordsearchDemo] > test[examples/MapReduce.abs, WordsearchDemo] STARTED
+
+ExamplesTypeChecking > [examples/MapReduce.abs, WordsearchDemo] > test[examples/MapReduce.abs, WordsearchDemo] PASSED
+
+ExamplesTypeChecking > [examples/MapReduce.abs, IndexingModel] > test[examples/MapReduce.abs, IndexingModel] STARTED
+
+ExamplesTypeChecking > [examples/MapReduce.abs, IndexingModel] > test[examples/MapReduce.abs, IndexingModel] PASSED
+
+ExamplesTypeChecking > [examples/MapReduce.abs, IndexingFull] > test[examples/MapReduce.abs, IndexingFull] STARTED
+
+ExamplesTypeChecking > [examples/MapReduce.abs, IndexingFull] > test[examples/MapReduce.abs, IndexingFull] PASSED
+
+ExamplesTypeChecking > [examples/MapReduce.abs, IndexingDemo] > test[examples/MapReduce.abs, IndexingDemo] STARTED
+
+ExamplesTypeChecking > [examples/MapReduce.abs, IndexingDemo] > test[examples/MapReduce.abs, IndexingDemo] PASSED
+
+ModuleSystemTests > ambigiousUseClass STARTED
+
+ModuleSystemTests > ambigiousUseClass PASSED
+
+ModuleSystemTests > ambigiousUseData2 STARTED
+
+ModuleSystemTests > ambigiousUseData2 PASSED
+
+ModuleSystemTests > module_duplicate_definition STARTED
+
+ModuleSystemTests > module_duplicate_definition PASSED
+
+ModuleSystemTests > circularDefinition STARTED
+
+ModuleSystemTests > circularDefinition PASSED
+
+ModuleSystemTests > simpleModule STARTED
+
+ModuleSystemTests > simpleModule PASSED
+
+ModuleSystemTests > importFromNotExistingModule STARTED
+
+ModuleSystemTests > importFromNotExistingModule PASSED
+
+ModuleSystemTests > selfImport STARTED
+
+ModuleSystemTests > selfImport PASSED
+
+ModuleSystemTests > unqualifiedImport STARTED
+
+ModuleSystemTests > unqualifiedImport PASSED
+
+ModuleSystemTests > ambigiousUseFunction STARTED
+
+ModuleSystemTests > ambigiousUseFunction PASSED
+
+ModuleSystemTests > starImportNotExistingModule STARTED
+
+ModuleSystemTests > starImportNotExistingModule PASSED
+
+ModuleSystemTests > qualifiedUnqualifiedImport STARTED
+
+ModuleSystemTests > qualifiedUnqualifiedImport PASSED
+
+ModuleSystemTests > exportImportedName2 STARTED
+
+ModuleSystemTests > exportImportedName2 PASSED
+
+ModuleSystemTests > simpleModule2 STARTED
+
+ModuleSystemTests > simpleModule2 PASSED
+
+ModuleSystemTests > simpleModule3 STARTED
+
+ModuleSystemTests > simpleModule3 PASSED
+
+ModuleSystemTests > exportFromNotExistingModule STARTED
+
+ModuleSystemTests > exportFromNotExistingModule PASSED
+
+ModuleSystemTests > importTransitiveNamed STARTED
+
+ModuleSystemTests > importTransitiveNamed PASSED
+
+ModuleSystemTests > shadowImportedNames STARTED
+
+ModuleSystemTests > shadowImportedNames PASSED
+
+ModuleSystemTests > qualifiedImport STARTED
+
+ModuleSystemTests > qualifiedImport PASSED
+
+ModuleSystemTests > ambigiousUseData STARTED
+
+ModuleSystemTests > ambigiousUseData PASSED
+
+ModuleSystemTests > notExportedImport STARTED
+
+ModuleSystemTests > notExportedImport PASSED
+
+ModuleSystemTests > fromImportQualifiedUse STARTED
+
+ModuleSystemTests > fromImportQualifiedUse PASSED
+
+ModuleSystemTests > exportNotImportedName STARTED
+
+ModuleSystemTests > exportNotImportedName PASSED
+
+ModuleSystemTests > exportedImport STARTED
+
+ModuleSystemTests > exportedImport PASSED
+
+ModuleSystemTests > importPartialStdLib STARTED
+
+ModuleSystemTests > importPartialStdLib PASSED
+
+ModuleSystemTests > invisibleExport STARTED
+
+ModuleSystemTests > invisibleExport PASSED
+
+ModuleSystemTests > fromExportedImport STARTED
+
+ModuleSystemTests > fromExportedImport PASSED
+
+ModuleSystemTests > qualifiedImportUnqualifiedUse STARTED
+
+ModuleSystemTests > qualifiedImportUnqualifiedUse PASSED
+
+ModuleSystemTests > importTransitiveStar STARTED
+
+ModuleSystemTests > importTransitiveStar PASSED
+
+ModuleSystemTests > starExportedImport STARTED
+
+ModuleSystemTests > starExportedImport PASSED
+
+ModuleSystemTests > notExportedImportFrom2 STARTED
+
+ModuleSystemTests > notExportedImportFrom2 PASSED
+
+ModuleSystemTests > qualifiedFromImport STARTED
+
+ModuleSystemTests > qualifiedFromImport PASSED
+
+ModuleSystemTests > exportImportSwapped STARTED
+
+ModuleSystemTests > exportImportSwapped PASSED
+
+ModuleSystemTests > exportQualified STARTED
+
+ModuleSystemTests > exportQualified PASSED
+
+ModuleSystemTests > starExportImportedNames STARTED
+
+ModuleSystemTests > starExportImportedNames PASSED
+
+ModuleSystemTests > notExportedImportFrom STARTED
+
+ModuleSystemTests > notExportedImportFrom PASSED
+
+ModuleSystemTests > invisibleExportFrom STARTED
+
+ModuleSystemTests > invisibleExportFrom PASSED
+
+ModuleSystemTests > notExportedImport2 STARTED
+
+ModuleSystemTests > notExportedImport2 PASSED
+
+ModuleSystemTests > exportImportedName STARTED
+
+ModuleSystemTests > exportImportedName PASSED
+
+ModuleSystemTests > starImport STARTED
+
+ModuleSystemTests > starImport PASSED
+
+ModuleSystemTests > starExportImportedNames2 STARTED
+
+ModuleSystemTests > starExportImportedNames2 PASSED
+
+ModuleSystemTests > fromImport STARTED
+
+ModuleSystemTests > fromImport PASSED
+
+ModuleSystemTests > ambigiousUseInterface STARTED
+
+ModuleSystemTests > ambigiousUseInterface PASSED
+
+ModuleSystemTests > importSameDefinitionMultipleTimes STARTED
+
+ModuleSystemTests > importSameDefinitionMultipleTimes PASSED
+
+ModuleSystemTests > ambigiousUseInterfaceFix STARTED
+
+ModuleSystemTests > ambigiousUseInterfaceFix PASSED
+
+NullCheckerTests > onlyTemp STARTED
+
+NullCheckerTests > onlyTemp PASSED
+
+NullCheckerTests > wrongTypeClassParam STARTED
+
+NullCheckerTests > wrongTypeClassParam PASSED
+
+NullCheckerTests > overrideWrongRet STARTED
+
+NullCheckerTests > overrideWrongRet PASSED
+
+NullCheckerTests > dataConsNullable STARTED
+
+NullCheckerTests > dataConsNullable PASSED
+
+NullCheckerTests > varDeclNonnullNull STARTED
+
+NullCheckerTests > varDeclNonnullNull PASSED
+
+NullCheckerTests > fieldMissingInitBlock STARTED
+
+NullCheckerTests > fieldMissingInitBlock PASSED
+
+NullCheckerTests > onlyAnnotateCorrectType1 STARTED
+
+NullCheckerTests > onlyAnnotateCorrectType1 PASSED
+
+NullCheckerTests > onlyAnnotateCorrectType2 STARTED
+
+NullCheckerTests > onlyAnnotateCorrectType2 PASSED
+
+NullCheckerTests > onlyAnnotateCorrectType3 STARTED
+
+NullCheckerTests > onlyAnnotateCorrectType3 PASSED
+
+NullCheckerTests > overrideOKRet1 STARTED
+
+NullCheckerTests > overrideOKRet1 PASSED
+
+NullCheckerTests > overrideOKRet2 STARTED
+
+NullCheckerTests > overrideOKRet2 PASSED
+
+NullCheckerTests > getFromADTError STARTED
+
+NullCheckerTests > getFromADTError PASSED
+
+NullCheckerTests > dataConsNonnull STARTED
+
+NullCheckerTests > dataConsNonnull PASSED
+
+NullCheckerTests > testIfCondition1 STARTED
+
+NullCheckerTests > testIfCondition1 PASSED
+
+NullCheckerTests > testIfCondition2 STARTED
+
+NullCheckerTests > testIfCondition2 PASSED
+
+NullCheckerTests > testIfCondition3 STARTED
+
+NullCheckerTests > testIfCondition3 PASSED
+
+NullCheckerTests > testIfCondition4 STARTED
+
+NullCheckerTests > testIfCondition4 PASSED
+
+NullCheckerTests > wrongArgTypesFn STARTED
+
+NullCheckerTests > wrongArgTypesFn PASSED
+
+NullCheckerTests > overrideOKParam1 STARTED
+
+NullCheckerTests > overrideOKParam1 PASSED
+
+NullCheckerTests > overrideOKParam2 STARTED
+
+NullCheckerTests > overrideOKParam2 PASSED
+
+NullCheckerTests > varDeclNonnullNoInit STARTED
+
+NullCheckerTests > varDeclNonnullNoInit PASSED
+
+NullCheckerTests > overrideWrongParam STARTED
+
+NullCheckerTests > overrideWrongParam PASSED
+
+NullCheckerTests > getFromADT STARTED
+
+NullCheckerTests > getFromADT PASSED
+
+NullCheckerTests > wrongArgTypes STARTED
+
+NullCheckerTests > wrongArgTypes PASSED
+
+NullCheckerTests > fieldMissingInit STARTED
+
+NullCheckerTests > fieldMissingInit PASSED
+
+NullCheckerTests > fieldCorrectInit STARTED
+
+NullCheckerTests > fieldCorrectInit PASSED
+
+NullCheckerTests > insertList STARTED
+
+NullCheckerTests > insertList PASSED
+
+NullCheckerTests > assignNull STARTED
+
+NullCheckerTests > assignNull PASSED
+
+NullCheckerTests > insertListError STARTED
+
+NullCheckerTests > insertListError PASSED
+
+NullCheckerTests > varDeclNonnullOK STARTED
+
+NullCheckerTests > varDeclNonnullOK PASSED
+
+NullCheckerTests > testMethodWrongRet STARTED
+
+NullCheckerTests > testMethodWrongRet PASSED
+
+NullCheckerTests > fullExample STARTED
+
+NullCheckerTests > fullExample PASSED
+
+NullCheckerTests > fieldWrongInit STARTED
+
+NullCheckerTests > fieldWrongInit PASSED
+
+NullCheckerTests > dataConsError STARTED
+
+NullCheckerTests > dataConsError PASSED
+
+ResolvedTest > whileStmt STARTED
+
+ResolvedTest > whileStmt PASSED
+
+ResolvedTest > asyncCallGet STARTED
+
+ResolvedTest > asyncCallGet PASSED
+
+ResolvedTest > ifExp STARTED
+
+ResolvedTest > ifExp PASSED
+
+ResolvedTest > asyncCallAwait STARTED
+
+ResolvedTest > asyncCallAwait PASSED
+
+ResolvedTest > caseExp STARTED
+
+ResolvedTest > caseExp PASSED
+
+TypingTest > functionTypeArgs2 STARTED
+
+TypingTest > functionTypeArgs2 PASSED
+
+TypingTest > functionTypeArgs3 STARTED
+
+TypingTest > functionTypeArgs3 PASSED
+
+TypingTest > functionTypeArgs4 STARTED
+
+TypingTest > functionTypeArgs4 PASSED
+
+TypingTest > functionTypeArgs5 STARTED
+
+TypingTest > functionTypeArgs5 PASSED
+
+TypingTest > test_DuplicateFeature STARTED
+
+TypingTest > test_DuplicateFeature PASSED
+
+TypingTest > testInterfaceType STARTED
+
+TypingTest > testInterfaceType PASSED
+
+TypingTest > testDataTypeStringLit STARTED
+
+TypingTest > testDataTypeStringLit PASSED
+
+TypingTest > testSyncCall STARTED
+
+TypingTest > testSyncCall PASSED
+
+TypingTest > testNew STARTED
+
+TypingTest > testNew PASSED
+
+TypingTest > testThisTyping STARTED
+
+TypingTest > testThisTyping PASSED
+
+TypingTest > testCase2 STARTED
+
+TypingTest > testCase2 PASSED
+
+TypingTest > testFnApp STARTED
+
+TypingTest > testFnApp PASSED
+
+TypingTest > testCase STARTED
+
+TypingTest > testCase PASSED
+
+TypingTest > testAsyncCall STARTED
+
+TypingTest > testAsyncCall PASSED
+
+TypingTest > testContextDecl STARTED
+
+TypingTest > testContextDecl PASSED
+
+TypingTest > testFieldUse STARTED
+
+TypingTest > testFieldUse PASSED
+
+TypingTest > testDataTypeBoolLit STARTED
+
+TypingTest > testDataTypeBoolLit PASSED
+
+TypingTest > functionTypeArgs STARTED
+
+TypingTest > functionTypeArgs PASSED
+
+TypingTest > testDataTypeIntLit STARTED
+
+TypingTest > testDataTypeIntLit PASSED
+
+TypingTest > testFutST1 STARTED
+
+TypingTest > testFutST1 PASSED
+
+TypingTest > testFutST2 STARTED
+
+TypingTest > testFutST2 PASSED
+
+TypingTest > testFutST3 STARTED
+
+TypingTest > testFutST3 PASSED
+
+TypingTest > testLetExp STARTED
+
+TypingTest > testLetExp PASSED
+
+TypingTest > functionTypeParams STARTED
+
+TypingTest > functionTypeParams PASSED
+
+Gradle Test Executor 2 STANDARD_ERROR
+    Dec 02, 2026 7:56:35 PM org.junit.platform.launcher.core.DiscoveryIssueNotifier logIssues
+    INFO: TestEngine with ID 'junit-vintage' encountered a non-critical issue during test discovery:
+
+    (1) [INFO] The JUnit Vintage engine is deprecated and should only be used temporarily while migrating tests to JUnit Jupiter or another testing framework with native JUnit Platform support.
+
+[Incubating] Problems report is available at: file:///workspace/scratch/e99bb3725b9d/abs481_revision/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.9.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 4m 10s
+10 actionable tasks: 6 executed, 4 up-to-date

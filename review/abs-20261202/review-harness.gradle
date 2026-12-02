@@ -1,0 +1,5 @@
+allprojects {
+    plugins.withId('java') {
+        if (path == ':frontend') sourceSets.test.java.srcDir(new File(gradle.startParameter.initScripts.find { it.name == 'review-harness.gradle' }.parentFile, 'harness'))
+    }
+}
